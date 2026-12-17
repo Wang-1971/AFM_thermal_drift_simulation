@@ -46,7 +46,8 @@ experimental replicates.
   pairwise registration, trajectory reconstruction, causal prediction and the
   scan-origin convention: [`docs/multiframe.html`](docs/multiframe.html)
 - **SimuScan under thermal drift** — drift augmentation, CPU fine-tuning and
-  box-mAP results on SimuScan-style AFM images:
+  box-mAP results on SimuScan-style AFM images, plus a zoomed controlled-heating
+  detection companion:
   [`docs/simuscan.html`](docs/simuscan.html)
 - **Structure lab** — local PDB/mmCIF upload, a browser port of the synth-afm
   height kernel and the recorded A/B drift on any structure:
@@ -110,7 +111,8 @@ external font, CDN, analytics or runtime network requirement. It includes:
 - figure lightboxes and accessible controls;
 - the five final A/B plates;
 - two follow-on study pages with their recorded figures and downloadable data,
-  including a frame-time / estimator explorer and a SimuScan metric switch;
+  including a frame-time / estimator explorer, a SimuScan metric switch and a
+  zoomed controlled-heating detection companion with clean reference outlines;
 - reproducibility details and links to the frozen package.
 
 Local preview:

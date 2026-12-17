@@ -6,7 +6,7 @@ The website is a complete static site in [`docs/`](docs/). It is plain HTML, CSS
 | --- | --- | --- |
 | Main study | [`docs/index.html`](docs/index.html) | When Heat Bends the Image: A/B thermal twin and the interactive AFM map |
 | Multi-frame benchmark | [`docs/multiframe.html`](docs/multiframe.html) | Predictive multi-frame drift estimation: pairwise registration, trajectory reconstruction and causal prediction |
-| SimuScan-Drift | [`docs/simuscan.html`](docs/simuscan.html) | Drift-warped SimuScan detection and CPU fine-tune results |
+| SimuScan-Drift | [`docs/simuscan.html`](docs/simuscan.html) | Drift-warped SimuScan detection, CPU fine-tune results and a zoomed controlled-heating detection companion |
 | Structure lab | [`docs/structure.html`](docs/structure.html) | Dry, browser-side PDB/mmCIF upload, synth-afm height maps and recorded A/B thermal drift, with RCSB PDB 1AEI built in |
 
 > **Status:** the site is built and tested locally. This workspace has no `.git` directory; commit and push updates from a separate clone.
@@ -57,7 +57,7 @@ Changes made while tidying:
 - `ThermalDrift.pdf` was moved to `afm_thermal_digital_twin/references/ThermalDrift.pdf` as a background reference.
 - The website download under `docs/assets/downloads/` is a byte-identical copy of the final release archive. The site CSV is a byte-identical copy of `outputs/a_b_metrics.csv`.
 
-Approximate candidate size, excluding `.venv` and `.test_tmp`: about 408 MB over roughly 2,260 files. No file is above 50 MB. The `docs/` site itself is about 9.3 MB. If you push the full tree, the first clone/push will take longer; do not commit `.venv`.
+Approximate candidate size, excluding `.venv` and `.test_tmp`: about 410 MB over roughly 2,260 files. No file is above 50 MB. The `docs/` site itself is about 10.9 MB. If you push the full tree, the first clone/push will take longer; do not commit `.venv`.
 
 ## 3. Push the cleaned tree to the existing private repository
 
@@ -200,7 +200,7 @@ Check the site in a private/incognito browser window:
 - All four pages load from the header and footer links, and the active page/section is marked.
 - The homepage shows three extension cards: the multi-frame benchmark, SimuScan and the Structure lab.
 - **Multi-frame:** the interactive estimator view changes with protocol, frame set and noise; all four figures open in the lightbox; the CSV/report downloads work.
-- **SimuScan:** the mAP switch changes the chart and readout; the severe-drift comparison opens in the lightbox with no next/previous arrows when it is the only plate; the metrics, report and attribution downloads work.
+- **SimuScan:** the mAP switch changes the chart and readout; the full-frame severe-drift comparison and the zoomed detection companion open in the lightbox with previous/next navigation; the companion table, Figure 5 PDF link, metrics, report and attribution downloads work.
 - **Structure lab:** the built-in 1AEI structure loads automatically; the height map, clean/drift comparison and difference view render; A/B and scan-duration controls update the drift; a PDB/mmCIF upload replaces the sample; the mobile preview and image downloads work.
 - On narrow screens (approximately 320–430 px wide), the hamburger menu opens, 8 navigation items are present, and there is no horizontal scrollbar.
 - The package and CSV downloads on the main page work.
@@ -215,7 +215,8 @@ Local browser QA used an isolated headless Chrome instance (separate temporary p
 - All four pages at widths 320, 360, 390, 768, 1024 and 1440 px: no horizontal overflow and no JavaScript exceptions.
 - Desktop layouts at 1440 × 900 and mobile layouts at 390 × 844 reviewed visually; the 8-item header navigation was checked at 1024 px and fits without overlap.
 - Multi-frame explorer state changes (protocol, rigid/raster, noise) and the SimuScan mAP50–95 / mAP50 switch.
-- Figure lightboxes on both study pages; the single-plate SimuScan lightbox hides previous/next arrows.
+- Figure lightboxes on both study pages; the SimuScan lightbox now has two plates (the full-frame severe sample and the zoomed detection companion) with previous/next navigation.
+- Detection companion block: the zoomed Figure 5 image, caption, three-row / nine-evaluation box-mAP table, full-frame backup link, local PDF download and separation from SimuScan-Drift all render.
 - Mobile menu open/close and active-page marker.
 - Existing homepage program switching (Program B still updates the view and caption), and the homepage extension cards, including the new Structure lab card.
 - Structure lab checks: automatic 1AEI load, the 18,252-atom height map, A/B and 1 s / 240 s scanning, the difference view, a PDB/mmCIF upload path, and the loading / error states.
@@ -233,6 +234,7 @@ The previous main-page QA (slider drag/touch/keyboard, difference mode, chart fo
 - The A/B demonstration itself remains a synthetic forward model. The homepage, multi-frame and SimuScan pages all state the relevant limits.
 - The multi-frame study is offline and XY-only. The site reports the regressions, finite-frame bias, scan-start convention and lack of Z correction explicitly.
 - SimuScan uses the upstream SimuScan-AFMtools data and base weights under CC BY 4.0. The site carries the attribution and does not host the original upstream dataset or base weights. The recorded run outputs are in the research repository; the upstream CC BY 4.0 attribution applies to data and weights.
+- The detection companion on the SimuScan page is a separate controlled-heating run on source image 000040, not the 000073 severe sample from the SimuScan-Drift fine-tune. The page labels the separate Base, Clean FT and Drift FT arms and the one-run / base-training-overlap caveats.
 - The Structure lab is a separate exploratory browser tool, not part of the frozen A/B validation. It implements only the forward, dry synth-afm height kernel plus the recorded A/B hold-phase drift, and it is not the original JAX package.
 - The Structure lab is explicitly **dry and not in-liquid**. It has no solvent, buffer, hydration, support or liquid-phase tip–sample interactions. A crystal structure rendered this way is an exploratory illustration, not a rigorous biological AFM prediction. In-liquid modeling is future work.
 - The Structure lab credits synth-afm and RCSB PDB 1AEI on the page and in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). The 1AEI file is an unmodified coordinate download, not an AFM image; orientation and z-leveling are viewing conveniences.
@@ -248,5 +250,6 @@ The previous main-page QA (slider drag/touch/keyboard, difference mode, chart fo
 - Multi-frame data and report: recorded `predictive_drift_bench/outputs/*.csv` and `REPORT.md`.
 - SimuScan figures: `simuscan_drift/docs/images/simuscan_detection_comparison.png` and the built-in geometry demo.
 - SimuScan data: `simuscan_drift/docs/results/simuscan_geometric_metrics.csv`; the web copy of the evaluation report is the recorded report with local filesystem paths normalised and a short note identifying it as a web copy.
+- Detection companion figure: `docs/assets/img/research/detection-companion-figure5-zoom.webp` is a web derivative of `heat_bends_detection/outputs/run_20261217_heat_bends_detection/figures/Figure5.png`; `docs/assets/downloads/Detection_Companion_Figure5.pdf` is a byte-identical copy of the source Figure 5 PDF. The full-frame backup is linked to the public repository rather than embedded.
 - New site code: `docs/assets/css/research.css`, `docs/assets/js/research.js`, `docs/assets/js/research-data.js`, `docs/assets/img/research/`, and the study HTML pages.
 - Structure lab: `docs/structure.html`, `docs/assets/css/structure.css`, `docs/assets/js/structure.js`, `docs/assets/js/structure-kernel.js` (adapted from synth-afm), `docs/assets/js/structure-data.js` (recorded A/B drift arrays), `docs/assets/data/structures/1AEI.pdb` (RCSB PDB 1AEI) and `docs/assets/img/social-card-structure.png`. The browser kernel is the forward, dry synth-afm height mapping; it is not the original JAX package.

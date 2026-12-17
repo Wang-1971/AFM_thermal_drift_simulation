@@ -1275,6 +1275,21 @@
   margin-top: 1.2rem;
 }
 
+.companion-body {
+  margin-top: clamp(1.5rem, 2.5vw, 2.2rem);
+}
+
+.companion-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.8rem;
+  margin-top: 1.2rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.5;
+}
+
 .study-note code,
 .study-copy code,
 .study-list code {
