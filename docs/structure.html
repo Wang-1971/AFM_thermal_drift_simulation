@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Structure lab — synth-afm × thermal drift — AFM Thermal Digital Twin</title>
+  <meta name="description" content="A dry, structure-derived browser lab: upload a PDB/mmCIF structure, generate a synth-afm height map, and apply thermal drift from the main study's simulated heating protocols A and B. Not an in-liquid simulation. Includes RCSB PDB 1AEI.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#061a20">
+  <link rel="canonical" href="https://wang-1971.github.io/AFM_thermal_drift_simulation/structure.html">
+  <meta property="og:title" content="Structure lab — synth-afm × thermal drift">
+  <meta property="og:description" content="Bring a PDB/mmCIF structure into a dry, structure-derived browser lab: synth-afm height map plus thermal drift from the main study's simulated heating protocols A and B. Not an in-liquid simulation.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://wang-1971.github.io/AFM_thermal_drift_simulation/structure.html">
+  <meta property="og:image" content="https://wang-1971.github.io/AFM_thermal_drift_simulation/assets/img/social-card-structure.png">
+  <meta property="og:image:alt" content="Dark title card: Bring a structure into the drift, with clean and drifted 1AEI height maps.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://wang-1971.github.io/AFM_thermal_drift_simulation/assets/img/social-card-structure.png">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/research.css">
+  <link rel="stylesheet" href="assets/css/structure.css">
+  <script defer src="assets/js/structure-data.js"></script>
+  <script defer src="assets/js/structure-kernel.js"></script>
+  <script defer src="assets/js/site.js"></script>
+  <script defer src="assets/js/structure.js"></script>
+</head>
+<body class="study-page structure-page">
+  <a class="skip-link" href="#main">Skip to the main content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="AFM Thermal Digital Twin — main story">
+        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="1" y="1" width="46" height="46" rx="13" fill="#0b2f36" stroke="rgba(251,247,236,.18)"/>
+          <path d="M9 31c5.5 0 6.5-17 12-17s5.8 17 11.5 17 6-17 12-17" fill="none" stroke="#fbf7ec" stroke-width="2.1" stroke-linecap="round"/>
+          <path d="M9 37c5 0 6-10 11-10s5.4 10 10.5 10 5.4-10 10.5-10" fill="none" stroke="#63d5c5" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+          <path d="M31 7v10l-2.2 3.6" fill="none" stroke="#f1b35d" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="28.8" cy="22.2" r="2" fill="#f1b35d"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">AFM Thermal</span>
+          <span class="brand__sub">Digital Twin</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html#puzzle">The puzzle</a></li>
+          <li><a href="index.html#clock">Scan clock</a></li>
+          <li><a href="index.html#result">The result</a></li>
+          <li><a href="index.html#evidence">Evidence</a></li>
+          <li><a href="index.html#reproduce">Reproduce</a></li>
+          <li><a href="multiframe.html">Multi-frame</a></li>
+          <li><a href="simuscan.html">SimuScan</a></li>
+          <li><a href="structure.html" aria-current="page">Structure</a></li>
+        </ul>
+        <a class="nav-download" href="assets/downloads/AFM_Digital_Twin_Demo_Final.zip" download>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download package
+        </a>
+      </nav>
+
+      <a class="header-download" href="assets/downloads/AFM_Digital_Twin_Demo_Final.zip" download>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Package</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span class="sr-only">Open navigation</span>
+        <svg class="nav-toggle__open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <svg class="nav-toggle__close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="noscript">The structure lab needs JavaScript for local PDB/mmCIF parsing, height simulation and thermal drift. The methodology, sample source and limitations remain below.</div>
+  </noscript>
+
+  <main id="main">
+    <section class="study-hero" id="top" aria-labelledby="study-title">
+      <div class="container study-hero__inner">
+        <a class="study-hero__back" href="index.html">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H4M9 5l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back to When Heat Bends the Image
+        </a>
+
+        <div class="study-hero__grid">
+          <div class="study-hero__copy">
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Interactive lab · structure → height map → thermal drift</p>
+            <h1 class="study-hero__title" id="study-title">Bring a structure into the <em>drift</em>.</h1>
+            <p class="study-hero__dek">Upload a PDB/mmCIF structure, render a high-speed atomic force microscopy (HS-AFM)-like height map with the synth-afm tip-dilation kernel, and apply the recorded thermal drift from the main study’s two simulated heating protocols — locally in your browser.</p>
+            <p class="study-hero__definition"><strong>A/B</strong> means those two simulated heating programs: A, a 180&nbsp;s ramp at 0.1111&nbsp;°C/s; B, a 257&nbsp;s ramp at 0.07782&nbsp;°C/s. The drift trajectories and structure height map are synthetic, not measured with an AFM.</p>
+            <div class="study-hero__tags" aria-label="Structure lab scope">
+              <span class="study-tag">PDB / mmCIF</span>
+              <span class="study-tag">Runs locally</span>
+              <span class="study-tag">synth-afm kernel port</span>
+              <span class="study-tag">Dry model</span>
+              <span class="study-tag">A / B drift</span>
+            </div>
+            <div class="study-hero__actions">
+              <a class="btn btn--light" href="#lab">Open the workbench
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn--outline" href="assets/data/structures/1AEI.pdb" download>Download 1AEI PDB</a>
+            </div>
+            <p class="study-hero__fineprint">Built-in sample: annexin XII hexamer, RCSB PDB 1AEI. No file leaves your browser. This is not a measured AFM image and does not model in-liquid conditions.</p>
+          </div>
+
+          <aside class="study-brief" aria-labelledby="lab-brief-title">
+            <p class="study-brief__label">How it works</p>
+            <h2 id="lab-brief-title">Structure → HS-AFM → drift.</h2>
+            <ol class="study-brief__list">
+              <li><strong>Parse</strong> a PDB/mmCIF structure locally and assign the synth-afm van der Waals radii.</li>
+              <li><strong>Image</strong> the atoms with a JavaScript port of synth-afm’s spherical-tip, log-sum-exp height kernel.</li>
+              <li><strong>Drift</strong> the map with the recorded A/B hold-phase displacement over the scan duration you choose.</li>
+            </ol>
+            <p class="study-brief__foot">The original JAX package is not running in the browser. Scanning-lag movies, dynamics, force maps, substrate tilt, solvent, hydration and in-liquid conditions are not included.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <nav class="study-toc" aria-label="On this page">
+      <div class="container study-toc__inner">
+        <span class="study-toc__label">On this page</span>
+        <a href="#lab">Workbench</a>
+        <a href="#method">Method</a>
+        <a href="#limits">Scope &amp; limits</a>
+        <a href="#source">Source</a>
+      </div>
+    </nav>
+
+    <section class="study-section study-section--paper" id="lab" aria-labelledby="lab-title">
+      <div class="container">
+        <header class="study-head">
+          <p class="kicker"><span class="kicker__num">01</span> Workbench</p>
+          <h2 class="study-title" id="lab-title">1AEI in the browser.</h2>
+          <p class="study-dek">The built-in demo is the annexin XII hexamer from RCSB PDB 1AEI (six chains). Replace it with your own PDB/mmCIF, choose a scan duration, and compare the clean and thermally drifted height maps.</p>
+        </header>
+
+        <p class="study-callout study-callout--amber"><strong>Not an in-liquid simulation.</strong> This lab is a dry, structure-derived height model: it has no solvent, buffer, hydration layer, solid support or liquid-phase tip–sample interaction. A crystal structure rendered this way is an exploratory illustration, not a rigorous prediction of a biological AFM specimen. In-liquid modeling is future work.</p>
+
+        <div class="structure-lab" data-structure-lab>
+          <aside class="lab-controls" aria-label="Structure simulation controls">
+            <div class="lab-upload">
+              <input class="sr-only" type="file" id="structure-file" accept=".pdb,.ent,.cif,.mmcif" data-lab-file>
+              <button class="lab-drop" type="button" data-lab-open-file aria-describedby="lab-upload-note">
+                <span class="lab-drop__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 16V5m0 0-4.5 4.5M12 5l4.5 4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="lab-drop__text">
+                  <strong>Choose or drop a PDB/mmCIF file</strong>
+                  <small>ATOM / HETATM coordinates are parsed locally.</small>
+                </span>
+              </button>
+              <p class="lab-upload__note" id="lab-upload-note">PyMOL <code>.pse</code> sessions are not parsed. Export a PDB/mmCIF coordinate file from PyMOL and upload that instead. First model only; water is excluded.</p>
+              <div class="lab-upload__actions">
+                <button class="lab-quiet" type="button" data-lab-use-sample>Reload the 1AEI demo</button>
+                <a class="text-link" href="https://www.rcsb.org/structure/1AEI" target="_blank" rel="noopener">RCSB PDB 1AEI ↗</a>
+              </div>
+              <p class="lab-fileinfo" data-lab-fileinfo>Loading RCSB PDB 1AEI…</p>
+            </div>
+
+            <fieldset class="lab-fieldset">
+              <legend>Thermal drift</legend>
+              <div class="lab-field">
+                <span class="lab-field__label" id="lab-protocol-label">Protocol</span>
+                <div class="segmented segmented--light" role="group" aria-labelledby="lab-protocol-label">
+                  <button type="button" data-lab-protocol="A" aria-pressed="true">A · fast</button>
+                  <button type="button" data-lab-protocol="B" aria-pressed="false">B · 0.7×</button>
+                </div>
+              </div>
+              <div class="lab-field">
+                <label class="lab-field__label" for="structure-duration">Scan duration</label>
+                <div class="lab-duration">
+                  <input class="lab-input lab-input--number" id="structure-duration" type="number" min="0.5" max="240" step="0.5" value="1" inputmode="decimal" data-lab-duration>
+                  <span class="lab-field__unit">s</span>
+                </div>
+                <div class="lab-presets" aria-label="Scan duration presets">
+                  <button class="lab-preset" type="button" data-lab-duration-preset="1">1 s · HS-AFM</button>
+                  <button class="lab-preset" type="button" data-lab-duration-preset="10">10 s</button>
+                  <button class="lab-preset" type="button" data-lab-duration-preset="240">240 s · main window</button>
+                </div>
+                <p class="lab-hint">The scan starts at hold onset. Longer windows can move a small structure image out of frame.</p>
+              </div>
+            </fieldset>
+
+            <details class="lab-advanced">
+              <summary>Height-map settings</summary>
+              <div class="lab-advanced__body">
+                <div class="lab-grid2">
+                  <div class="lab-field">
+                    <label class="lab-field__label" for="structure-pixel">Pixel size (Å)</label>
+                    <select class="lab-input" id="structure-pixel" data-lab-pixel>
+                      <option value="1">1.0</option>
+                      <option value="1.5" selected>1.5</option>
+                      <option value="2">2.0</option>
+                      <option value="3">3.0</option>
+                      <option value="4">4.0</option>
+                    </select>
+                  </div>
+                  <div class="lab-field">
+                    <label class="lab-field__label" for="structure-tip">Tip radius (Å)</label>
+                    <div class="lab-range-row">
+                      <input id="structure-tip" type="range" min="5" max="40" step="1" value="20" data-lab-tip>
+                      <output class="lab-output" data-lab-tip-value>20 Å</output>
+                    </div>
+                  </div>
+                </div>
+                <div class="lab-field">
+                  <label class="lab-field__label" for="structure-noise">Height noise (Å)</label>
+                  <div class="lab-range-row">
+                    <input id="structure-noise" type="range" min="0" max="1" step="0.05" value="0.2" data-lab-noise>
+                    <output class="lab-output" data-lab-noise-value>0.20 Å</output>
+                  </div>
+                </div>
+                <div class="lab-grid2">
+                  <label class="lab-toggle"><input type="checkbox" checked data-lab-auto-orient><span>Auto-orient (principal axes)</span></label>
+                  <label class="lab-toggle"><input type="checkbox" checked data-lab-auto-level><span>Auto-level z</span></label>
+                  <label class="lab-toggle"><input type="checkbox" checked data-lab-include-hetatm><span>Include HETATM</span></label>
+                  <label class="lab-toggle"><input type="checkbox" checked data-lab-include-z><span>Apply Z drift</span></label>
+                </div>
+                <div class="lab-grid3">
+                  <div class="lab-field">
+                    <label class="lab-field__label" for="structure-rx">Tilt X (°)</label>
+                    <input class="lab-input lab-input--number" id="structure-rx" type="number" min="-180" max="180" step="5" value="0" inputmode="numeric" data-lab-rx>
+                  </div>
+                  <div class="lab-field">
+                    <label class="lab-field__label" for="structure-ry">Tilt Y (°)</label>
+                    <input class="lab-input lab-input--number" id="structure-ry" type="number" min="-180" max="180" step="5" value="0" inputmode="numeric" data-lab-ry>
+                  </div>
+                  <div class="lab-field">
+                    <label class="lab-field__label" for="structure-rz">Tilt Z (°)</label>
+                    <input class="lab-input lab-input--number" id="structure-rz" type="number" min="-180" max="180" step="5" value="0" inputmode="numeric" data-lab-rz>
+                  </div>
+                </div>
+                <p class="lab-hint">Auto-orient places the smallest-variance principal axis along z, then manual tilt is applied. Auto-level places the lowest atomic sphere on the substrate.</p>
+              </div>
+            </details>
+
+            <div class="lab-actions">
+              <button class="btn btn--ink" type="button" data-lab-render>Render height map</button>
+              <button class="lab-quiet" type="button" data-lab-reset>Reset defaults</button>
+            </div>
+          </aside>
+
+          <div class="lab-stage">
+            <div class="lab-toolbar">
+              <div class="segmented segmented--light" role="group" aria-label="Preview mode">
+                <button type="button" data-lab-mode="height" aria-pressed="true">Height maps</button>
+                <button type="button" data-lab-mode="difference" aria-pressed="false">Difference</button>
+              </div>
+              <div class="lab-downloads">
+                <button class="lab-quiet" type="button" data-lab-download="clean" disabled>Clean PNG</button>
+                <button class="lab-quiet" type="button" data-lab-download="drift" disabled>Drifted PNG</button>
+              </div>
+            </div>
+
+            <div class="lab-view" data-lab-view>
+              <div class="lab-height-view" data-lab-height-view>
+                <div class="viewer__map lab-compare" data-lab-compare style="--reveal: 55%;">
+                  <canvas class="map-layer" width="103" height="103" role="img" aria-label="Clean synthetic HS-AFM height map" data-lab-clean></canvas>
+                  <canvas class="map-layer map-layer--overlay" width="103" height="103" role="img" aria-label="Thermally drifted synthetic HS-AFM height map" data-lab-drift></canvas>
+                  <span class="map-tag map-tag--left">Clean synth-AFM</span>
+                  <span class="map-tag map-tag--right" data-tone="a" data-lab-drift-label>A drift</span>
+                  <span class="compare-divider" aria-hidden="true"></span>
+                  <span class="compare-handle" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <input class="compare-range" type="range" min="0" max="100" step="1" value="55" aria-label="Reveal split between the clean and thermally drifted height maps" data-lab-reveal>
+                </div>
+              </div>
+
+              <div class="lab-diff-view" data-lab-diff-view hidden>
+                <div class="viewer__map lab-diff-map">
+                  <canvas class="map-layer" width="103" height="103" role="img" aria-label="Thermal drift difference map: drifted minus clean" data-lab-diff></canvas>
+                  <span class="map-tag map-tag--left">Drifted − clean</span>
+                </div>
+              </div>
+
+              <div class="lab-loading" data-lab-loading>
+                <span class="lab-loading__spinner" aria-hidden="true"></span>
+                <span data-lab-loading-text>Preparing the 1AEI demo…</span>
+              </div>
+            </div>
+
+            <div class="lab-scales">
+              <div class="lab-scale" data-lab-height-scale>
+                <span class="lab-scale__label">Height (Å)</span>
+                <span class="lab-scale__bar lab-scale__bar--height" aria-hidden="true"></span>
+                <span class="lab-scale__range"><span data-lab-height-min>0</span> – <span data-lab-height-max>0</span></span>
+              </div>
+              <div class="lab-scale" data-lab-diff-scale hidden>
+                <span class="lab-scale__label">Drift − clean (Å)</span>
+                <span class="lab-scale__bar lab-scale__bar--diff" aria-hidden="true"></span>
+                <span class="lab-scale__range"><span data-lab-diff-min>0</span> – <span data-lab-diff-max>0</span></span>
+              </div>
+            </div>
+
+            <div class="lab-readout" aria-live="polite">
+              <div class="lab-stat"><span>Atoms</span><strong data-lab-stat-atoms>—</strong></div>
+              <div class="lab-stat"><span>Grid</span><strong data-lab-stat-grid>—</strong></div>
+              <div class="lab-stat"><span>Field of view</span><strong data-lab-stat-fov>—</strong></div>
+              <div class="lab-stat"><span>End-of-scan drift</span><strong data-lab-stat-drift>—</strong></div>
+            </div>
+            <p class="lab-status" data-lab-message role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section study-section--sand" id="method" aria-labelledby="method-title">
+      <div class="container">
+        <header class="study-head">
+          <p class="kicker"><span class="kicker__num">02</span> Method</p>
+          <h2 class="study-title" id="method-title">The synth-afm kernel, ported for the browser.</h2>
+          <p class="study-dek">The structure lab uses the same spherical-tip, log-sum-exp height mapping as synth-afm’s <code>tip_sample_height_map</code>, with the recorded A/B thermal drift applied afterwards.</p>
+        </header>
+
+        <div class="study-split lab-method-block">
+          <div class="study-copy">
+            <p class="study-lead">synth-afm represents each atom as a van der Waals sphere and each image pixel as the highest point reached by a spherical tip of radius <em>R</em><sub>tip</sub> as it touches those spheres.</p>
+            <p>For atom <em>i</em> at horizontal distance <em>d</em><sub>i</sub> from a pixel, the tip-centre height is <em>z</em><sub>i</sub> + √((<em>r</em><sub>i</sub> + <em>R</em><sub>tip</sub>)² − <em>d</em><sub>i</sub>²). A log-sum-exp combines the atom contributions with smoothness <em>s</em> = 0.5 Å; subtracting <em>R</em><sub>tip</sub> and clamping at zero gives the measured height.</p>
+            <p class="lab-formula" aria-label="Tip-dilation height formula"><span>H(x, y) = s · ln Σ<sub>i</sub> exp( (z<sub>i</sub> + √((r<sub>i</sub> + R<sub>tip</sub>)² − d<sub>i</sub>²)) / s ) − R<sub>tip</sub></span></p>
+            <p>The van der Waals radii are H 1.20, C 1.70, N 1.55, O 1.52, P 1.80 and S 1.80 Å, with 1.70 Å for unlisted elements, as in synth-afm’s <code>constants.py</code>. The default tip radius is 20 Å.</p>
+            <p>This page implements the forward height kernel only. It does not run JAX, perform gradient fitting, or reproduce synth-afm’s scanning-lag movies, conformational trajectories, substrate tilt or force maps.</p>
+          </div>
+
+          <aside class="study-facts" aria-labelledby="kernel-facts-title">
+            <p class="study-facts__label">Kernel port</p>
+            <h3 id="kernel-facts-title">What is reused</h3>
+            <ul>
+              <li><span>Height model</span><strong>tip sample height map</strong></li>
+              <li><span>Tip radius default</span><strong>20 Å</strong></li>
+              <li><span>Smoothness</span><strong>0.5 Å</strong></li>
+              <li><span>van der Waals table</span><strong>synth-afm constants</strong></li>
+              <li><span>Noise</span><strong>optional Gaussian</strong></li>
+              <li><span>Auto-orient</span><strong>principal axes</strong></li>
+              <li><span>Runtime</span><strong>JavaScript</strong></li>
+              <li><span>Environment</span><strong>dry; no solvent</strong></li>
+              <li><span>Backend</span><strong>none</strong></li>
+            </ul>
+            <p class="study-note">The browser port is adapted from <a href="https://github.com/elkins-lab/synth-afm" target="_blank" rel="noopener">elkins-lab/synth-afm</a>, which declares the MIT license.</p>
+          </aside>
+        </div>
+
+        <div class="study-split study-split--reverse lab-method-block">
+          <div class="study-copy">
+            <p class="study-lead">A and B are the two simulated heating programs defined in the main study. The drift values come from the recorded hold-phase trajectories, starting at hold onset.</p>
+            <p>For each image row, the scan duration is mapped to a row time and the relative drift components are interpolated from the recorded A/B trajectory. X/Y displacement is converted from nanometres to pixels using the chosen pixel size; the recorded Z offset is added to the image height. The scan starts at hold onset.</p>
+            <p>At the default 1 s HS-AFM-like frame, A has visibly more drift than B. The 240 s preset uses the same scan-window duration as the main A/B demonstration. Absolute thermal drift can be much larger than a small molecular field of view, and the page reports when samples fall outside the image.</p>
+            <p>This is a row-wise application of the recorded thermal trajectory, not a new scan model or a validated HS-AFM prediction. The verified A/B outputs remain unchanged.</p>
+          </div>
+
+          <aside class="study-facts" aria-labelledby="drift-facts-title">
+            <p class="study-facts__label">Thermal drift</p>
+            <h3 id="drift-facts-title">A/B hold-phase input</h3>
+            <ul>
+              <li><span>Protocol A</span><strong>180 s ramp</strong></li>
+              <li><span>Protocol B</span><strong>257 s ramp</strong></li>
+              <li><span>Start</span><strong>hold onset</strong></li>
+              <li><span>Scan duration</span><strong>0.5–240 s</strong></li>
+              <li><span>Lateral</span><strong>recorded dx / dy</strong></li>
+              <li><span>Vertical</span><strong>recorded dz</strong></li>
+              <li><span>Warp</span><strong>row-wise</strong></li>
+              <li><span>Source</span><strong>recorded trajectories</strong></li>
+            </ul>
+            <p class="study-note">The drift arrays are generated from <code>afm_thermal_digital_twin/results/fast_heating/trajectory.csv</code> and <code>slow_heating/trajectory.csv</code>. They are not a new experiment.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section study-section--paper" id="limits" aria-labelledby="limits-title">
+      <div class="container">
+        <header class="study-head">
+          <p class="kicker"><span class="kicker__num">03</span> Scope and limits</p>
+          <h2 class="study-title" id="limits-title">A structure explorer, not a measurement.</h2>
+          <p class="study-dek">This tool is exploratory and browser-local. It is deliberately separate from the frozen A/B evidence and from real-instrument claims.</p>
+        </header>
+
+        <div class="study-limits">
+          <div>
+            <h3>What it does</h3>
+            <ul class="study-list">
+              <li>Parses PDB/mmCIF coordinates locally, including all six 1AEI chains when HETATM is enabled.</li>
+              <li>Applies the synth-afm tip-dilation height kernel with its van der Waals radii and an optional noise field.</li>
+              <li>Applies the recorded A/B hold-phase thermal drift over a scan duration from 0.5 to 240 s.</li>
+              <li>Shows clean and drifted height maps with a shared scale, a difference view and PNG export.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>What it does not do</h3>
+            <ul class="study-list">
+              <li>Run the original JAX package, fitting, scanning-lag movies, molecular dynamics, substrate tilt or force maps.</li>
+              <li>Model in-liquid conditions: solvent, buffer, hydration layers, support and liquid-phase tip–sample interactions are absent, so this is not a rigorous biological AFM prediction.</li>
+              <li>Parse PyMOL <code>.pse</code> sessions; export a PDB/mmCIF coordinate file from PyMOL first.</li>
+              <li>Validate a structure against real AFM data, or model thermal drift of a real HS-AFM instrument.</li>
+              <li>Reproduce the main A/B frame exactly: it uses a row-wise trajectory approximation and user-selected scan times.</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="study-callout study-callout--amber"><strong>Scale warning.</strong> The A/B thermal twin’s drift was evaluated on a 1 µm scan. Applying a 240 s absolute drift to a 15 nm structure image can move much of the image out of view. Use the scan-duration control to compare a realistic HS-AFM-like frame with the longer main-study window; the page reports out-of-bounds sampling.</p>
+
+        <p class="study-note">The 1AEI sample is a crystal structure, not an AFM image, and this version is a dry model without solvent. Auto-orientation and z-leveling are provided as viewing conveniences; they are not part of the original synth-afm height kernel.</p>
+      </div>
+    </section>
+
+    <section class="study-section study-section--sand" id="source" aria-labelledby="source-title">
+      <div class="container">
+        <header class="study-head">
+          <p class="kicker"><span class="kicker__num">04</span> Source and attribution</p>
+          <h2 class="study-title" id="source-title">Standing on synth-afm.</h2>
+          <p class="study-dek">The browser kernel is a dependency-free adaptation of synth-afm’s height model. The original Python package remains the reference implementation for differentiable simulation and the features not included here.</p>
+        </header>
+
+        <div class="study-repro">
+          <div class="study-copy">
+            <p>The original package is <a href="https://github.com/elkins-lab/synth-afm" target="_blank" rel="noopener">elkins-lab/synth-afm</a> by George Elkins, a JAX-powered toolkit for differentiable HS-AFM simulation. Its repository metadata and documentation declare the MIT license.</p>
+            <p>This site’s <a href="assets/js/structure-kernel.js">structure-kernel.js</a> adapts the tip-dilation height kernel and the van der Waals table, and adds local PDB/mmCIF parsing, orientation and the thermal-drift overlay. The JAX package is not imported or executed by the browser.</p>
+            <p>The built-in structure is <a href="https://www.rcsb.org/structure/1AEI" target="_blank" rel="noopener">RCSB PDB 1AEI</a>, the annexin XII hexamer. Primary citation: Luecke, H., Chang, B. T., Mailliard, W. S., Schlaepfer, D. D. &amp; Haigler, H. T., <em>Nature</em> <strong>378</strong>, 512–515 (1995), <a href="https://doi.org/10.1038/378512A0" target="_blank" rel="noopener">doi:10.1038/378512A0</a>.</p>
+            <p>Thermal drift uses the recorded A/B hold-phase trajectories in the local thermal digital twin. No experimental AFM data are involved.</p>
+          </div>
+
+          <div class="terminal" aria-label="Reference synth-afm Python kernel call">
+            <div class="terminal__bar">
+              <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal__title">synth-afm reference</span>
+              <button class="copy-button" type="button" data-copy-target="#synthafm-code">Copy</button>
+            </div>
+            <pre><code id="synthafm-code"><span class="tok-comment"># Reference kernel call; the browser adds auto-orientation
+# and the A/B drift overlay on top of this height map.</span>
+<span class="tok-cmd">from</span> synth_afm.io <span class="tok-cmd">import</span> load_coords_and_radii
+<span class="tok-cmd">from</span> synth_afm.simulator <span class="tok-cmd">import</span> AFMSimulator
+
+coords, radii = load_coords_and_radii(<span class="tok-str">"1AEI.pdb"</span>)
+sim = AFMSimulator(pixel_size=1.5, grid_size=(103, 103), tip_radius=20.0)
+height_map = sim.scan(coords, radii)</code></pre>
+            <p class="terminal__note">The reference call uses the raw PDB coordinates and a fixed grid; it does not reproduce the browser’s principal-axis orientation or drift. See the upstream quickstart for JAX, scanning-lag and dynamics examples.</p>
+          </div>
+        </div>
+
+        <div class="next-studies">
+          <nav class="next-grid" aria-label="Related studies">
+            <a class="next-card" href="index.html">
+              <span class="next-card__label">Main study</span>
+              <span class="next-card__title">When Heat Bends the Image</span>
+              <span class="next-card__text">The thermal twin, the A/B result and the interactive reference-vs-distorted map.</span>
+              <span class="next-card__link">Return to the story
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H4M9 5l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+            <a class="next-card" href="index.html#follow-on">
+              <span class="next-card__label">Extensions and lab</span>
+              <span class="next-card__title">Multi-frame and SimuScan</span>
+              <span class="next-card__text">The offline XY drift-estimation benchmark and the drift-augmented SimuScan detection study.</span>
+              <span class="next-card__link">Browse the extensions
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="index.html" aria-label="AFM Thermal Digital Twin — main story">
+            <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="1" y="1" width="46" height="46" rx="13" fill="#0b2f36" stroke="rgba(251,247,236,.18)"/>
+              <path d="M9 31c5.5 0 6.5-17 12-17s5.8 17 11.5 17 6-17 12-17" fill="none" stroke="#fbf7ec" stroke-width="2.1" stroke-linecap="round"/>
+              <path d="M9 37c5 0 6-10 11-10s5.4 10 10.5 10 5.4-10 10.5-10" fill="none" stroke="#63d5c5" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+              <path d="M31 7v10l-2.2 3.6" fill="none" stroke="#f1b35d" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="28.8" cy="22.2" r="2" fill="#f1b35d"/>
+            </svg>
+            <span class="brand__text">
+              <span class="brand__name">AFM Thermal</span>
+              <span class="brand__sub">Digital Twin</span>
+            </span>
+          </a>
+          <p class="footer-statement">A structure is not a frozen image — and a synthetic height map is not a measurement.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html#puzzle">The puzzle</a>
+          <a href="index.html#clock">Scan clock</a>
+          <a href="index.html#result">The result</a>
+          <a href="index.html#evidence">Evidence</a>
+          <a href="index.html#reproduce">Reproduce</a>
+          <a href="multiframe.html">Multi-frame</a>
+          <a href="simuscan.html">SimuScan</a>
+          <a href="structure.html">Structure</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Browser-only structure demo · synth-afm kernel port · Dry, not in-liquid · No measured AFM data · Not part of the frozen A/B validation.</p>
+        <a class="footer-toplink" href="#top">Back to top
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V4M5 9l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

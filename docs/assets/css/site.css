@@ -673,6 +673,20 @@ ol {
   line-height: 1.62;
 }
 
+.hero__definition {
+  max-width: 52ch;
+  margin-top: 1rem;
+  padding-left: 0.85rem;
+  border-left: 2px solid rgba(99, 213, 197, 0.58);
+  color: rgba(251, 247, 236, 0.76);
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.hero__definition strong {
+  color: var(--cream);
+}
+
 .hero__compare-label {
   margin-top: 1.55rem;
   color: rgba(251, 247, 236, 0.58);
@@ -2137,7 +2151,7 @@ ol {
 
 .extension-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
 
@@ -2980,6 +2994,10 @@ ol {
 }
 
 @media (max-width: 980px) {
+  .extension-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   /* Avoid creating a containing block for the fixed full-screen nav drawer. */
   .site-header {
     background: rgba(6, 23, 28, 0.96);
