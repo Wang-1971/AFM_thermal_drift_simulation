@@ -1,0 +1,86 @@
+{
+  "benchmark_kind": "synthetic_inverse_problem",
+  "config": {
+    "random_seed": 202601,
+    "calibration_protocols": [
+      "P1",
+      "P2",
+      "P3",
+      "P6"
+    ],
+    "validation_protocols": [
+      "P4"
+    ],
+    "test_protocols": [
+      "P5"
+    ],
+    "n_instruments": 3,
+    "primary_instrument_id": "I0",
+    "perturb_hidden_in_nuisance_instruments": true,
+    "tau_holder_multiplier_range": [
+      0.5,
+      2.0
+    ],
+    "coupling_multiplier_range": [
+      0.7,
+      1.3
+    ],
+    "tau_hidden_multiplier_range": [
+      0.5,
+      2.0
+    ],
+    "gain_multiplier_range": [
+      0.8,
+      1.2
+    ],
+    "temperature_noise_std_C": 0.035,
+    "drift_noise_std_nm": [
+      0.75,
+      0.75,
+      0.2
+    ],
+    "noise_levels": [
+      [
+        "low",
+        0.5
+      ],
+      [
+        "nominal",
+        1.0
+      ],
+      [
+        "high",
+        2.5
+      ]
+    ],
+    "mismatch_mechanisms": [
+      "holder_coupling",
+      "ambient_fluctuation",
+      "extra_slow_mode",
+      "temperature_dependent_coupling",
+      "nonthermal_drift"
+    ],
+    "output_interval_s": 1.0
+  },
+  "protocols": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6"
+  ],
+  "instruments": [
+    "I0",
+    "I1",
+    "I2"
+  ],
+  "n_runs": 60,
+  "matched_runs": 30,
+  "mismatch_runs": 30,
+  "inverse_crime_categories": [
+    "matched",
+    "model_mismatch"
+  ],
+  "hidden_truth_policy": "Ground-truth parameters, states, and features are written separately and are not part of any ObservationDataset passed to a calibration routine."
+}

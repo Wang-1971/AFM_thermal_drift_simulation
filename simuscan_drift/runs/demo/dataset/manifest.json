@@ -1,0 +1,124 @@
+{
+  "package": "simuscan-drift",
+  "version": "0.1.0",
+  "generated_at": "2026-12-17T12:15:12.183255+00:00",
+  "source_dir": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\runs\\demo\\source",
+  "output_dir": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\runs\\demo\\dataset",
+  "seed": 2025,
+  "config": {
+    "frame_time_s": 15.0,
+    "fov_nm": 256.0,
+    "rotate_multiples_of_90": true,
+    "train_severity": [
+      0.5,
+      1.5
+    ],
+    "severity_levels": {
+      "mild": 0.5,
+      "medium": 1.0,
+      "severe": 1.5
+    },
+    "max_edge_step_px": 2.0,
+    "min_polygon_area_px2": 1.0,
+    "variants_train": 2,
+    "variants_val": 1,
+    "variants_test": 1,
+    "seed": 2025
+  },
+  "names": [
+    "ellipse",
+    "hexagon",
+    "square",
+    "triangle"
+  ],
+  "bank": {
+    "path": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\runs\\demo\\demo_bank.npz",
+    "sha256": "d7c1ed9dbb1f874432d60ad8971390a28d606ae38236aaa22006c858a94341a1"
+  },
+  "counts": {
+    "train": {
+      "source_images": 2,
+      "clean": 2,
+      "drift_variants": 4,
+      "total": 6
+    },
+    "val": {
+      "source_images": 2,
+      "clean": 2,
+      "drift_variants": 2,
+      "total": 4
+    },
+    "test_clean": {
+      "source_images": 2,
+      "clean": 2,
+      "total": 2
+    },
+    "test_drift_mild": {
+      "source_images": 2,
+      "variants_per_image": 1,
+      "total": 2
+    },
+    "test_drift_medium": {
+      "source_images": 2,
+      "variants_per_image": 1,
+      "total": 2
+    },
+    "test_drift_severe": {
+      "source_images": 2,
+      "variants_per_image": 1,
+      "total": 2
+    }
+  },
+  "source_label_stats": {
+    "train": {
+      "missing_label_files": 0,
+      "invalid_lines": 0,
+      "errors_sample": [],
+      "errors_count": 0
+    },
+    "val": {
+      "missing_label_files": 0,
+      "invalid_lines": 0,
+      "errors_sample": [],
+      "errors_count": 0
+    },
+    "test": {
+      "missing_label_files": 0,
+      "invalid_lines": 0,
+      "errors_sample": [],
+      "errors_count": 0
+    }
+  },
+  "drift_label_stats": {
+    "train": {
+      "total": 16,
+      "kept": 16,
+      "dropped": 0,
+      "clipped": 0
+    },
+    "val": {
+      "total": 8,
+      "kept": 8,
+      "dropped": 0,
+      "clipped": 0
+    },
+    "test_mild": {
+      "total": 8,
+      "kept": 8,
+      "dropped": 0,
+      "clipped": 0
+    },
+    "test_medium": {
+      "total": 8,
+      "kept": 8,
+      "dropped": 0,
+      "clipped": 0
+    },
+    "test_severe": {
+      "total": 8,
+      "kept": 8,
+      "dropped": 0,
+      "clipped": 0
+    }
+  }
+}

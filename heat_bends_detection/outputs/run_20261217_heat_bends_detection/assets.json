@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-12-17T13:51:36.972333+00:00",
+  "run_id": "run_20261217_heat_bends_detection",
+  "available_arms": [
+    "base",
+    "drift_ft",
+    "clean_ft"
+  ],
+  "arms": {
+    "base": {
+      "sha256": "d8a40f7f42857cf1bd005ba88f3c615f699256b2169894d370fee5dea9f3f5cd",
+      "size_bytes": 22502371,
+      "task": "detect",
+      "names": [
+        "rectangle",
+        "circle",
+        "triangle",
+        "hexagon"
+      ],
+      "checkpoint_date": "2025-03-20T08:49:07.490712",
+      "checkpoint_ultralytics_version": "8.3.93",
+      "checkpoint_license_field": "AGPL-3.0 (https://ultralytics.com/license)",
+      "train_args": {
+        "epochs": 64,
+        "imgsz": 512,
+        "batch": 64,
+        "freeze": null,
+        "device": 0,
+        "seed": 0,
+        "mosaic": 0.1,
+        "amp": true,
+        "workers": 8,
+        "deterministic": true,
+        "task": "detect",
+        "plots": true,
+        "cache": false,
+        "model_name": "yolov8s.pt",
+        "data_identifier": "./synthetic/dataset.yaml",
+        "project": "./results_yolo_trainig",
+        "name": "Mi_model_n"
+      },
+      "label": "base",
+      "logical_path": "../../SimuScan-AFMtools/AppAutomatitation/models/geometric.pt",
+      "origin": "upstream_original_checkpoint",
+      "origin_note": "Original SimuScan-AFMtools geometric.pt. The checkpoint records training data './synthetic/dataset.yaml'; that training set is not present locally and no itemized image list is available, so overlap with the evaluation test split is unknown.",
+      "test_split_overlap": "unknown; not documented in the local upstream repository"
+    },
+    "drift_ft": {
+      "sha256": "6d95460deace8e5cc7c4aadcfdd1ce1beee731878307124b602a044b723c0db7",
+      "size_bytes": 22469930,
+      "task": "detect",
+      "names": [
+        "rectangle",
+        "circle",
+        "triangle",
+        "hexagon"
+      ],
+      "checkpoint_date": "2026-12-17T12:35:10.366878+00:00",
+      "checkpoint_ultralytics_version": "8.4.244",
+      "checkpoint_license_field": "AGPL-3.0 (https://ultralytics.com/license)",
+      "train_args": {
+        "epochs": 3,
+        "imgsz": 256,
+        "batch": 8,
+        "freeze": 10,
+        "device": "cpu",
+        "seed": 2025,
+        "mosaic": 0.0,
+        "amp": false,
+        "workers": 0,
+        "deterministic": true,
+        "task": "detect",
+        "plots": true,
+        "cache": false,
+        "model_name": "geometric.pt",
+        "data_identifier": "<absolute training path omitted>",
+        "name": "quick"
+      },
+      "label": "drift_ft",
+      "logical_path": "../simuscan_drift/runs/simuscan_geometric/finetune/quick/weights/best.pt",
+      "origin": "historical_simuscan_drift_quick_checkpoint",
+      "origin_note": "Existing quick fine-tuned checkpoint from the SimuScan-Drift run. Training data was the 56-image train split with two random drift variants per image; the 16 test images were not used for training.",
+      "test_split_overlap": "none by source split (train-only source IDs)"
+    },
+    "clean_ft": {
+      "sha256": "b9a37f546996c516dc35536819ebb2bab77eb0d9cde6a29f34447c713ade02d4",
+      "size_bytes": 22469866,
+      "task": "detect",
+      "names": [
+        "rectangle",
+        "circle",
+        "triangle",
+        "hexagon"
+      ],
+      "checkpoint_date": "2026-12-17T13:30:09.723252+00:00",
+      "checkpoint_ultralytics_version": "8.4.244",
+      "checkpoint_license_field": "AGPL-3.0 (https://ultralytics.com/license)",
+      "train_args": {
+        "epochs": 3,
+        "imgsz": 256,
+        "batch": 8,
+        "freeze": 10,
+        "device": "cpu",
+        "seed": 2025,
+        "mosaic": 0.0,
+        "amp": false,
+        "workers": 0,
+        "deterministic": true,
+        "task": "detect",
+        "plots": true,
+        "cache": false,
+        "model_name": "geometric.pt",
+        "data_identifier": "outputs\\run_20261217_heat_bends_detection\\clean_control\\dataset\\dataset.yaml",
+        "project": "../../outputs/run_20261217_heat_bends_detection/clean_control/train",
+        "name": "quick"
+      },
+      "label": "clean_ft",
+      "logical_path": "outputs/run_20261217_heat_bends_detection/clean_control/train/quick/weights/best.pt",
+      "origin": "new_clean_control_checkpoint_in_this_run",
+      "origin_note": "Clean-only control trained in this run from geometric.pt with the same quick budget as the historical drift arm. The 16 test images were not used for training.",
+      "test_split_overlap": "none by source split (train-only source IDs)"
+    }
+  },
+  "class_mapping": {
+    "source_dataset_yaml": "../../SimuScan-AFMtools/datasets/20250922_174657_YOLO/dataset.yaml",
+    "source_dataset_yaml_sha256": "ec9dc0212d3f80f72f117d7dd15d8e868ff9072b6990f39355ba141ff3a5166f",
+    "source_names_from_yaml": [
+      "ellipse",
+      "hexagon",
+      "square",
+      "triangle"
+    ],
+    "source_names_expected": [
+      "ellipse",
+      "hexagon",
+      "square",
+      "triangle"
+    ],
+    "source_names_match": true,
+    "target_names_configured": [
+      "rectangle",
+      "circle",
+      "triangle",
+      "hexagon"
+    ],
+    "target_names_match_base_checkpoint": true,
+    "base_checkpoint_names": [
+      "rectangle",
+      "circle",
+      "triangle",
+      "hexagon"
+    ],
+    "class_map": {
+      "0": 1,
+      "1": 3,
+      "2": 0,
+      "3": 2
+    },
+    "class_map_is_bijection": true,
+    "semantic_pairs": {
+      "ellipse": "circle",
+      "hexagon": "hexagon",
+      "square": "rectangle",
+      "triangle": "triangle"
+    },
+    "class_map_matches_semantic_pairs": true,
+    "verified": true
+  },
+  "source_dataset": {
+    "dataset_dir": "../../SimuScan-AFMtools/datasets/20250922_174657_YOLO",
+    "split_image_counts": {
+      "train": 56,
+      "val": 8,
+      "test": 16
+    },
+    "expected_split_image_counts": {
+      "train": 56,
+      "val": 8,
+      "test": 16
+    },
+    "test_label_objects": 128,
+    "expected_test_label_objects": 128,
+    "split_counts_match": true,
+    "test_object_count_matches": true
+  },
+  "upstream_repository": {
+    "name": "SimuScan-AFMtools",
+    "local_commit": "dc74a54a29060b03a125b9b0a1ce9e93a5dd6af3",
+    "license_file": "../../SimuScan-AFMtools/LICENSE",
+    "license_note": "The upstream repository is distributed under CC BY 4.0. Ultralytics checkpoint metadata internally reports AGPL-3.0. Check upstream terms before redistributing any checkpoint or derived data."
+  },
+  "notes": {
+    "unknown_overlap": "The original geometric.pt training overlap with the 20250922_174657_YOLO test split is not documented locally and remains unknown.",
+    "preprocessing": "Input images are read as 8-bit grayscale, resized by the evaluator to the configured inference size, and no extra color conversion is applied."
+  },
+  "environment": {
+    "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+    "python_version": "3.9.25",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.0.2",
+      "scipy": "1.13.1",
+      "matplotlib": "3.9.4",
+      "pandas": "2.3.3",
+      "yaml": "6.0.3",
+      "PIL": "11.3.0",
+      "ultralytics": "8.4.244",
+      "torch": "2.8.0+cu126",
+      "cv2": "5.1.0"
+    }
+  }
+}

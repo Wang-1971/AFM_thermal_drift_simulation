@@ -1,0 +1,207 @@
+{
+  "phase": "3A.2",
+  "audit_kind": "phase3a1_preservation_and_cache",
+  "phase3a1_reproduction": {
+    "reproduced_metric_max_abs_differences": {
+      "A1_adaptive|T+XY_sparse_released": 0.0,
+      "A1_adaptive|T+XY_dense": 0.0,
+      "TCpl_nominal|T+XY_sparse_released": 0.0,
+      "TCpl_nominal|T+XY_dense": 0.0
+    },
+    "reproduced_primary": {
+      "comparison": "primary_nominal_adaptive_minus_TCpl_sparse_released",
+      "baseline_method": "TCpl_nominal",
+      "candidate_method": "A1_adaptive",
+      "track": "T+XY_sparse_released",
+      "kind": null,
+      "strength_name": null,
+      "n_groups": 10,
+      "mean_baseline_nm": 1.1676078444577747,
+      "mean_candidate_nm": 0.5365859041847896,
+      "mean_improvement_nm": 0.6310219402729847,
+      "median_improvement_nm": 0.3114798128245656,
+      "win_count": 6,
+      "ci_low_nm": 0.23616604562195762,
+      "ci_high_nm": 1.054331482861387
+    },
+    "reproduced_dense": {
+      "comparison": "adaptive_minus_TCpl_dense",
+      "baseline_method": "TCpl_nominal",
+      "candidate_method": "A1_adaptive",
+      "track": "T+XY_dense",
+      "kind": null,
+      "strength_name": null,
+      "n_groups": 10,
+      "mean_baseline_nm": 1.1676078444577747,
+      "mean_candidate_nm": 0.2888726139966081,
+      "mean_improvement_nm": 0.8787352304611662,
+      "median_improvement_nm": 0.6864476529149532,
+      "win_count": 10,
+      "ci_low_nm": 0.574731676954611,
+      "ci_high_nm": 1.2017427702506704
+    },
+    "reproduced_low": {
+      "comparison": "primary_strength_low",
+      "baseline_method": "TCpl_nominal",
+      "candidate_method": "A1_adaptive",
+      "track": "T+XY_sparse_released",
+      "kind": "strength",
+      "strength_name": "low",
+      "n_groups": 10,
+      "mean_baseline_nm": 0.718321109522407,
+      "mean_candidate_nm": 0.5187399830719317,
+      "mean_improvement_nm": 0.1995811264504753,
+      "median_improvement_nm": 0.0,
+      "win_count": 2,
+      "ci_low_nm": 0.0,
+      "ci_high_nm": 0.48030710757068584
+    },
+    "reproduced_matched_nominal": {
+      "comparison": "primary_strength_nominal",
+      "baseline_method": "TCpl_nominal",
+      "candidate_method": "A1_adaptive",
+      "track": "T+XY_sparse_released",
+      "kind": "strength",
+      "strength_name": "nominal",
+      "n_groups": 10,
+      "mean_baseline_nm": 0.031154314890922095,
+      "mean_candidate_nm": 0.031154314890922095,
+      "mean_improvement_nm": 0.0,
+      "median_improvement_nm": 0.0,
+      "win_count": 0,
+      "ci_low_nm": 0.0,
+      "ci_high_nm": 0.0
+    },
+    "reported_primary": {
+      "comparison": "primary_nominal_adaptive_minus_TCpl_sparse_released",
+      "baseline_method": "TCpl_nominal",
+      "candidate_method": "A1_adaptive",
+      "track": "T+XY_sparse_released",
+      "kind": NaN,
+      "strength_name": NaN,
+      "n_groups": 10,
+      "mean_baseline_nm": 1.1676078444577747,
+      "mean_candidate_nm": 0.5365859041847896,
+      "mean_improvement_nm": 0.6310219402729847,
+      "median_improvement_nm": 0.3114798128245656,
+      "win_count": 6,
+      "ci_low_nm": 0.23616604562195762,
+      "ci_high_nm": 1.054331482861387
+    },
+    "reported_dense": {
+      "comparison": "adaptive_minus_TCpl_dense",
+      "baseline_method": "TCpl_nominal",
+      "candidate_method": "A1_adaptive",
+      "track": "T+XY_dense",
+      "kind": NaN,
+      "strength_name": NaN,
+      "n_groups": 10,
+      "mean_baseline_nm": 1.1676078444577747,
+      "mean_candidate_nm": 0.2888726139966081,
+      "mean_improvement_nm": 0.8787352304611662,
+      "median_improvement_nm": 0.6864476529149532,
+      "win_count": 10,
+      "ci_low_nm": 0.574731676954611,
+      "ci_high_nm": 1.2017427702506704
+    },
+    "reported_low": {
+      "comparison": "primary_strength_low",
+      "baseline_method": "TCpl_nominal",
+      "candidate_method": "A1_adaptive",
+      "track": "T+XY_sparse_released",
+      "kind": "strength",
+      "strength_name": "low",
+      "n_groups": 10,
+      "mean_baseline_nm": 0.718321109522407,
+      "mean_candidate_nm": 0.5187399830719317,
+      "mean_improvement_nm": 0.1995811264504753,
+      "median_improvement_nm": 0.0,
+      "win_count": 2,
+      "ci_low_nm": 0.0,
+      "ci_high_nm": 0.48030710757068584
+    },
+    "reported_matched_nominal": {
+      "comparison": "primary_strength_nominal",
+      "baseline_method": "TCpl_nominal",
+      "candidate_method": "A1_adaptive",
+      "track": "T+XY_sparse_released",
+      "kind": "strength",
+      "strength_name": "nominal",
+      "n_groups": 10,
+      "mean_baseline_nm": 0.031154314890922095,
+      "mean_candidate_nm": 0.031154314890922095,
+      "mean_improvement_nm": 0.0,
+      "median_improvement_nm": 0.0,
+      "win_count": 0,
+      "ci_low_nm": 0.0,
+      "ci_high_nm": 0.0
+    },
+    "reported_prior_budget": {
+      "fallback_mean_pixel_rmse_xy_nm": 0.231941372342548,
+      "adaptive_minus_fallback_nm": 0.0
+    },
+    "reported_sparse_window": {
+      "mean_improvement_nm": 0.0,
+      "fallback_mean_nm": 1.1676078444577747,
+      "adaptive_mean_nm": 1.1676078444577747
+    },
+    "reported_ridge_screen": {
+      "pilot_baseline_pixel_rmse_nm": 0.5365859041847896,
+      "pilot_ridge_pixel_rmse_nm": 0.5410828090086232,
+      "alpha": 1000.0
+    },
+    "primary_mean_difference_nm": 0.0,
+    "dense_mean_difference_nm": 0.0,
+    "low_mean_difference_nm": 0.0,
+    "matched_nominal_mean_difference_nm": 0.0,
+    "reproduction_pass": true
+  },
+  "phase3a1_audit": {
+    "reproduction_pass": true,
+    "original_results_unchanged": true,
+    "latent_runs": 100,
+    "observer_rows": 620,
+    "sparse_fallbacks": 310,
+    "dense_rejections": 150,
+    "dense_acceptances": 160,
+    "sealed_protocols_accessed": false
+  },
+  "phase3a1_ridge_summary": {
+    "pilot_baseline_pixel_rmse_nm": 0.5365859041847896,
+    "pilot_ridge_pixel_rmse_nm": 0.5410828090086232,
+    "alpha": 1000.0,
+    "neural_network_trained": false,
+    "sealed_protocols_accessed": false
+  },
+  "cache_audit": {
+    "preserved_phase3a_cache_discrepancy": {
+      "protocol_repeated": true,
+      "protocol": "P1",
+      "same_noise_seeds": false,
+      "max_abs_theta_difference_cached_vs_fresh": 0.05137879708356566,
+      "cache_key_includes_observation_history": false,
+      "finding": "The preserved Phase 3A Phase3ARunner._t_context cache key contains protocol, thermal parameters, t0 and frame duration, but not the holder-temperature observation history. Runs with the same protocol reuse the first run's temperature-conditioned context. The exact 3A reproduction reproduces this implementation behavior. Phase 3A.1 clears this cache for every run and prior-calibration trajectory."
+    },
+    "history_aware_temperature_cache": {
+      "different_histories_produce_distinct_contexts": true,
+      "different_history_theta_max_abs_difference": 0.11741976851760176,
+      "cached_vs_uncached_history1_max_abs_difference": 0.0,
+      "cached_vs_uncached_history2_max_abs_difference": 0.0,
+      "cached_vs_uncached_equivalent": true
+    },
+    "history_aware_measurement_cache": {
+      "same_key_cached_vs_fresh_max_abs_difference": 0.0,
+      "different_seed_measurements_differ": true,
+      "cache_hits": 1,
+      "cache_misses": 2
+    },
+    "note": "Phase 3A.2 uses content-addressed keys for both the temperature context and the measurement history. The preserved Phase 3A cache behavior is reported only as an audit finding; the original 3A results are not modified."
+  },
+  "preservation": {
+    "phase3a1_outputs_preserved": true,
+    "original_phase3a_outputs_preserved": true,
+    "legacy_tests_not_modified": true,
+    "sealed_protocols_accessed": false
+  },
+  "runtime_s": 86.8828222000011
+}

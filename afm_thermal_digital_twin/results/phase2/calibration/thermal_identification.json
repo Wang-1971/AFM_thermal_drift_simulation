@@ -1,0 +1,236 @@
+{
+  "tau_hat_s": [
+    64.53729474964376,
+    62.601318004793036,
+    90.80118971540347,
+    100.70058896966837
+  ],
+  "tau_initial_s": [
+    35.0,
+    70.0,
+    100.0,
+    150.0
+  ],
+  "tau_lower_bounds_s": [
+    3.5,
+    7.0,
+    10.0,
+    15.0
+  ],
+  "tau_upper_bounds_s": [
+    350.0,
+    700.0,
+    1000.0,
+    1500.0
+  ],
+  "active_sensor_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "active_tau_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "estimate_sensor_biases": false,
+  "bias_hat_C": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "initial_guesses_s": [
+    [
+      27.999999999999996,
+      56.00000000000002,
+      79.99999999999997,
+      119.99999999999997
+    ],
+    [
+      34.99999999999999,
+      70.00000000000003,
+      100.00000000000004,
+      149.99999999999997
+    ],
+    [
+      42.00000000000001,
+      83.99999999999999,
+      119.99999999999997,
+      180.0
+    ]
+  ],
+  "convergence": {
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "cost": 15550.293544116057,
+    "nfev": 5,
+    "optimality": 0.016411652320355734,
+    "n_starts": 3,
+    "successful_starts": 3,
+    "jacobian_rank": 4,
+    "jacobian_singular_values": [
+      6493.461949506691,
+      6051.377991256226,
+      4722.803231825044,
+      4615.117858767384
+    ]
+  },
+  "per_start": [
+    {
+      "start_index": 0,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "cost": 15550.293544116057,
+      "nfev": 5,
+      "njev": 5,
+      "optimality": 0.016411652320355734,
+      "initial_guess_s": [
+        27.999999999999996,
+        56.00000000000002,
+        79.99999999999997,
+        119.99999999999997
+      ],
+      "estimated_s": [
+        64.53729474964376,
+        62.601318004793036,
+        90.80118971540347,
+        100.70058896966837
+      ],
+      "runtime_s": 1.2209583000076236,
+      "error": null
+    },
+    {
+      "start_index": 1,
+      "success": true,
+      "status": 3,
+      "message": "`xtol` termination condition is satisfied.",
+      "cost": 15550.29354411616,
+      "nfev": 7,
+      "njev": 5,
+      "optimality": 0.20660571352613788,
+      "initial_guess_s": [
+        34.99999999999999,
+        70.00000000000003,
+        100.00000000000004,
+        149.99999999999997
+      ],
+      "estimated_s": [
+        64.53729476050998,
+        62.60131799689195,
+        90.80118971596525,
+        100.700589224417
+      ],
+      "runtime_s": 1.2770168999995803,
+      "error": null
+    },
+    {
+      "start_index": 2,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "cost": 15550.293544116283,
+      "nfev": 6,
+      "njev": 6,
+      "optimality": 0.003357710871559777,
+      "initial_guess_s": [
+        42.00000000000001,
+        83.99999999999999,
+        119.99999999999997,
+        180.0
+      ],
+      "estimated_s": [
+        64.53729475154819,
+        62.60131800576667,
+        90.80118972441333,
+        100.70058896793529
+      ],
+      "runtime_s": 1.4047137000015937,
+      "error": null
+    }
+  ],
+  "residual_statistics": {
+    "n": 31336,
+    "mean_C": 4.902865186887602e-05,
+    "std_C": 0.034868804628438374,
+    "rms_C": 0.03486828272411855,
+    "median_C": 8.517325198198478e-05,
+    "p05_C": -0.05713567354577709,
+    "p95_C": 0.05749807351201763,
+    "lag1_autocorrelation": -0.004368939804596757
+  },
+  "covariance_log_tau": [
+    [
+      4.48332576503224e-08,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      4.694987143612369e-08,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      2.730809702306646e-08,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      2.3716325376241844e-08
+    ]
+  ],
+  "parameter_standard_errors_log": [
+    0.00021173865412418773,
+    0.00021667919013168682,
+    0.00016525161730847435,
+    0.0001540010564127462
+  ],
+  "confidence_interval_95_s": [
+    [
+      64.51051682828572,
+      64.56408378635334
+    ],
+    [
+      62.574737419805516,
+      62.627909880718846
+    ],
+    [
+      90.77178459254992,
+      90.83060436391803
+    ],
+    [
+      100.67019788227135,
+      100.73098923175873
+    ]
+  ],
+  "runtime_s": 3.902709899994079,
+  "nominal_hidden_tau_and_gain": {
+    "tau_frame_s": 420.0,
+    "tau_scanner_s": 210.0,
+    "frame_gain": 0.45,
+    "scanner_gain": 0.75
+  },
+  "metadata": {
+    "parameterization": "log(tau_holder_s)",
+    "active_holder_parameter_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "inactive_holder_time_constants": [],
+    "hidden_parameters_fixed": true,
+    "hidden_limitation": "Frame/scanner time constants and gains do not influence holder temperature outputs and cannot be identified from these data.",
+    "confidence_interval_note": "Intervals use inverse of the full-rank weighted Jacobian and are local Gaussian approximations; they are not global identifiability proofs."
+  }
+}

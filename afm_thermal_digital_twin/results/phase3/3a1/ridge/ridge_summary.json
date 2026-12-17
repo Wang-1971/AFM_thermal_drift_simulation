@@ -1,0 +1,74 @@
+{
+  "phase": "3A.1",
+  "screen": "conditional_ridge_residual",
+  "training": "exploratory groups only",
+  "replication": "fresh pilot groups, untouched by ridge selection",
+  "alpha": 1000.0,
+  "shuffled_alpha": 100000.0,
+  "nested_group_cv_mse": 0.2024131081367445,
+  "pilot_baseline_pixel_rmse_nm": 0.5365859041847896,
+  "pilot_ridge_pixel_rmse_nm": 0.5410828090086232,
+  "pilot_baseline_p95_nm": 0.8523706623261044,
+  "pilot_ridge_p95_nm": 0.8648201208355104,
+  "pilot_baseline_image_rmse_nm": 0.09669039603165977,
+  "pilot_ridge_image_rmse_nm": 0.09657911237784726,
+  "matched_control": [
+    {
+      "screen_label": "ridge",
+      "n_runs": 10,
+      "mean_baseline_nm": 0.031154314890922095,
+      "mean_candidate_nm": 0.06992121394099653,
+      "mean_improvement_nm": -0.03876689905007443
+    },
+    {
+      "screen_label": "ridge_shuffled",
+      "n_runs": 10,
+      "mean_baseline_nm": 0.031154314890922095,
+      "mean_candidate_nm": 0.07586013658111203,
+      "mean_improvement_nm": -0.04470582169018993
+    }
+  ],
+  "shuffled_control_group_comparisons": [
+    {
+      "comparison": "ridge_shuffled_minus_classical",
+      "baseline_method": "baseline",
+      "candidate_method": "ridge",
+      "track": "T+XY_sparse_released",
+      "kind": null,
+      "strength_name": null,
+      "n_groups": 10,
+      "mean_baseline_nm": 0.5365859041847896,
+      "mean_candidate_nm": 0.54336610757916,
+      "mean_improvement_nm": -0.006780203394370571,
+      "median_improvement_nm": -0.008011045320587301,
+      "win_count": 5,
+      "ci_low_nm": -0.01704812901080026,
+      "ci_high_nm": 0.004961360340468517,
+      "screen_label": "ridge_shuffled"
+    }
+  ],
+  "ridge_group_comparisons": [
+    {
+      "comparison": "ridge_minus_classical",
+      "baseline_method": "baseline",
+      "candidate_method": "ridge",
+      "track": "T+XY_sparse_released",
+      "kind": null,
+      "strength_name": null,
+      "n_groups": 10,
+      "mean_baseline_nm": 0.5365859041847896,
+      "mean_candidate_nm": 0.5410828090086232,
+      "mean_improvement_nm": -0.004496904823833614,
+      "median_improvement_nm": -0.005230430967447408,
+      "win_count": 4,
+      "ci_low_nm": -0.019510787969328824,
+      "ci_high_nm": 0.009779336332568883,
+      "screen_label": "ridge"
+    }
+  ],
+  "zero_origin_residual": true,
+  "neural_network_trained": false,
+  "sealed_protocols_accessed": false,
+  "runtime_s": 105.79210279999825,
+  "note": "This is a conditional Ridge residual screen, not a Phase 3B neural network. The pilot groups were not used to select features or alpha."
+}

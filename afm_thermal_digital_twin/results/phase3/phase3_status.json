@@ -1,0 +1,7 @@
+{
+  "phase3a_completed": true,
+  "phase3b_executed": false,
+  "phase3c_executed": false,
+  "results_dir": "results\\phase3\\3a",
+  "sealed_protocols": "configs/phase3_sealed_protocols.yaml"
+}

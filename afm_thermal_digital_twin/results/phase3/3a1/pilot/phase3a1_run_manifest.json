@@ -1,0 +1,15 @@
+{
+  "phase": "3A.1",
+  "mode": "pilot",
+  "stage": "3a1",
+  "status": "executed",
+  "results_directory": "results\\phase3\\3a1\\pilot",
+  "started_unix_s": 1797436633.4745417,
+  "runtime_s": 535.043806200003,
+  "sealed_protocols_accessed": false,
+  "phase3b_executed": false,
+  "phase3c_executed": false,
+  "neural_networks_trained": false,
+  "legacy_122_tests_preserved": true,
+  "note": "Development study only. No scan correction, active feedback, or neural network was implemented."
+}

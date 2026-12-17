@@ -1,0 +1,70 @@
+{
+  "candidate": "F3_prior_gate",
+  "baseline": "F1_prior",
+  "f3": "F3_online_prior",
+  "measurement": "primary",
+  "category": "run_to_run",
+  "n_total": 360,
+  "n_accepted": 82,
+  "n_rejected": 278,
+  "n_gate_rejected_f3_accepted": 11,
+  "candidate_acceptance_rate": 0.22777777777777777,
+  "f3_acceptance_rate": 0.25833333333333336,
+  "accepted": {
+    "n": 82,
+    "estimable": true,
+    "accepted_rate": 0.22777777777777777,
+    "mean_candidate_rmse_nm": 1.198678031794665,
+    "mean_f1_rmse_nm": 0.9957730159437149,
+    "mean_f3_rmse_nm": 1.198678031794665,
+    "mean_improvement_vs_f1_nm": -0.20290501585094978,
+    "mean_improvement_vs_f3_nm": 0.0,
+    "harmful_frequency": 0.5609756097560976,
+    "mean_harmful_magnitude_nm": 0.8834904790152586
+  },
+  "rejected_fallback": {
+    "n": 278,
+    "estimable": true,
+    "accepted_rate": 0.7722222222222223,
+    "mean_candidate_rmse_nm": 1.2225573692966663,
+    "mean_f1_rmse_nm": 1.2225573692966663,
+    "mean_f3_rmse_nm": 1.217357703157387,
+    "mean_improvement_vs_f1_nm": 0.0,
+    "mean_improvement_vs_f3_nm": -0.0051996661392789845,
+    "harmful_frequency": 0.0,
+    "mean_harmful_magnitude_nm": 0.0
+  },
+  "gate_rejected_f3_accepted": {
+    "n": 11,
+    "estimable": true,
+    "accepted_rate": 0.030555555555555555,
+    "mean_candidate_rmse_nm": 1.0197315487605227,
+    "mean_f1_rmse_nm": 1.0197315487605227,
+    "mean_f3_rmse_nm": 0.8883218045132902,
+    "mean_improvement_vs_f1_nm": 0.0,
+    "mean_improvement_vs_f3_nm": -0.13140974424723248,
+    "harmful_frequency": 0.0,
+    "mean_harmful_magnitude_nm": 0.0
+  },
+  "f3_accepted_all": {
+    "n": 93,
+    "estimable": true,
+    "accepted_rate": 0.25833333333333336,
+    "mean_candidate_rmse_nm": 1.1775123187476157,
+    "mean_f1_rmse_nm": 0.9986068209005419,
+    "mean_f3_rmse_nm": 1.1619692307183733,
+    "mean_improvement_vs_f1_nm": -0.17890549784707405,
+    "mean_improvement_vs_f3_nm": -0.015543088029242553,
+    "harmful_frequency": 0.4946236559139785,
+    "mean_harmful_magnitude_nm": 0.8834904790152586
+  },
+  "all_predictions": {
+    "n": 360,
+    "mean_candidate_rmse_nm": 1.2171181868656549,
+    "mean_f1_rmse_nm": 1.1709009332551605,
+    "mean_f3_rmse_nm": 1.213102889124767,
+    "net_benefit_vs_f1_nm": -0.04621725361049413,
+    "net_benefit_f3_vs_f1_nm": -0.04220195586960645
+  },
+  "denominator": "all primary-scenario run-measurement predictions (12 run-to-run frame runs per group)"
+}

@@ -1,0 +1,12 @@
+# Raster-scan settings shared by both heating protocols.
+n_x: 192
+n_y: 192
+frame_time_s: 240.0
+trace_fraction: 0.8
+retrace_fraction: 0.2
+fast_axis: x
+slow_axis: y
+start_at: holding_start
+start_offset_s: 0.0
+drift_reference: scan_start
+bidirectional: false

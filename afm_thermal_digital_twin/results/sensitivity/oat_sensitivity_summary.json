@@ -1,0 +1,177 @@
+{
+  "perturbation_fraction": 0.2,
+  "baseline_metrics": {
+    "fast_heating": {
+      "max_intra_scan_lateral_displacement_nm": 48.509253272997434,
+      "intra_scan_vertical_range_nm": 2.954394542184769,
+      "max_drift_speed_nm_s_scan": 0.4447237167281133,
+      "image_rmse_nm": 1.3968532356930765,
+      "image_mae_nm": 0.9874044088531441,
+      "image_ssim": 0.11108206384144566,
+      "feature_localization_mean_nm": 38.05795184883948
+    },
+    "slow_heating": {
+      "max_intra_scan_lateral_displacement_nm": 12.360730053340214,
+      "intra_scan_vertical_range_nm": 2.561793580426192,
+      "max_drift_speed_nm_s_scan": 0.09228004743976596,
+      "image_rmse_nm": 1.4292691942092604,
+      "image_mae_nm": 1.1285360288103332,
+      "image_ssim": 0.18559653988506242,
+      "feature_localization_mean_nm": 6.469788124225355
+    }
+  },
+  "max_absolute_percent_change": {
+    "fast_heating": {
+      "thermal_time_constant": {
+        "max_intra_scan_lateral_displacement_nm": {
+          "max_abs_percent_change": 13.857927505752935,
+          "parameter": "tau_holder_1_s",
+          "direction": -0.2
+        },
+        "intra_scan_vertical_range_nm": {
+          "max_abs_percent_change": 9.211823961794162,
+          "parameter": "tau_scanner_s",
+          "direction": 0.2
+        },
+        "max_drift_speed_nm_s_scan": {
+          "max_abs_percent_change": 16.513741464215183,
+          "parameter": "tau_holder_4_s",
+          "direction": -0.2
+        },
+        "image_rmse_nm": {
+          "max_abs_percent_change": 8.574871236048189,
+          "parameter": "tau_scanner_s",
+          "direction": -0.2
+        },
+        "image_mae_nm": {
+          "max_abs_percent_change": 10.052881300713624,
+          "parameter": "tau_scanner_s",
+          "direction": -0.2
+        },
+        "image_ssim": {
+          "max_abs_percent_change": 8.022303470578542,
+          "parameter": "tau_holder_4_s",
+          "direction": 0.2
+        },
+        "feature_localization_mean_nm": {
+          "max_abs_percent_change": 14.898762809535546,
+          "parameter": "tau_holder_1_s",
+          "direction": -0.2
+        }
+      },
+      "coupling_coefficient": {
+        "max_intra_scan_lateral_displacement_nm": {
+          "max_abs_percent_change": 17.180488759811578,
+          "parameter": "B_y_north_south_difference",
+          "direction": 0.2
+        },
+        "intra_scan_vertical_range_nm": {
+          "max_abs_percent_change": 31.26939006502936,
+          "parameter": "B_z_scanner_perturbation",
+          "direction": 0.2
+        },
+        "max_drift_speed_nm_s_scan": {
+          "max_abs_percent_change": 36.36316398762243,
+          "parameter": "B_x_holder_mean_perturbation",
+          "direction": 0.2
+        },
+        "image_rmse_nm": {
+          "max_abs_percent_change": 27.71135661076451,
+          "parameter": "B_z_scanner_perturbation",
+          "direction": 0.2
+        },
+        "image_mae_nm": {
+          "max_abs_percent_change": 31.163788656819424,
+          "parameter": "B_z_scanner_perturbation",
+          "direction": 0.2
+        },
+        "image_ssim": {
+          "max_abs_percent_change": 27.189795116033608,
+          "parameter": "B_x_holder_mean_perturbation",
+          "direction": 0.2
+        },
+        "feature_localization_mean_nm": {
+          "max_abs_percent_change": 19.99689661459,
+          "parameter": "B_x_holder_mean_perturbation",
+          "direction": 0.2
+        }
+      }
+    },
+    "slow_heating": {
+      "thermal_time_constant": {
+        "max_intra_scan_lateral_displacement_nm": {
+          "max_abs_percent_change": 42.23203976879125,
+          "parameter": "tau_holder_3_s",
+          "direction": -0.2
+        },
+        "intra_scan_vertical_range_nm": {
+          "max_abs_percent_change": 3.486199397852658,
+          "parameter": "tau_holder_2_s",
+          "direction": -0.2
+        },
+        "max_drift_speed_nm_s_scan": {
+          "max_abs_percent_change": 26.65293048412754,
+          "parameter": "tau_holder_4_s",
+          "direction": -0.2
+        },
+        "image_rmse_nm": {
+          "max_abs_percent_change": 5.729072870263835,
+          "parameter": "tau_holder_2_s",
+          "direction": -0.2
+        },
+        "image_mae_nm": {
+          "max_abs_percent_change": 5.38437731452371,
+          "parameter": "tau_holder_2_s",
+          "direction": -0.2
+        },
+        "image_ssim": {
+          "max_abs_percent_change": 9.192323976877613,
+          "parameter": "tau_scanner_s",
+          "direction": 0.2
+        },
+        "feature_localization_mean_nm": {
+          "max_abs_percent_change": 28.102550932867448,
+          "parameter": "tau_holder_2_s",
+          "direction": -0.2
+        }
+      },
+      "coupling_coefficient": {
+        "max_intra_scan_lateral_displacement_nm": {
+          "max_abs_percent_change": 38.154305543192436,
+          "parameter": "B_x_frame_perturbation",
+          "direction": 0.2
+        },
+        "intra_scan_vertical_range_nm": {
+          "max_abs_percent_change": 26.110094707886258,
+          "parameter": "B_z_scanner_perturbation",
+          "direction": 0.2
+        },
+        "max_drift_speed_nm_s_scan": {
+          "max_abs_percent_change": 40.416563103744586,
+          "parameter": "B_x_holder_mean_perturbation",
+          "direction": 0.2
+        },
+        "image_rmse_nm": {
+          "max_abs_percent_change": 28.623869416561472,
+          "parameter": "B_z_scanner_perturbation",
+          "direction": 0.2
+        },
+        "image_mae_nm": {
+          "max_abs_percent_change": 32.58682375272498,
+          "parameter": "B_z_scanner_perturbation",
+          "direction": 0.2
+        },
+        "image_ssim": {
+          "max_abs_percent_change": 45.525981027569166,
+          "parameter": "B_z_scanner_perturbation",
+          "direction": -0.2
+        },
+        "feature_localization_mean_nm": {
+          "max_abs_percent_change": 40.37456486201713,
+          "parameter": "B_y_north_south_difference",
+          "direction": 0.2
+        }
+      }
+    }
+  }
+}

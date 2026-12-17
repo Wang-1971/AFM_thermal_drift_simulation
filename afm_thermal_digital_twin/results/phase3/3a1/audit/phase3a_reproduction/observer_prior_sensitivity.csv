@@ -1,0 +1,621 @@
+group_id,run_id,scenario,strength_name,protocol_name,track,xy_cadence,model_name,prior_std_K,fallback,fallback_reason,n_observation_units,condition_number,delta_frame_K,delta_scanner_K
+matched|G000,matched|G000|I0,matched,matched,P1,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,-0.13018011706207475,0.31608884288354366
+matched|G000,matched|G000|I0,matched,matched,P1,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,-0.25481759665319986,0.6387205889645632
+matched|G000,matched|G000|I0,matched,matched,P1,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.1183740007464686,0.31531295967710876
+matched|G000,matched|G000|I0,matched,matched,P1,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,-0.19792950568119858,0.5372101843026197
+matched|G000,matched|G000|I0,matched,matched,P1,T+XY_dense,dense,NominalControl,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G000,matched|G000|I0,matched,matched,P1,T+XY_dense,dense,NominalControl,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G000,matched|G000|I0,matched,matched,P1,T+XY_dense,dense,TCpl_matched,0.1,False,,120,29.20125917611484,-0.07198870633362922,0.17606798433909304
+matched|G000,matched|G000|I0,matched,matched,P1,T+XY_dense,dense,TCpl_matched,1.0,False,,120,29.20125917611484,-0.14525720457041988,0.3796510343587189
+matched|G001,matched|G001|I0,matched,matched,P2,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,-0.0753415880153303,0.29243639455234843
+matched|G001,matched|G001|I0,matched,matched,P2,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,-0.1846669642777679,0.5756088695263019
+matched|G001,matched|G001|I0,matched,matched,P2,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.06176968326158495,0.30036317440493937
+matched|G001,matched|G001|I0,matched,matched,P2,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,-0.1334277443195285,0.5004228922583767
+matched|G001,matched|G001|I0,matched,matched,P2,T+XY_dense,dense,NominalControl,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G001,matched|G001|I0,matched,matched,P2,T+XY_dense,dense,NominalControl,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G001,matched|G001|I0,matched,matched,P2,T+XY_dense,dense,TCpl_matched,0.1,False,,120,31.376384042215474,0.015081446807390939,0.07237630076043025
+matched|G001,matched|G001|I0,matched,matched,P2,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.376384042215474,-0.013332511958885344,0.14991297324875882
+matched|G002,matched|G002|I0,matched,matched,P3,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.05948026751397643,-0.1793092289229665
+matched|G002,matched|G002|I0,matched,matched,P3,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.1282769830964862,-0.35745014412424764
+matched|G002,matched|G002|I0,matched,matched,P3,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.049383196047698114,-0.18773325603619986
+matched|G002,matched|G002|I0,matched,matched,P3,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.09504280437416256,-0.3151662772232619
+matched|G002,matched|G002|I0,matched,matched,P3,T+XY_dense,dense,NominalControl,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G002,matched|G002|I0,matched,matched,P3,T+XY_dense,dense,NominalControl,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G002,matched|G002|I0,matched,matched,P3,T+XY_dense,dense,TCpl_matched,0.1,False,,120,29.344450416826735,0.025347535489492336,-0.11196329842586233
+matched|G002,matched|G002|I0,matched,matched,P3,T+XY_dense,dense,TCpl_matched,1.0,False,,120,29.344450416826735,0.06959047598720586,-0.2352133438926955
+matched|G003,matched|G003|I0,matched,matched,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.09150901343484552,-0.19765010295767754
+matched|G003,matched|G003|I0,matched,matched,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.1707862750472335,-0.40282446734215804
+matched|G003,matched|G003|I0,matched,matched,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.08598573723539706,-0.196076499896303
+matched|G003,matched|G003|I0,matched,matched,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.13645832850798378,-0.3368091465109073
+matched|G003,matched|G003|I0,matched,matched,P4,T+XY_dense,dense,NominalControl,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G003,matched|G003|I0,matched,matched,P4,T+XY_dense,dense,NominalControl,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G003,matched|G003|I0,matched,matched,P4,T+XY_dense,dense,TCpl_matched,0.1,False,,120,31.371308694308595,0.035908302629424516,-0.0470808867938913
+matched|G003,matched|G003|I0,matched,matched,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,0.06187144708829819,-0.11703145835269656
+matched|G004,matched|G004|I0,matched,matched,P6,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,-0.16853577927969413,0.40868874936508603
+matched|G004,matched|G004|I0,matched,matched,P6,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,-0.3297154991734721,0.8259114629376018
+matched|G004,matched|G004|I0,matched,matched,P6,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.15184137062344738,0.41115619703102935
+matched|G004,matched|G004|I0,matched,matched,P6,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,-0.25537536154538093,0.6999438932083895
+matched|G004,matched|G004|I0,matched,matched,P6,T+XY_dense,dense,NominalControl,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G004,matched|G004|I0,matched,matched,P6,T+XY_dense,dense,NominalControl,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G004,matched|G004|I0,matched,matched,P6,T+XY_dense,dense,TCpl_matched,0.1,False,,120,30.593035758299944,-0.07078766619745998,0.16709495919559558
+matched|G004,matched|G004|I0,matched,matched,P6,T+XY_dense,dense,TCpl_matched,1.0,False,,120,30.593035758299944,-0.14858909565099918,0.380065781275508
+matched|G005,matched|G005|I0,matched,matched,P1,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,-0.11293433809934744,0.24000746082717023
+matched|G005,matched|G005|I0,matched,matched,P1,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,-0.20944192974304657,0.4897679620880991
+matched|G005,matched|G005|I0,matched,matched,P1,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.10249122025590726,0.23948089080717594
+matched|G005,matched|G005|I0,matched,matched,P1,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,-0.16393206888433545,0.41080555438493255
+matched|G005,matched|G005|I0,matched,matched,P1,T+XY_dense,dense,NominalControl,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G005,matched|G005|I0,matched,matched,P1,T+XY_dense,dense,NominalControl,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G005,matched|G005|I0,matched,matched,P1,T+XY_dense,dense,TCpl_matched,0.1,False,,120,29.20125917611484,-0.04949017885112883,0.08204730383826762
+matched|G005,matched|G005|I0,matched,matched,P1,T+XY_dense,dense,TCpl_matched,1.0,False,,120,29.20125917611484,-0.08573313716599354,0.1826926757206138
+matched|G006,matched|G006|I0,matched,matched,P2,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,-0.07327494615356674,0.29561575853077066
+matched|G006,matched|G006|I0,matched,matched,P2,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,-0.18340588650809503,0.5808867393711674
+matched|G006,matched|G006|I0,matched,matched,P2,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.05963548359373476,0.30294988241037496
+matched|G006,matched|G006|I0,matched,matched,P2,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,-0.13169495299217265,0.5041407928550818
+matched|G006,matched|G006|I0,matched,matched,P2,T+XY_dense,dense,NominalControl,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G006,matched|G006|I0,matched,matched,P2,T+XY_dense,dense,NominalControl,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G006,matched|G006|I0,matched,matched,P2,T+XY_dense,dense,TCpl_matched,0.1,False,,120,31.376384042215474,0.024191468207483278,0.05596766349361776
+matched|G006,matched|G006|I0,matched,matched,P2,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.376384042215474,0.004193451598440183,0.11059562867421364
+matched|G007,matched|G007|I0,matched,matched,P3,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.035330963643701176,-0.14894366876657789
+matched|G007,matched|G007|I0,matched,matched,P3,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.09060879246345499,-0.29213582810493616
+matched|G007,matched|G007|I0,matched,matched,P3,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.026448530850427726,-0.15591675133043387
+matched|G007,matched|G007|I0,matched,matched,P3,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.06319146369948651,-0.25852024942979723
+matched|G007,matched|G007|I0,matched,matched,P3,T+XY_dense,dense,NominalControl,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G007,matched|G007|I0,matched,matched,P3,T+XY_dense,dense,NominalControl,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G007,matched|G007|I0,matched,matched,P3,T+XY_dense,dense,TCpl_matched,0.1,False,,120,29.344450416826735,-0.006186389657715792,-0.05634138323133138
+matched|G007,matched|G007|I0,matched,matched,P3,T+XY_dense,dense,TCpl_matched,1.0,False,,120,29.344450416826735,0.013567636468375248,-0.11144567351086129
+matched|G008,matched|G008|I0,matched,matched,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.07176611520568826,-0.13847885177168306
+matched|G008,matched|G008|I0,matched,matched,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.1283255451022156,-0.2848285547057577
+matched|G008,matched|G008|I0,matched,matched,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.06776103942252937,-0.13712354517750777
+matched|G008,matched|G008|I0,matched,matched,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.10367553694381954,-0.23723600198166978
+matched|G008,matched|G008|I0,matched,matched,P4,T+XY_dense,dense,NominalControl,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G008,matched|G008|I0,matched,matched,P4,T+XY_dense,dense,NominalControl,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G008,matched|G008|I0,matched,matched,P4,T+XY_dense,dense,TCpl_matched,0.1,False,,120,31.371308694308595,0.015377744499289088,0.016224878393189895
+matched|G008,matched|G008|I0,matched,matched,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,0.010883567933951364,0.02842317587906883
+matched|G009,matched|G009|I0,matched,matched,P6,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,-0.14428321130994623,0.3519370617718131
+matched|G009,matched|G009|I0,matched,matched,P6,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,-0.28296834123644493,0.710934605219609
+matched|G009,matched|G009|I0,matched,matched,P6,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.12896649225829507,0.3533409755581168
+matched|G009,matched|G009|I0,matched,matched,P6,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,-0.2178186659224456,0.601182323539711
+matched|G009,matched|G009|I0,matched,matched,P6,T+XY_dense,dense,NominalControl,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G009,matched|G009|I0,matched,matched,P6,T+XY_dense,dense,NominalControl,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,24.3516509549294,,
+matched|G009,matched|G009|I0,matched,matched,P6,T+XY_dense,dense,TCpl_matched,0.1,False,,120,30.593035758299944,-0.0371470427504707,0.08091813657217177
+matched|G009,matched|G009|I0,matched,matched,P6,T+XY_dense,dense,TCpl_matched,1.0,False,,120,30.593035758299944,-0.07524912318948106,0.18520696626071145
+temperature_coupling|G000,temperature_coupling|G000|low,temperature_coupling,low,P1,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,-0.023803254845692477,0.08837107096710478
+temperature_coupling|G000,temperature_coupling|G000|low,temperature_coupling,low,P1,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,-0.05697767094761548,0.1742945126166762
+temperature_coupling|G000,temperature_coupling|G000|low,temperature_coupling,low,P1,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.018464888583836516,0.08415533140896883
+temperature_coupling|G000,temperature_coupling|G000|low,temperature_coupling,low,P1,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,-0.038635659581730965,0.14046485693231292
+temperature_coupling|G000,temperature_coupling|G000|low,temperature_coupling,low,P1,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.6521876863126,-0.19509618257508926,0.4133861914665236
+temperature_coupling|G000,temperature_coupling|G000|low,temperature_coupling,low,P1,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.6521876863126,-0.30785982269353407,0.7299495050222454
+temperature_coupling|G000,temperature_coupling|G000|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.07030323184887924,-0.07197294948568886
+temperature_coupling|G000,temperature_coupling|G000|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.1040798953311516,-0.1592462797626413
+temperature_coupling|G000,temperature_coupling|G000|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.07025328226496182,-0.08008807737584592
+temperature_coupling|G000,temperature_coupling|G000|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.09371135061153506,-0.1453677666734718
+temperature_coupling|G000,temperature_coupling|G000|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.6521876863126,-0.10454731617980884,0.2386809002048648
+temperature_coupling|G000,temperature_coupling|G000|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.6521876863126,-0.16897302935085234,0.41957117528574184
+temperature_coupling|G000,temperature_coupling|G000|high,temperature_coupling,high,P1,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.25851620523802116,-0.3926609903912723
+temperature_coupling|G000,temperature_coupling|G000|high,temperature_coupling,high,P1,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.42619502788868274,-0.8263278645212685
+temperature_coupling|G000,temperature_coupling|G000|high,temperature_coupling,high,P1,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.24768962396255795,-0.40857489494547383
+temperature_coupling|G000,temperature_coupling|G000|high,temperature_coupling,high,P1,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.35840537099806613,-0.7170330138850384
+temperature_coupling|G000,temperature_coupling|G000|high,temperature_coupling,high,P1,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.6521876863126,0.07655041661075386,-0.11072968231845809
+temperature_coupling|G000,temperature_coupling|G000|high,temperature_coupling,high,P1,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.6521876863126,0.1088005573345143,-0.2011854841872745
+temperature_coupling|G001,temperature_coupling|G001|low,temperature_coupling,low,P2,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G001,temperature_coupling|G001|low,temperature_coupling,low,P2,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.40411901606616796,-1.4693050647253423
+temperature_coupling|G001,temperature_coupling|G001|low,temperature_coupling,low,P2,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G001,temperature_coupling|G001|low,temperature_coupling,low,P2,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.2846097324717279,-1.1875594022997036
+temperature_coupling|G001,temperature_coupling|G001|low,temperature_coupling,low,P2,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,21.232388691800878,,
+temperature_coupling|G001,temperature_coupling|G001|low,temperature_coupling,low,P2,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,21.232388691800878,-0.49844820326968203,2.018103830807616
+temperature_coupling|G001,temperature_coupling|G001|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G001,temperature_coupling|G001|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,1.0195259342431218,-3.576831492717671
+temperature_coupling|G001,temperature_coupling|G001|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G001,temperature_coupling|G001|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.7225492612278958,-2.924770276464554
+temperature_coupling|G001,temperature_coupling|G001|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,21.232388691800878,-0.052355428224237846,0.2694860601781195
+temperature_coupling|G001,temperature_coupling|G001|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,21.232388691800878,-0.09711379000545853,0.39726282174412697
+temperature_coupling|G001,temperature_coupling|G001|high,temperature_coupling,high,P2,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G001,temperature_coupling|G001|high,temperature_coupling,high,P2,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G001,temperature_coupling|G001|high,temperature_coupling,high,P2,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G001,temperature_coupling|G001|high,temperature_coupling,high,P2,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G001,temperature_coupling|G001|high,temperature_coupling,high,P2,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,21.232388691800878,,
+temperature_coupling|G001,temperature_coupling|G001|high,temperature_coupling,high,P2,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,21.232388691800878,0.7055550365229883,-2.8444191963828502
+temperature_coupling|G002,temperature_coupling|G002|low,temperature_coupling,low,P3,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.1327493743755758,-0.33689883272683757
+temperature_coupling|G002,temperature_coupling|G002|low,temperature_coupling,low,P3,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.2647959385618274,-0.678733007972261
+temperature_coupling|G002,temperature_coupling|G002|low,temperature_coupling,low,P3,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.11803895745002654,-0.34724997832125726
+temperature_coupling|G002,temperature_coupling|G002|low,temperature_coupling,low,P3,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.20465524089483988,-0.5888871738857263
+temperature_coupling|G002,temperature_coupling|G002|low,temperature_coupling,low,P3,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.926537661683227,-0.05909657180255199,0.06442544664953416
+temperature_coupling|G002,temperature_coupling|G002|low,temperature_coupling,low,P3,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.926537661683227,-0.07973421306830146,0.12221896617640216
+temperature_coupling|G002,temperature_coupling|G002|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.2110790219326696,-0.5021679200843732
+temperature_coupling|G002,temperature_coupling|G002|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.40965543068702315,-1.0161783753455056
+temperature_coupling|G002,temperature_coupling|G002|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.19125036231940648,-0.5140537318897676
+temperature_coupling|G002,temperature_coupling|G002|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.3208091309320502,-0.875427161964497
+temperature_coupling|G002,temperature_coupling|G002|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.926537661683227,0.015016585579550401,-0.1076413972925021
+temperature_coupling|G002,temperature_coupling|G002|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.926537661683227,0.04221767837449773,-0.1840613683618348
+temperature_coupling|G002,temperature_coupling|G002|high,temperature_coupling,high,P3,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G002,temperature_coupling|G002|high,temperature_coupling,high,P3,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.699374414937413,-1.6910691100919903
+temperature_coupling|G002,temperature_coupling|G002|high,temperature_coupling,high,P3,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G002,temperature_coupling|G002|high,temperature_coupling,high,P3,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.5531169110064705,-1.4485071381220378
+temperature_coupling|G002,temperature_coupling|G002|high,temperature_coupling,high,P3,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.926537661683227,0.16324290034375122,-0.4517750851765638
+temperature_coupling|G002,temperature_coupling|G002|high,temperature_coupling,high,P3,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.926537661683227,0.28612146126008925,-0.7966220374382895
+temperature_coupling|G003,temperature_coupling|G003|low,temperature_coupling,low,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G003,temperature_coupling|G003|low,temperature_coupling,low,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,1.1470123611170397,-3.507275380291722
+temperature_coupling|G003,temperature_coupling|G003|low,temperature_coupling,low,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G003,temperature_coupling|G003|low,temperature_coupling,low,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.8465403073102492,-2.896414104676469
+temperature_coupling|G003,temperature_coupling|G003|low,temperature_coupling,low,P4,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,19.956613753132405,,
+temperature_coupling|G003,temperature_coupling|G003|low,temperature_coupling,low,P4,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,19.956613753132405,-0.5473837928372887,2.1773745318414983
+temperature_coupling|G003,temperature_coupling|G003|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G003,temperature_coupling|G003|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G003,temperature_coupling|G003|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G003,temperature_coupling|G003|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,1.5916786923938588,-5.573400833199668
+temperature_coupling|G003,temperature_coupling|G003|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,19.956613753132405,0.07731973112220834,-0.15734350474460332
+temperature_coupling|G003,temperature_coupling|G003|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,19.956613753132405,0.10145618337815789,-0.226530793912655
+temperature_coupling|G003,temperature_coupling|G003|high,temperature_coupling,high,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G003,temperature_coupling|G003|high,temperature_coupling,high,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G003,temperature_coupling|G003|high,temperature_coupling,high,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G003,temperature_coupling|G003|high,temperature_coupling,high,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G003,temperature_coupling|G003|high,temperature_coupling,high,P4,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,19.956613753132405,,
+temperature_coupling|G003,temperature_coupling|G003|high,temperature_coupling,high,P4,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,19.956613753132405,1.399136135809039,-5.034341445420928
+temperature_coupling|G004,temperature_coupling|G004|low,temperature_coupling,low,P6,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.05829247424109753,-0.37410688359162225
+temperature_coupling|G004,temperature_coupling|G004|low,temperature_coupling,low,P6,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.19309418364443395,-0.7234253879243447
+temperature_coupling|G004,temperature_coupling|G004|low,temperature_coupling,low,P6,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.053725816632922634,-0.3586504206458268
+temperature_coupling|G004,temperature_coupling|G004|low,temperature_coupling,low,P6,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.13766896223014016,-0.5930874432105055
+temperature_coupling|G004,temperature_coupling|G004|low,temperature_coupling,low,P6,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.08289521633517,,
+temperature_coupling|G004,temperature_coupling|G004|low,temperature_coupling,low,P6,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,22.08289521633517,-0.5693928915876569,1.7986654616386915
+temperature_coupling|G004,temperature_coupling|G004|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G004,temperature_coupling|G004|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.7198188538803911,-2.2869318752751946
+temperature_coupling|G004,temperature_coupling|G004|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G004,temperature_coupling|G004|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.5332643637488398,-1.8972775515307478
+temperature_coupling|G004,temperature_coupling|G004|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,22.08289521633517,-0.13895725646568607,0.3892825779190692
+temperature_coupling|G004,temperature_coupling|G004|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,22.08289521633517,-0.21485115832435853,0.604774250598334
+temperature_coupling|G004,temperature_coupling|G004|high,temperature_coupling,high,P6,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G004,temperature_coupling|G004|high,temperature_coupling,high,P6,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,1.7732681943522977,-5.4139448499768745
+temperature_coupling|G004,temperature_coupling|G004|high,temperature_coupling,high,P6,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G004,temperature_coupling|G004|high,temperature_coupling,high,P6,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,1.3244551667862532,-4.505657768171271
+temperature_coupling|G004,temperature_coupling|G004|high,temperature_coupling,high,P6,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.08289521633517,,
+temperature_coupling|G004,temperature_coupling|G004|high,temperature_coupling,high,P6,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,22.08289521633517,0.49423230820224107,-1.7830081714823884
+temperature_coupling|G005,temperature_coupling|G005|low,temperature_coupling,low,P1,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,-0.005907944463958012,0.06140022727579417
+temperature_coupling|G005,temperature_coupling|G005|low,temperature_coupling,low,P1,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,-0.027546561218645123,0.11748919270523295
+temperature_coupling|G005,temperature_coupling|G005|low,temperature_coupling,low,P1,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.0021439175262324894,0.05798486874440774
+temperature_coupling|G005,temperature_coupling|G005|low,temperature_coupling,low,P1,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,-0.015186140305118905,0.09443558047158374
+temperature_coupling|G005,temperature_coupling|G005|low,temperature_coupling,low,P1,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.6521876863126,-0.18011192241906573,0.38998878754375876
+temperature_coupling|G005,temperature_coupling|G005|low,temperature_coupling,low,P1,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.6521876863126,-0.2861613189624588,0.6877161643787308
+temperature_coupling|G005,temperature_coupling|G005|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.08819854223061335,-0.09894379317699863
+temperature_coupling|G005,temperature_coupling|G005|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.13351100506012126,-0.21605159967408283
+temperature_coupling|G005,temperature_coupling|G005|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.08657425332256492,-0.10625854004040446
+temperature_coupling|G005,temperature_coupling|G005|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.11716086988814557,-0.19139704313419664
+temperature_coupling|G005,temperature_coupling|G005|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.6521876863126,-0.08956305602378563,0.2152834962821008
+temperature_coupling|G005,temperature_coupling|G005|nominal,temperature_coupling,nominal,P1,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.6521876863126,-0.14727452561977764,0.3773378346422288
+temperature_coupling|G005,temperature_coupling|G005|high,temperature_coupling,high,P1,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.2764115156197561,-0.41963183408258414
+temperature_coupling|G005,temperature_coupling|G005|high,temperature_coupling,high,P1,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.4556261376176541,-0.8831331844327143
+temperature_coupling|G005,temperature_coupling|G005|high,temperature_coupling,high,P1,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.2640105950201648,-0.43474535761004285
+temperature_coupling|G005,temperature_coupling|G005|high,temperature_coupling,high,P1,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.381854890274683,-0.7630622903457811
+temperature_coupling|G005,temperature_coupling|G005|high,temperature_coupling,high,P1,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.6521876863126,0.09153467676677658,-0.13412708624122077
+temperature_coupling|G005,temperature_coupling|G005|high,temperature_coupling,high,P1,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.6521876863126,0.1304990610655882,-0.24341882483078528
+temperature_coupling|G006,temperature_coupling|G006|low,temperature_coupling,low,P2,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G006,temperature_coupling|G006|low,temperature_coupling,low,P2,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.41733980444617536,-1.4902246568092274
+temperature_coupling|G006,temperature_coupling|G006|low,temperature_coupling,low,P2,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G006,temperature_coupling|G006|low,temperature_coupling,low,P2,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.29540267009141163,-1.2043555358451088
+temperature_coupling|G006,temperature_coupling|G006|low,temperature_coupling,low,P2,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,21.232388691800878,,
+temperature_coupling|G006,temperature_coupling|G006|low,temperature_coupling,low,P2,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,21.232388691800878,-0.4877869453177748,2.000082357276685
+temperature_coupling|G006,temperature_coupling|G006|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G006,temperature_coupling|G006|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,1.0327467226231442,-3.5977510848015957
+temperature_coupling|G006,temperature_coupling|G006|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G006,temperature_coupling|G006|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.7333421988475733,-2.941566410009942
+temperature_coupling|G006,temperature_coupling|G006|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,21.232388691800878,-0.04395862257866023,0.2579086742411185
+temperature_coupling|G006,temperature_coupling|G006|nominal,temperature_coupling,nominal,P2,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,21.232388691800878,-0.08645253205355245,0.3792413482131992
+temperature_coupling|G006,temperature_coupling|G006|high,temperature_coupling,high,P2,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G006,temperature_coupling|G006|high,temperature_coupling,high,P2,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G006,temperature_coupling|G006|high,temperature_coupling,high,P2,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G006,temperature_coupling|G006|high,temperature_coupling,high,P2,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G006,temperature_coupling|G006|high,temperature_coupling,high,P2,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,21.232388691800878,,
+temperature_coupling|G006,temperature_coupling|G006|high,temperature_coupling,high,P2,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,21.232388691800878,0.7162162944748925,-2.8624406699137728
+temperature_coupling|G007,temperature_coupling|G007|low,temperature_coupling,low,P3,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.1336163892694164,-0.3358808471705873
+temperature_coupling|G007,temperature_coupling|G007|low,temperature_coupling,low,P3,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.265432273570978,-0.6771128437050105
+temperature_coupling|G007,temperature_coupling|G007|low,temperature_coupling,low,P3,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.1185697981286672,-0.34546326327110766
+temperature_coupling|G007,temperature_coupling|G007|low,temperature_coupling,low,P3,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.20483249798480013,-0.5861097583298787
+temperature_coupling|G007,temperature_coupling|G007|low,temperature_coupling,low,P3,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.926537661683227,-0.05935783613411492,0.06830843381960693
+temperature_coupling|G007,temperature_coupling|G007|low,temperature_coupling,low,P3,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.926537661683227,-0.0809523268422177,0.12879121452544257
+temperature_coupling|G007,temperature_coupling|G007|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.21194603682651017,-0.5011499345281227
+temperature_coupling|G007,temperature_coupling|G007|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.4102917656961736,-1.0145582110782547
+temperature_coupling|G007,temperature_coupling|G007|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.19178120299804738,-0.5122670168396186
+temperature_coupling|G007,temperature_coupling|G007|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.32098638802201085,-0.8726497464086505
+temperature_coupling|G007,temperature_coupling|G007|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.926537661683227,0.01475532124798435,-0.10375841012242074
+temperature_coupling|G007,temperature_coupling|G007|nominal,temperature_coupling,nominal,P3,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.926537661683227,0.040999564600576036,-0.1774891200127792
+temperature_coupling|G007,temperature_coupling|G007|high,temperature_coupling,high,P3,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G007,temperature_coupling|G007|high,temperature_coupling,high,P3,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.7000107499465638,-1.6894489458247406
+temperature_coupling|G007,temperature_coupling|G007|high,temperature_coupling,high,P3,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G007,temperature_coupling|G007|high,temperature_coupling,high,P3,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.5532941680964325,-1.4457297225661947
+temperature_coupling|G007,temperature_coupling|G007|high,temperature_coupling,high,P3,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,24.926537661683227,0.16298163601218693,-0.44789209800648727
+temperature_coupling|G007,temperature_coupling|G007|high,temperature_coupling,high,P3,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,24.926537661683227,0.28490334748617063,-0.7900497890892425
+temperature_coupling|G008,temperature_coupling|G008|low,temperature_coupling,low,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G008,temperature_coupling|G008|low,temperature_coupling,low,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,1.2056417888774749,-3.669613308221327
+temperature_coupling|G008,temperature_coupling|G008|low,temperature_coupling,low,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G008,temperature_coupling|G008|low,temperature_coupling,low,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.8921587908993335,-3.0342965446771606
+temperature_coupling|G008,temperature_coupling|G008|low,temperature_coupling,low,P4,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,19.956613753132405,,
+temperature_coupling|G008,temperature_coupling|G008|low,temperature_coupling,low,P4,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,19.956613753132405,-0.5208589827922588,2.091560276740222
+temperature_coupling|G008,temperature_coupling|G008|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G008,temperature_coupling|G008|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G008,temperature_coupling|G008|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G008,temperature_coupling|G008|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,1.6372971759829633,-5.711283273200415
+temperature_coupling|G008,temperature_coupling|G008|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,19.956613753132405,0.095094617674741,-0.21804092450083254
+temperature_coupling|G008,temperature_coupling|G008|nominal,temperature_coupling,nominal,P4,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,19.956613753132405,0.12798099342318062,-0.31234504901391136
+temperature_coupling|G008,temperature_coupling|G008|high,temperature_coupling,high,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G008,temperature_coupling|G008|high,temperature_coupling,high,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G008,temperature_coupling|G008|high,temperature_coupling,high,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G008,temperature_coupling|G008|high,temperature_coupling,high,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G008,temperature_coupling|G008|high,temperature_coupling,high,P4,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,19.956613753132405,,
+temperature_coupling|G008,temperature_coupling|G008|high,temperature_coupling,high,P4,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,19.956613753132405,1.4256609458540712,-5.120155700522211
+temperature_coupling|G009,temperature_coupling|G009|low,temperature_coupling,low,P6,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.06823739105084951,-0.40986449722628765
+temperature_coupling|G009,temperature_coupling|G009|low,temperature_coupling,low,P6,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.21650407132537547,-0.794056675377247
+temperature_coupling|G009,temperature_coupling|G009|low,temperature_coupling,low,P6,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.06276029232229817,-0.3939015382050243
+temperature_coupling|G009,temperature_coupling|G009|low,temperature_coupling,low,P6,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.15525776891543014,-0.6522140686163695
+temperature_coupling|G009,temperature_coupling|G009|low,temperature_coupling,low,P6,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.08289521633517,,
+temperature_coupling|G009,temperature_coupling|G009|low,temperature_coupling,low,P6,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,22.08289521633517,-0.5508913871025127,1.7368162140996037
+temperature_coupling|G009,temperature_coupling|G009|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G009,temperature_coupling|G009|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.7432287415613096,-2.357563162728038
+temperature_coupling|G009,temperature_coupling|G009|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G009,temperature_coupling|G009|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.5508531704341322,-1.9564041769366183
+temperature_coupling|G009,temperature_coupling|G009|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,TCpl_nominal,0.1,False,,120,22.08289521633517,-0.12807743923875173,0.349085411008441
+temperature_coupling|G009,temperature_coupling|G009|nominal,temperature_coupling,nominal,P6,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,22.08289521633517,-0.19634965383921313,0.5429250030592428
+temperature_coupling|G009,temperature_coupling|G009|high,temperature_coupling,high,P6,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+temperature_coupling|G009,temperature_coupling|G009|high,temperature_coupling,high,P6,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,1.7966780820332333,-5.4845761374297615
+temperature_coupling|G009,temperature_coupling|G009|high,temperature_coupling,high,P6,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+temperature_coupling|G009,temperature_coupling|G009|high,temperature_coupling,high,P6,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,1.3420439734715484,-4.564784393577149
+temperature_coupling|G009,temperature_coupling|G009|high,temperature_coupling,high,P6,T+XY_dense,dense,TCpl_nominal,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.08289521633517,,
+temperature_coupling|G009,temperature_coupling|G009|high,temperature_coupling,high,P6,T+XY_dense,dense,TCpl_nominal,1.0,False,,120,22.08289521633517,0.51273381268738,-1.8448574190214617
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,0.016594451076600267,0.25996780125045355
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,0.0005053190355006383,0.30197864592471707
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,-0.1792063059388506,0.24919733219055432
+paired_hidden_nominal|G000,paired_hidden_nominal|G000|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.19944481661574687,0.301850434783246
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,0.02335966535818304,0.23465765356979565
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.0335751795599926,0.3833570658715006
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,-0.16524705029116082,0.20565216940263562
+paired_hidden_nominal|G001,paired_hidden_nominal|G001|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.2333768511374992,0.38284716230568827
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.351650954929404,0.05595294569248448,0.1497973241038556
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.351650954929404,-0.016068441564452206,0.33827288951370865
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.351650954929404,-0.12726034755642357,0.10758277061876927
+paired_hidden_nominal|G002,paired_hidden_nominal|G002|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.351650954929404,-0.21562637223920442,0.3371364684594634
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,0.0060847015097210775,0.27544028039175206
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.011245794516300405,0.32068115746352127
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,-0.18971605550573,0.26466981133185313
+paired_hidden_nominal|G003,paired_hidden_nominal|G003|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.21119593016754817,0.3205529463220506
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,0.024742944722260275,0.2297656445148728
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.030821345940629862,0.37489299622737016
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,-0.16386377092708077,0.2007601603477052
+paired_hidden_nominal|G004,paired_hidden_nominal|G004|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.23062301751813144,0.3743830926615445
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.351650954929404,0.051946554521505775,0.13724608391328996
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.351650954929404,-0.0138910992063245,0.3095460977082499
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.351650954929404,-0.131266738727402,0.09503153042820295
+paired_hidden_nominal|G005,paired_hidden_nominal|G005|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.351650954929404,-0.213449029881076,0.3084096766540029
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,-0.00337423880352364,0.3105186878721556
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.02316444257840266,0.3621706557006753
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,-0.19917499581898082,0.2997482188122726
+paired_hidden_nominal|G006,paired_hidden_nominal|G006|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.2231145782296577,0.3620424445592237
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,0.017146238616832794,0.26050574156197787
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.04692271032503392,0.42780248575431046
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,-0.17146047703251188,0.23150025739481975
+paired_hidden_nominal|G007,paired_hidden_nominal|G007|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.24672438190254195,0.4272925821885015
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.351650954929404,0.038925806819879304,0.215189366297826
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.351650954929404,-0.07360641475151646,0.5092597472053353
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.853997098208282,,
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.901749328937935,,
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.351650954929404,-0.14428748642902697,0.1729748128127352
+paired_hidden_nominal|G008,paired_hidden_nominal|G008|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.351650954929404,-0.273164345426264,0.5081233261510779
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,-0.0013219079881326642,0.2893793572149373
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|plus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.019719857015568103,0.33739931732176964
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,0.1,False,,120,24.3516509549294,-0.1971226650035852,0.27860888815504214
+paired_hidden_nominal|G009,paired_hidden_nominal|G009|minus,paired_hidden_nominal,paired,P4,T+XY_dense,dense,NominalControl,1.0,False,,120,24.3516509549294,-0.21966999266681758,0.33727110618030354
+paired_hidden_i0|G000,paired_hidden_i0|G000|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.2009608258891776,-0.21544261823683902
+paired_hidden_i0|G000,paired_hidden_i0|G000|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.22611531703490428,-0.2804464553672578
+paired_hidden_i0|G000,paired_hidden_i0|G000|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.1820110692639863,-0.19809262236604175
+paired_hidden_i0|G000,paired_hidden_i0|G000|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.19676136216875928,-0.23913399699536583
+paired_hidden_i0|G000,paired_hidden_i0|G000|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,0.05562463294119071,0.1406757354599877
+paired_hidden_i0|G000,paired_hidden_i0|G000|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,0.04100168114151601,0.17824472463077776
+paired_hidden_i0|G000,paired_hidden_i0|G000|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.010246341021934273,-0.23857782637517141
+paired_hidden_i0|G000,paired_hidden_i0|G000|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.031003810485956077,-0.29239622846833146
+paired_hidden_i0|G000,paired_hidden_i0|G000|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.0003368905394422407,-0.20676577631552362
+paired_hidden_i0|G000,paired_hidden_i0|G000|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.011189584736282352,-0.2389882603542306
+paired_hidden_i0|G000,paired_hidden_i0|G000|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,-0.13718277361527464,0.12244776205779175
+paired_hidden_i0|G000,paired_hidden_i0|G000|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,-0.1589004706429159,0.17799603861733393
+paired_hidden_i0|G001,paired_hidden_i0|G001|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.1651266918964634,-0.10626853112429044
+paired_hidden_i0|G001,paired_hidden_i0|G001|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.22313748857587376,-0.2559565862516682
+paired_hidden_i0|G001,paired_hidden_i0|G001|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.15768817368017937,-0.11377519966390917
+paired_hidden_i0|G001,paired_hidden_i0|G001|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.19569648057386152,-0.21935972115482505
+paired_hidden_i0|G001,paired_hidden_i0|G001|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,0.08354337715325195,0.08542373094141384
+paired_hidden_i0|G001,paired_hidden_i0|G001|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,0.05795036898063455,0.15144526743812442
+paired_hidden_i0|G001,paired_hidden_i0|G001|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,-0.01891447507796927,-0.1460817153614955
+paired_hidden_i0|G001,paired_hidden_i0|G001|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.02819142138529176,-0.2683286600105904
+paired_hidden_i0|G001,paired_hidden_i0|G001|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.018874439197054407,-0.13806031662336848
+paired_hidden_i0|G001,paired_hidden_i0|G001|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.010238688643307126,-0.2195266735995013
+paired_hidden_i0|G001,paired_hidden_i0|G001|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,-0.10042718558867429,0.0451503266405068
+paired_hidden_i0|G001,paired_hidden_i0|G001|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,-0.14166247657397885,0.1504613811604491
+paired_hidden_i0|G002,paired_hidden_i0|G002|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.853997098208282,0.16099587270649246,-0.13829249603891752
+paired_hidden_i0|G002,paired_hidden_i0|G002|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.853997098208282,0.3128235842488262,-0.5303883344574973
+paired_hidden_i0|G002,paired_hidden_i0|G002|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.901749328937935,0.15714606367480846,-0.15507565927312944
+paired_hidden_i0|G002,paired_hidden_i0|G002|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.901749328937935,0.2622628086770368,-0.44743839168619237
+paired_hidden_i0|G002,paired_hidden_i0|G002|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.9003581988322,0.10359333678233386,-0.008237736462500433
+paired_hidden_i0|G002,paired_hidden_i0|G002|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.9003581988322,0.15633598483749053,-0.14246753680456822
+paired_hidden_i0|G002,paired_hidden_i0|G002|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.853997098208282,-0.018627889681550682,-0.18854789047932122
+paired_hidden_i0|G002,paired_hidden_i0|G002|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.853997098208282,0.11814775082630984,-0.5434500083495994
+paired_hidden_i0|G002,paired_hidden_i0|G002|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.901749328937935,-0.014899794372474668,-0.1910857169702194
+paired_hidden_i0|G002,paired_hidden_i0|G002|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.901749328937935,0.0769923686976125,-0.44811917361123965
+paired_hidden_i0|G002,paired_hidden_i0|G002|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.9003581988322,-0.07548236323374022,-0.06006610056408164
+paired_hidden_i0|G002,paired_hidden_i0|G002|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.9003581988322,-0.042808357832089756,-0.14464172703688835
+paired_hidden_i0|G003,paired_hidden_i0|G003|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.2071212825215367,-0.23732296479546555
+paired_hidden_i0|G003,paired_hidden_i0|G003|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.23435403331508767,-0.3077093064188099
+paired_hidden_i0|G003,paired_hidden_i0|G003|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.186737575933643,-0.21722467054537947
+paired_hidden_i0|G003,paired_hidden_i0|G003|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.20265115006270876,-0.2615129750571882
+paired_hidden_i0|G003,paired_hidden_i0|G003|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,0.057717060580018804,0.12944035568164886
+paired_hidden_i0|G003,paired_hidden_i0|G003|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,0.04457852572849831,0.16320435690727902
+paired_hidden_i0|G003,paired_hidden_i0|G003|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.01640679765430159,-0.2604581729338192
+paired_hidden_i0|G003,paired_hidden_i0|G003|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.039242526766149755,-0.3196590795199102
+paired_hidden_i0|G003,paired_hidden_i0|G003|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.004389616130221342,-0.22589782449488033
+paired_hidden_i0|G003,paired_hidden_i0|G003|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.017079372630239915,-0.2613672384160753
+paired_hidden_i0|G003,paired_hidden_i0|G003|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,-0.1350903459764462,0.11121238227945195
+paired_hidden_i0|G003,paired_hidden_i0|G003|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,-0.1553236260559331,0.16295567089383392
+paired_hidden_i0|G004,paired_hidden_i0|G004|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.1967565733612516,-0.2133395481305231
+paired_hidden_i0|G004,paired_hidden_i0|G004|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.29533199727339104,-0.46808056764686096
+paired_hidden_i0|G004,paired_hidden_i0|G004|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.18631495462402017,-0.21892383698760973
+paired_hidden_i0|G004,paired_hidden_i0|G004|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.24997529550131084,-0.39609778804437096
+paired_hidden_i0|G004,paired_hidden_i0|G004|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,0.10614162239028013,0.0025816841281357176
+paired_hidden_i0|G004,paired_hidden_i0|G004|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,0.12522541548438337,-0.045886828482436595
+paired_hidden_i0|G004,paired_hidden_i0|G004|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.012715406386815913,-0.25315273236772046
+paired_hidden_i0|G004,paired_hidden_i0|G004|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.10038593008280297,-0.48045264140576766
+paired_hidden_i0|G004,paired_hidden_i0|G004|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.009752341746787872,-0.24320895394707323
+paired_hidden_i0|G004,paired_hidden_i0|G004|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.06451750357075903,-0.39626474048905436
+paired_hidden_i0|G004,paired_hidden_i0|G004|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,-0.07782894035165248,-0.03769172017275537
+paired_hidden_i0|G004,paired_hidden_i0|G004|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,-0.0743874300702454,-0.0468707147600729
+paired_hidden_i0|G005,paired_hidden_i0|G005|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.853997098208282,0.17466022063803968,-0.14270968465696518
+paired_hidden_i0|G005,paired_hidden_i0|G005|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.853997098208282,0.33385064620856403,-0.5537597068196644
+paired_hidden_i0|G005,paired_hidden_i0|G005|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.901749328937935,0.1708128623193216,-0.1622132334192343
+paired_hidden_i0|G005,paired_hidden_i0|G005|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.901749328937935,0.2819288558803306,-0.471216951170324
+paired_hidden_i0|G005,paired_hidden_i0|G005|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.9003581988322,0.11474190944964083,-0.006105906569742696
+paired_hidden_i0|G005,paired_hidden_i0|G005|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.9003581988322,0.1699122128321211,-0.14644918577282667
+paired_hidden_i0|G005,paired_hidden_i0|G005|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.853997098208282,-0.004963541750000608,-0.1929650790973762
+paired_hidden_i0|G005,paired_hidden_i0|G005|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.853997098208282,0.13917481278605698,-0.5668213807117904
+paired_hidden_i0|G005,paired_hidden_i0|G005|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.901749328937935,-0.0012329957279556415,-0.1982232911163403
+paired_hidden_i0|G005,paired_hidden_i0|G005|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.901749328937935,0.09665841590092121,-0.47189773309541255
+paired_hidden_i0|G005,paired_hidden_i0|G005|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.9003581988322,-0.06433379056643468,-0.057934270671320356
+paired_hidden_i0|G005,paired_hidden_i0|G005|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.9003581988322,-0.029232129837465055,-0.14862337600513192
+paired_hidden_i0|G006,paired_hidden_i0|G006|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.2277717995870844,-0.28149575513998376
+paired_hidden_i0|G006,paired_hidden_i0|G006|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.2594748388765494,-0.3634513084175854
+paired_hidden_i0|G006,paired_hidden_i0|G006|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.2044489268499635,-0.25735608543681243
+paired_hidden_i0|G006,paired_hidden_i0|G006|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.22296113507692225,-0.30889007057413925
+paired_hidden_i0|G006,paired_hidden_i0|G006|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,0.09118714480959761,0.052895335205402565
+paired_hidden_i0|G006,paired_hidden_i0|G006|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,0.08909238864282948,0.05837118427472194
+paired_hidden_i0|G006,paired_hidden_i0|G006|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.03705731471985098,-0.30463096327834166
+paired_hidden_i0|G006,paired_hidden_i0|G006|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.06436333232761358,-0.37540108151869106
+paired_hidden_i0|G006,paired_hidden_i0|G006|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.022100967046534713,-0.26602923938629375
+paired_hidden_i0|G006,paired_hidden_i0|G006|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.03738935764444512,-0.30874433393300343
+paired_hidden_i0|G006,paired_hidden_i0|G006|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,-0.1016202617468681,0.03466736180320755
+paired_hidden_i0|G006,paired_hidden_i0|G006|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,-0.11080976314160292,0.05812249826127941
+paired_hidden_i0|G007,paired_hidden_i0|G007|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.15992305821290692,-0.11201167807135769
+paired_hidden_i0|G007,paired_hidden_i0|G007|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.2191938370266673,-0.26499098862319753
+paired_hidden_i0|G007,paired_hidden_i0|G007|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.1522602803333326,-0.11787038901296312
+paired_hidden_i0|G007,paired_hidden_i0|G007|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.19073830037206832,-0.2247910133116386
+paired_hidden_i0|G007,paired_hidden_i0|G007|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,0.068293473318729,0.10546003389444926
+paired_hidden_i0|G007,paired_hidden_i0|G007|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,0.030019796908079575,0.20393747273530163
+paired_hidden_i0|G007,paired_hidden_i0|G007|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,-0.024118108761526726,-0.15182486230856018
+paired_hidden_i0|G007,paired_hidden_i0|G007|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.024247769836083302,-0.27736306238211456
+paired_hidden_i0|G007,paired_hidden_i0|G007|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.02430233254390056,-0.14215550597242435
+paired_hidden_i0|G007,paired_hidden_i0|G007|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.0052805084415150465,-0.22495796575631807
+paired_hidden_i0|G007,paired_hidden_i0|G007|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,-0.11567708942320071,0.06518662959355084
+paired_hidden_i0|G007,paired_hidden_i0|G007|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,-0.16959304864654212,0.20295358645764738
+paired_hidden_i0|G008,paired_hidden_i0|G008|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.853997098208282,0.1228519405128505,-0.018907881402958994
+paired_hidden_i0|G008,paired_hidden_i0|G008|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.853997098208282,0.17334885548408505,-0.14860570461808273
+paired_hidden_i0|G008,paired_hidden_i0|G008|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.901749328937935,0.11940501497924265,-0.028985283326040483
+paired_hidden_i0|G008,paired_hidden_i0|G008|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.901749328937935,0.15530026342115358,-0.12819418702739996
+paired_hidden_i0|G008,paired_hidden_i0|G008|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.9003581988322,0.06944150736565588,0.09970827813067625
+paired_hidden_i0|G008,paired_hidden_i0|G008|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.9003581988322,-0.008454974275295136,0.3002168563372174
+paired_hidden_i0|G008,paired_hidden_i0|G008|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.853997098208282,-0.05677182187519152,-0.0691632758433655
+paired_hidden_i0|G008,paired_hidden_i0|G008|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.853997098208282,-0.021326977938427694,-0.16166737851019408
+paired_hidden_i0|G008,paired_hidden_i0|G008|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.901749328937935,-0.052640843068036396,-0.0649953410231417
+paired_hidden_i0|G008,paired_hidden_i0|G008|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.901749328937935,-0.029970176558260293,-0.12887496895247616
+paired_hidden_i0|G008,paired_hidden_i0|G008|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.9003581988322,-0.10963419265042064,0.0478799140291012
+paired_hidden_i0|G008,paired_hidden_i0|G008|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.9003581988322,-0.2075993169448855,0.298042666104923
+paired_hidden_i0|G009,paired_hidden_i0|G009|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.1983564613744859,-0.21151468148521413
+paired_hidden_i0|G009,paired_hidden_i0|G009|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.22308776389902835,-0.2754240365113217
+paired_hidden_i0|G009,paired_hidden_i0|G009|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,0.17931920474688273,-0.19339758903969656
+paired_hidden_i0|G009,paired_hidden_i0|G009|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.19375287774726613,-0.23355670928571612
+paired_hidden_i0|G009,paired_hidden_i0|G009|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,0.04829240254429309,0.15667141968387316
+paired_hidden_i0|G009,paired_hidden_i0|G009|plus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,0.03134525318625537,0.20019341256488282
+paired_hidden_i0|G009,paired_hidden_i0|G009|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,0.1,False,,120,25.85399709820829,0.007641976507245715,-0.23464988962355465
+paired_hidden_i0|G009,paired_hidden_i0|G009|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M2,1.0,False,,120,25.85399709820829,0.027976257350084063,-0.2873738096124055
+paired_hidden_i0|G009,paired_hidden_i0|G009|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,0.1,False,,120,22.90174932893793,-0.0030287550565428222,-0.20207074298918662
+paired_hidden_i0|G009,paired_hidden_i0|G009|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,M3,1.0,False,,120,22.90174932893793,0.008181100314792716,-0.23341097264459051
+paired_hidden_i0|G009,paired_hidden_i0|G009|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,0.1,False,,120,30.900358198832205,-0.1445150040121718,0.138443446281676
+paired_hidden_i0|G009,paired_hidden_i0|G009|minus,paired_hidden_i0,paired,P4,T+XY_dense,dense,I0Control,1.0,False,,120,30.900358198832205,-0.1685568985981759,0.19994472655143739
+transfer|G000,transfer|G000|I1,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G000,transfer|G000|I1,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G000,transfer|G000|I1,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G000,transfer|G000|I1,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G000,transfer|G000|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G000,transfer|G000|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G000,transfer|G000|I2,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G000,transfer|G000|I2,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G000,transfer|G000|I2,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G000,transfer|G000|I2,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G000,transfer|G000|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G000,transfer|G000|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,2.974530608972206,-2.8673241140864394
+transfer|G001,transfer|G001|I1,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G001,transfer|G001|I1,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G001,transfer|G001|I1,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G001,transfer|G001|I1,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G001,transfer|G001|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G001,transfer|G001|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G001,transfer|G001|I2,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G001,transfer|G001|I2,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G001,transfer|G001|I2,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G001,transfer|G001|I2,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G001,transfer|G001|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G001,transfer|G001|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,2.9570397668428066,-2.810862290477514
+transfer|G002,transfer|G002|I1,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G002,transfer|G002|I1,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G002,transfer|G002|I1,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G002,transfer|G002|I1,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G002,transfer|G002|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G002,transfer|G002|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G002,transfer|G002|I2,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G002,transfer|G002|I2,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G002,transfer|G002|I2,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G002,transfer|G002|I2,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G002,transfer|G002|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G002,transfer|G002|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,2.952049073518912,-2.7793803107356023
+transfer|G003,transfer|G003|I1,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G003,transfer|G003|I1,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G003,transfer|G003|I1,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G003,transfer|G003|I1,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G003,transfer|G003|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G003,transfer|G003|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G003,transfer|G003|I2,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G003,transfer|G003|I2,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G003,transfer|G003|I2,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G003,transfer|G003|I2,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G003,transfer|G003|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G003,transfer|G003|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,2.967134561034802,-2.8418734253537865
+transfer|G004,transfer|G004|I1,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G004,transfer|G004|I1,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G004,transfer|G004|I1,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G004,transfer|G004|I1,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G004,transfer|G004|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G004,transfer|G004|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G004,transfer|G004|I2,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G004,transfer|G004|I2,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G004,transfer|G004|I2,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G004,transfer|G004|I2,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G004,transfer|G004|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G004,transfer|G004|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,2.910191074138735,-2.671306734262655
+transfer|G005,transfer|G005|I1,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G005,transfer|G005|I1,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G005,transfer|G005|I1,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G005,transfer|G005|I1,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G005,transfer|G005|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G005,transfer|G005|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G005,transfer|G005|I2,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G005,transfer|G005|I2,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G005,transfer|G005|I2,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G005,transfer|G005|I2,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G005,transfer|G005|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G005,transfer|G005|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,2.8977213637616774,-2.6666566957382027
+transfer|G006,transfer|G006|I1,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G006,transfer|G006|I1,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G006,transfer|G006|I1,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G006,transfer|G006|I1,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G006,transfer|G006|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G006,transfer|G006|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G006,transfer|G006|I2,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G006,transfer|G006|I2,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G006,transfer|G006|I2,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G006,transfer|G006|I2,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G006,transfer|G006|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G006,transfer|G006|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,3.0171872233092913,-2.9667908916318306
+transfer|G007,transfer|G007|I1,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G007,transfer|G007|I1,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G007,transfer|G007|I1,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G007,transfer|G007|I1,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G007,transfer|G007|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G007,transfer|G007|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G007,transfer|G007|I2,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G007,transfer|G007|I2,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G007,transfer|G007|I2,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G007,transfer|G007|I2,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G007,transfer|G007|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G007,transfer|G007|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,3.043140107245918,-3.025329087266484
+transfer|G008,transfer|G008|I1,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G008,transfer|G008|I1,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G008,transfer|G008|I1,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G008,transfer|G008|I1,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G008,transfer|G008|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G008,transfer|G008|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G008,transfer|G008|I2,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G008,transfer|G008|I2,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G008,transfer|G008|I2,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G008,transfer|G008|I2,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G008,transfer|G008|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G008,transfer|G008|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,2.883882805523613,-2.6009775169182063
+transfer|G009,transfer|G009|I1,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G009,transfer|G009|I1,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G009,transfer|G009|I1,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G009,transfer|G009|I1,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G009,transfer|G009|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G009,transfer|G009|I1,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G009,transfer|G009|I2,transfer,transfer,P4,T+XY_dense,dense,M2,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G009,transfer|G009|I2,transfer,transfer,P4,T+XY_dense,dense,M2,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,25.85399709820829,,
+transfer|G009,transfer|G009|I2,transfer,transfer,P4,T+XY_dense,dense,M3,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G009,transfer|G009|I2,transfer,transfer,P4,T+XY_dense,dense,M3,1.0,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,22.90174932893793,,
+transfer|G009,transfer|G009|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,0.1,True,estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained,120,31.371308694308595,,
+transfer|G009,transfer|G009|I2,transfer,transfer,P4,T+XY_dense,dense,TCpl_matched,1.0,False,,120,31.371308694308595,2.9438325628571063,-2.780780125563338

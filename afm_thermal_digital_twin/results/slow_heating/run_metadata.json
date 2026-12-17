@@ -1,0 +1,35 @@
+{
+  "data_origin": "synthetic forward simulation (Phase 1 digital-twin prototype)",
+  "protocol_name": "slow_heating",
+  "created_utc": "2026-12-15T11:14:31.979035+00:00",
+  "python_version": "3.14.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "package_versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2",
+    "PyYAML": "6.0.5",
+    "scikit-image": null
+  },
+  "random_seed": 2025,
+  "sensor_sampling_rate_hz": 1.0,
+  "reference_surface_name": "synthetic_nanoscale_surface",
+  "reference_surface_grid": [
+    1201,
+    1201
+  ],
+  "reference_surface_domain_nm": [
+    -250.0,
+    1250.0,
+    -250.0,
+    1250.0
+  ],
+  "nominal_fov_nm": [
+    1000.0,
+    1000.0
+  ],
+  "scan_start_s": 600.0,
+  "scan_end_s": 840.0,
+  "drift_reference_mode": "scan_start"
+}

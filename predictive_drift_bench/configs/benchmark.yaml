@@ -1,0 +1,36 @@
+presentation_root: ../final_release/AFM_Digital_Twin_Demo_Final
+
+protocols:
+  - name: fast_heating
+    label: A
+    file: fast_heating.yaml
+  - name: program_b_heating_rate_0p7
+    label: B
+    file: program_b_heating_rate_0p7.yaml
+
+frame_durations_s: [30.0, 60.0, 120.0]
+noise_sigma_nm: [0.0, 0.1, 0.25, 0.5]
+
+scan:
+  n_x: 192
+  n_y: 192
+  trace_fraction: 0.8
+  retrace_fraction: 0.2
+  drift_reference: zero
+
+correlation:
+  sigma_px: 1.0
+  max_shift_fraction: 0.25
+
+prediction:
+  windows: [growing, sliding_3]
+  degrees: [1, 2]
+  min_target_index: 3
+
+seed: 2025
+
+reference_diagnostic_protocols: [fast_heating, program_b_heating_rate_0p7]
+reference_diagnostic_frame_times_s: [30.0, 60.0]
+z_channel_frame_time_s: 30.0
+z_channel_noise_sigma_nm: 0.5
+figure_dpi: 200

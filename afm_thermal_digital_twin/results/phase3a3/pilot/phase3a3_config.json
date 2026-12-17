@@ -1,0 +1,434 @@
+{
+  "phase": "3A.3",
+  "base_config": {
+    "path": "configs/phase3a2.yaml",
+    "random_seed": 203201,
+    "development_seed": 203101,
+    "evaluation_seed": 203301,
+    "protocols": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P6"
+    ],
+    "measurement_primary": {
+      "name": "frame_240_w960_d5",
+      "mode": "frame",
+      "interval_s": 240.0,
+      "window_s": 960.0,
+      "latency_s": 5.0,
+      "sample_noise_std_nm": [
+        0.75,
+        0.75
+      ],
+      "reference_noise_std_nm": 0.5,
+      "auxiliary": false,
+      "sweep": "",
+      "metadata": {}
+    },
+    "measurement_auxiliary": {
+      "name": "point_10_w240_d5",
+      "mode": "point",
+      "interval_s": 10.0,
+      "window_s": 240.0,
+      "latency_s": 5.0,
+      "sample_noise_std_nm": [
+        0.75,
+        0.75
+      ],
+      "reference_noise_std_nm": 0.0,
+      "auxiliary": true,
+      "sweep": "",
+      "metadata": {}
+    },
+    "prior_calibration": {
+      "n_replicates": 4,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "mode": "point",
+      "interval_s": 1.0,
+      "window_s": 960.0,
+      "latency_s": 0.5,
+      "sample_noise_std_nm": [
+        0.75,
+        0.75
+      ],
+      "reference_noise_std_nm": 0.0,
+      "duration_s": 960.0,
+      "broad_prior_std": 10.0
+    },
+    "prior_measurement": {
+      "name": "prior_point_1_w960_d05",
+      "mode": "point",
+      "interval_s": 1.0,
+      "window_s": 960.0,
+      "latency_s": 0.5,
+      "sample_noise_std_nm": [
+        0.75,
+        0.75
+      ],
+      "reference_noise_std_nm": 0.0,
+      "auxiliary": false,
+      "sweep": "",
+      "metadata": {}
+    },
+    "stability": {
+      "run_to_run_offsets_1_per_K": [
+        -0.0025,
+        0.0,
+        0.0025
+      ],
+      "slow_delta_1_per_K": 0.0025,
+      "slow_profile": "sigmoid",
+      "slow_center_s": 480.0,
+      "slow_width_s": 120.0,
+      "abrupt_delta_1_per_K": 0.0025,
+      "abrupt_pre_step_lead_s": 480.0,
+      "abrupt_post_step_delay_s": 120.0,
+      "abrupt_transition_s": 1.0,
+      "categories": [
+        "stable",
+        "run_to_run",
+        "slow",
+        "abrupt"
+      ]
+    },
+    "mismatch_levels": {
+      "matched": 0.0,
+      "weak": 0.0025,
+      "nominal": 0.005,
+      "stronger": 0.01
+    }
+  },
+  "phase3a3": {
+    "random_seed": 303201,
+    "development_seed": 303101,
+    "evaluation_seed": 303301,
+    "protocols": {
+      "development": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P6"
+      ],
+      "evaluation": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "evaluation_augmented": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "prior": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ]
+    },
+    "modes": {
+      "pilot": {
+        "name": "pilot",
+        "n_groups": 6,
+        "n_instruments": 6,
+        "protocol_set": "development",
+        "include_timing": false,
+        "include_stability": true,
+        "include_application": false,
+        "include_prior": true
+      },
+      "evaluation": {
+        "name": "evaluation",
+        "n_groups": 30,
+        "n_instruments": 6,
+        "protocol_set": "evaluation",
+        "include_timing": false,
+        "include_stability": true,
+        "include_application": false,
+        "include_prior": true
+      },
+      "evaluation_augmented": {
+        "name": "evaluation_augmented",
+        "n_groups": 42,
+        "n_instruments": 7,
+        "protocol_set": "evaluation_augmented",
+        "include_timing": false,
+        "include_stability": true,
+        "include_application": false,
+        "include_prior": true
+      }
+    },
+    "precision": {
+      "target_ci_halfwidth_nm": 0.1,
+      "pilot_sd_inflation": 1.25,
+      "min_groups": 24,
+      "min_instruments": 5,
+      "n_groups_base": 30,
+      "n_groups_augmented": 42,
+      "instruments_base": 6,
+      "instruments_augmented": 7,
+      "note": "The pilot group-level SD is inflated by 1.25 for the planning SD."
+    },
+    "gate": {
+      "prior_std_floor": 0.05,
+      "prior_std_floor_note": "Conservative floor when a calibration prior SD is numerically unreliable.",
+      "min_prior_runs": 2,
+      "rules": [
+        {
+          "name": "PG_innovation",
+          "max_innovation_p_value": 0.05,
+          "min_prior_z": null,
+          "max_conditional_se_a": null,
+          "max_latest_release_age_s": null,
+          "max_abs_a_update": 3.0,
+          "min_independent_contrasts": 1
+        },
+        {
+          "name": "PG_prior_z",
+          "max_innovation_p_value": null,
+          "min_prior_z": 2.0,
+          "max_conditional_se_a": null,
+          "max_latest_release_age_s": null,
+          "max_abs_a_update": 3.0,
+          "min_independent_contrasts": 1
+        },
+        {
+          "name": "PG_combined",
+          "max_innovation_p_value": 0.05,
+          "min_prior_z": 2.0,
+          "max_conditional_se_a": null,
+          "max_latest_release_age_s": null,
+          "max_abs_a_update": 3.0,
+          "min_independent_contrasts": 1
+        },
+        {
+          "name": "PG_combined_excitation_age",
+          "max_innovation_p_value": 0.05,
+          "min_prior_z": 2.0,
+          "max_conditional_se_a": 0.25,
+          "max_latest_release_age_s": 240.0,
+          "max_abs_a_update": 3.0,
+          "min_independent_contrasts": 1
+        },
+        {
+          "name": "PG_strict",
+          "max_innovation_p_value": 0.01,
+          "min_prior_z": 2.5,
+          "max_conditional_se_a": 0.2,
+          "max_latest_release_age_s": 120.0,
+          "max_abs_a_update": 3.0,
+          "min_independent_contrasts": 1
+        }
+      ]
+    },
+    "selection": {
+      "candidate_strategy": "F3_prior_gate",
+      "baseline_strategy": "F1_prior",
+      "f3_baseline": "F3_online_prior",
+      "primary_development_measurement": "primary",
+      "primary_development_category": "run_to_run",
+      "primary_development_levels": [
+        "matched",
+        "weak",
+        "nominal",
+        "stronger"
+      ],
+      "coverage_min": 0.05,
+      "max_mean_degradation_nm": 0.05,
+      "tail_worst_group_min_nm": -0.2,
+      "tail_max_fraction_degradation_gt_0p05": 0.1,
+      "development_max_fraction_degradation_gt_0p05": 0.16666666666666666,
+      "leave_one_out_min_primary_nm": 0.0,
+      "objective": "development_primary_mean_improvement",
+      "tie_break": "coverage",
+      "freeze_if_none": true
+    },
+    "primary": {
+      "category": "run_to_run",
+      "measurement": "primary",
+      "levels": [
+        "matched",
+        "weak",
+        "nominal",
+        "stronger"
+      ],
+      "level_weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "offsets_1_per_K": [
+        -0.0025,
+        0.0,
+        0.0025
+      ],
+      "offset_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "baseline": "F1_prior",
+      "candidate": "F3_prior_gate",
+      "metric": "pixel_rmse_xy_nm",
+      "scenario": "run_to_run|frame|equal_weight_four_strength_strata"
+    },
+    "primary_anchor": {
+      "category": "run_to_run",
+      "measurement": "primary",
+      "levels": [
+        "nominal"
+      ],
+      "level_weights": [
+        1.0
+      ],
+      "offsets_1_per_K": [
+        -0.0025,
+        0.0,
+        0.0025
+      ],
+      "offset_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    "secondary": [
+      {
+        "name": "run_to_run_aux_point",
+        "category": "run_to_run",
+        "measurement": "auxiliary",
+        "levels": [
+          "matched",
+          "weak",
+          "nominal",
+          "stronger"
+        ],
+        "level_weights": [
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      },
+      {
+        "name": "slow_nominal_frame",
+        "category": "slow",
+        "measurement": "primary",
+        "levels": [
+          "nominal"
+        ],
+        "level_weights": [
+          1.0
+        ]
+      },
+      {
+        "name": "abrupt_pre_nominal_frame",
+        "category": "abrupt",
+        "subcategory": "pre",
+        "measurement": "primary",
+        "levels": [
+          "nominal"
+        ],
+        "level_weights": [
+          1.0
+        ]
+      },
+      {
+        "name": "abrupt_post_nominal_frame",
+        "category": "abrupt",
+        "subcategory": "post",
+        "measurement": "primary",
+        "levels": [
+          "nominal"
+        ],
+        "level_weights": [
+          1.0
+        ]
+      }
+    ],
+    "safety": {
+      "layers": [
+        {
+          "name": "stable_matched",
+          "category": "stable",
+          "level": "matched"
+        },
+        {
+          "name": "stable_weak",
+          "category": "stable",
+          "level": "weak"
+        },
+        {
+          "name": "stable_nominal",
+          "category": "stable",
+          "level": "nominal"
+        }
+      ],
+      "baseline": "F1_prior",
+      "reference_base": "M3_matched_base",
+      "i0_instrument": "I0",
+      "max_mean_degradation_nm": 0.05,
+      "confidence": 0.95,
+      "degradation_upper_bound_required": true,
+      "note": "The true matched base uses the true nested a=0 strength and is a reference upper bound, not deployable."
+    },
+    "tail": {
+      "worst_group_min_nm": -0.2,
+      "max_fraction_degradation_gt_0p05": 0.1,
+      "p05_report_only_nm": -0.1,
+      "primary_scenario_only": true,
+      "note": "Worst-group and fraction criteria are both required; the 5th percentile is reported."
+    },
+    "thresholds": {
+      "tie_tolerance_nm": 1e-09,
+      "provisional_primary_improvement_nm": 0.1,
+      "provisional_degradation_nm": 0.05,
+      "primary_at_least_nm": 0.1,
+      "sensitivity_nm": [
+        0.05,
+        0.1,
+        0.2,
+        0.3,
+        0.5
+      ],
+      "sensitivity_fovs_nm": [
+        100.0,
+        250.0,
+        500.0,
+        1000.0
+      ],
+      "image_scan_pixels": 192
+    },
+    "bootstrap": {
+      "replicates": 5000,
+      "seed": 303302,
+      "confidence": 0.95,
+      "cluster_replicates": 5000
+    },
+    "evaluation": {
+      "one_time": true,
+      "base_n_groups": 30,
+      "augmented_n_groups": 42,
+      "target_ci_halfwidth_nm": 0.1,
+      "primary_measurement": "primary",
+      "include_auxiliary_secondary": true,
+      "include_f2_no_prior_control": true,
+      "include_f0_nominal_control": true,
+      "include_f4_classical": true
+    }
+  }
+}

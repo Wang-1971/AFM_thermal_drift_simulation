@@ -1,0 +1,12 @@
+{
+  "phase": "3A.1 audit reproduction of 3A",
+  "mode": "pilot",
+  "stage": "3a_reproduction",
+  "status": "executed",
+  "results_directory": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase3\\3a1\\audit\\phase3a_reproduction",
+  "runtime_s": 62.18851829999767,
+  "sealed_final_protocols_executed": false,
+  "sealed_protocols_accessed": false,
+  "original_3a_results_modified": false,
+  "neural_networks_trained": false
+}

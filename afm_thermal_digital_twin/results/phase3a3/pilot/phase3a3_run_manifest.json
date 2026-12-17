@@ -1,0 +1,30 @@
+{
+  "phase": "3A.3",
+  "mode": "pilot",
+  "status": "development_pilot_completed",
+  "n_instruments": 6,
+  "n_groups": 6,
+  "n_runs": 168,
+  "n_metric_rows": 4032,
+  "n_prediction_rows": 20160,
+  "n_prior_runs": 96,
+  "n_candidate_gates": 5,
+  "selected_gate_rule": "PG_innovation",
+  "selected_candidate": "F3_prior_gate",
+  "evaluation_design": {
+    "n_groups": 30,
+    "n_instruments": 6,
+    "protocols": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "augmented": false,
+    "n_required": 24
+  },
+  "sealed_protocols_accessed": false,
+  "neural_network_trained": false,
+  "runtime_s": 184.1867293999967
+}

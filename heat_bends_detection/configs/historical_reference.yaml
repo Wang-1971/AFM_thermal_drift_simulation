@@ -1,0 +1,14 @@
+# Rounded values quoted in the task prompt. These are references for comparison,
+# not computed results and not targets for tuning.
+source: "task prompt (rounded user-reported values)"
+values:
+  base:
+    clean: 0.7508
+    mild: 0.7681
+    medium: 0.7433
+    severe: 0.7468
+  drift_ft:
+    clean: 0.8582
+    mild: 0.8657
+    medium: 0.8194
+    severe: 0.8285

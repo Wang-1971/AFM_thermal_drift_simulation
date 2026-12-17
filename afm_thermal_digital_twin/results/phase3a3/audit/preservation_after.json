@@ -1,0 +1,24 @@
+{
+  "phase": "3A.3",
+  "kind": "historical_preservation_after",
+  "n_historical_files": 639,
+  "n_missing": 0,
+  "n_changed": 0,
+  "historical_unchanged": true,
+  "missing": [],
+  "changed": [],
+  "n_new_files_in_allowlisted_paths": 10,
+  "new_files": [
+    "notebooks/06_phase3a3_prior_gate.ipynb",
+    "src/phase3a3_analysis.py",
+    "src/phase3a3_audit.py",
+    "src/phase3a3_config.py",
+    "src/phase3a3_gate.py",
+    "src/phase3a3_historical.py",
+    "src/phase3a3_pipeline.py",
+    "src/phase3a3_simulation.py",
+    "src/phase3a3_visualization.py",
+    "tests/test_phase3a3.py"
+  ],
+  "scope": "Only the before-manifest historical files are compared. New Phase 3A.3 source/config/test/notebook/result files are expected and are reported separately. The sealed protocol file is excluded."
+}

@@ -1,0 +1,567 @@
+{
+  "n_prior_runs": 96,
+  "n_prior_keys": 24,
+  "runs_per_key": 4,
+  "calibration_duration_per_run_s": 960.0,
+  "n_prior_experiments_per_key": 4,
+  "measurement_config": "prior_point_1_w960_d05",
+  "isolation": {
+    "current_evaluation_runs_excluded": true,
+    "prior_run_id_prefix": "prior|",
+    "prior_seed_namespace": "prior"
+  },
+  "keys": [
+    {
+      "prior_key": "DEV_V1|matched",
+      "instrument_id": "DEV_V1",
+      "split": "development",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": -0.2640548791569255,
+      "a_std": 0.1536601851683167,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V1|matched|P1|r0",
+        "prior|development|DEV_V1|matched|P2|r1",
+        "prior|development|DEV_V1|matched|P3|r2",
+        "prior|development|DEV_V1|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V1|nominal",
+      "instrument_id": "DEV_V1",
+      "split": "development",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 0.756270458183318,
+      "a_std": 0.1820030299832169,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V1|nominal|P1|r0",
+        "prior|development|DEV_V1|nominal|P2|r1",
+        "prior|development|DEV_V1|nominal|P3|r2",
+        "prior|development|DEV_V1|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V1|stronger",
+      "instrument_id": "DEV_V1",
+      "split": "development",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 1.708977675164917,
+      "a_std": 0.10562511334156992,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V1|stronger|P1|r0",
+        "prior|development|DEV_V1|stronger|P2|r1",
+        "prior|development|DEV_V1|stronger|P3|r2",
+        "prior|development|DEV_V1|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V1|weak",
+      "instrument_id": "DEV_V1",
+      "split": "development",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.35644986893007535,
+      "a_std": 0.004674084551058518,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V1|weak|P1|r0",
+        "prior|development|DEV_V1|weak|P2|r1",
+        "prior|development|DEV_V1|weak|P3|r2",
+        "prior|development|DEV_V1|weak|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V2|matched",
+      "instrument_id": "DEV_V2",
+      "split": "development",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": -0.18622323712502212,
+      "a_std": 0.0976088302237719,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V2|matched|P1|r0",
+        "prior|development|DEV_V2|matched|P2|r1",
+        "prior|development|DEV_V2|matched|P3|r2",
+        "prior|development|DEV_V2|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V2|nominal",
+      "instrument_id": "DEV_V2",
+      "split": "development",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 0.6732048865395364,
+      "a_std": 0.08516923932704605,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V2|nominal|P1|r0",
+        "prior|development|DEV_V2|nominal|P2|r1",
+        "prior|development|DEV_V2|nominal|P3|r2",
+        "prior|development|DEV_V2|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V2|stronger",
+      "instrument_id": "DEV_V2",
+      "split": "development",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 1.8234688814018616,
+      "a_std": 0.1257484121074902,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V2|stronger|P1|r0",
+        "prior|development|DEV_V2|stronger|P2|r1",
+        "prior|development|DEV_V2|stronger|P3|r2",
+        "prior|development|DEV_V2|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V2|weak",
+      "instrument_id": "DEV_V2",
+      "split": "development",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.1867680025060401,
+      "a_std": 0.10155312358670089,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V2|weak|P1|r0",
+        "prior|development|DEV_V2|weak|P2|r1",
+        "prior|development|DEV_V2|weak|P3|r2",
+        "prior|development|DEV_V2|weak|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V3|matched",
+      "instrument_id": "DEV_V3",
+      "split": "development",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": 0.14771938607674018,
+      "a_std": 0.1094473914405076,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V3|matched|P1|r0",
+        "prior|development|DEV_V3|matched|P2|r1",
+        "prior|development|DEV_V3|matched|P3|r2",
+        "prior|development|DEV_V3|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V3|nominal",
+      "instrument_id": "DEV_V3",
+      "split": "development",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 1.099845486999356,
+      "a_std": 0.15004792960088462,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V3|nominal|P1|r0",
+        "prior|development|DEV_V3|nominal|P2|r1",
+        "prior|development|DEV_V3|nominal|P3|r2",
+        "prior|development|DEV_V3|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V3|stronger",
+      "instrument_id": "DEV_V3",
+      "split": "development",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 2.226792832430113,
+      "a_std": 0.11397274806436838,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V3|stronger|P1|r0",
+        "prior|development|DEV_V3|stronger|P2|r1",
+        "prior|development|DEV_V3|stronger|P3|r2",
+        "prior|development|DEV_V3|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V3|weak",
+      "instrument_id": "DEV_V3",
+      "split": "development",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.772648229805859,
+      "a_std": 0.15640018278501178,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V3|weak|P1|r0",
+        "prior|development|DEV_V3|weak|P2|r1",
+        "prior|development|DEV_V3|weak|P3|r2",
+        "prior|development|DEV_V3|weak|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V4|matched",
+      "instrument_id": "DEV_V4",
+      "split": "development",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": -0.44812650939182447,
+      "a_std": 0.19607873855154634,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V4|matched|P1|r0",
+        "prior|development|DEV_V4|matched|P2|r1",
+        "prior|development|DEV_V4|matched|P3|r2",
+        "prior|development|DEV_V4|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V4|nominal",
+      "instrument_id": "DEV_V4",
+      "split": "development",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 0.6793911243620853,
+      "a_std": 0.0823374133116482,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V4|nominal|P1|r0",
+        "prior|development|DEV_V4|nominal|P2|r1",
+        "prior|development|DEV_V4|nominal|P3|r2",
+        "prior|development|DEV_V4|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V4|stronger",
+      "instrument_id": "DEV_V4",
+      "split": "development",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 1.5677632803845734,
+      "a_std": 0.032633404092130176,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V4|stronger|P1|r0",
+        "prior|development|DEV_V4|stronger|P2|r1",
+        "prior|development|DEV_V4|stronger|P3|r2",
+        "prior|development|DEV_V4|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V4|weak",
+      "instrument_id": "DEV_V4",
+      "split": "development",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.1476264440987388,
+      "a_std": 0.1298984761460101,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V4|weak|P1|r0",
+        "prior|development|DEV_V4|weak|P2|r1",
+        "prior|development|DEV_V4|weak|P3|r2",
+        "prior|development|DEV_V4|weak|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V5|matched",
+      "instrument_id": "DEV_V5",
+      "split": "development",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": -0.23055354255938865,
+      "a_std": 0.09848265787773687,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V5|matched|P1|r0",
+        "prior|development|DEV_V5|matched|P2|r1",
+        "prior|development|DEV_V5|matched|P3|r2",
+        "prior|development|DEV_V5|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V5|nominal",
+      "instrument_id": "DEV_V5",
+      "split": "development",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 0.6910519262708444,
+      "a_std": 0.14184764622007312,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V5|nominal|P1|r0",
+        "prior|development|DEV_V5|nominal|P2|r1",
+        "prior|development|DEV_V5|nominal|P3|r2",
+        "prior|development|DEV_V5|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V5|stronger",
+      "instrument_id": "DEV_V5",
+      "split": "development",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 1.663684818998121,
+      "a_std": 0.05585380096037974,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V5|stronger|P1|r0",
+        "prior|development|DEV_V5|stronger|P2|r1",
+        "prior|development|DEV_V5|stronger|P3|r2",
+        "prior|development|DEV_V5|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "DEV_V5|weak",
+      "instrument_id": "DEV_V5",
+      "split": "development",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.16526111046330139,
+      "a_std": 0.0538502905032439,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|DEV_V5|weak|P1|r0",
+        "prior|development|DEV_V5|weak|P2|r1",
+        "prior|development|DEV_V5|weak|P3|r2",
+        "prior|development|DEV_V5|weak|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "I0|matched",
+      "instrument_id": "I0",
+      "split": "development",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": -0.001253316328130936,
+      "a_std": 0.05569797932759567,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|I0|matched|P1|r0",
+        "prior|development|I0|matched|P2|r1",
+        "prior|development|I0|matched|P3|r2",
+        "prior|development|I0|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "I0|nominal",
+      "instrument_id": "I0",
+      "split": "development",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 1.003833916394477,
+      "a_std": 0.060073062795665925,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|I0|nominal|P1|r0",
+        "prior|development|I0|nominal|P2|r1",
+        "prior|development|I0|nominal|P3|r2",
+        "prior|development|I0|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "I0|stronger",
+      "instrument_id": "I0",
+      "split": "development",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 2.02295451474936,
+      "a_std": 0.24615378213130784,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|I0|stronger|P1|r0",
+        "prior|development|I0|stronger|P2|r1",
+        "prior|development|I0|stronger|P3|r2",
+        "prior|development|I0|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "I0|weak",
+      "instrument_id": "I0",
+      "split": "development",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.5507645192983316,
+      "a_std": 0.14489845439052132,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|development|I0|weak|P1|r0",
+        "prior|development|I0|weak|P2|r1",
+        "prior|development|I0|weak|P3|r2",
+        "prior|development|I0|weak|P6|r3"
+      ]
+    }
+  ]
+}

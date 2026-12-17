@@ -1,0 +1,567 @@
+{
+  "n_prior_runs": 96,
+  "n_prior_keys": 24,
+  "runs_per_key": 4,
+  "calibration_duration_per_run_s": 960.0,
+  "n_prior_experiments_per_key": 4,
+  "measurement_config": "prior_point_1_w960_d05",
+  "isolation": {
+    "current_evaluation_runs_excluded": true,
+    "prior_run_id_prefix": "prior|",
+    "prior_seed_namespace": "prior"
+  },
+  "keys": [
+    {
+      "prior_key": "EVA_V1|matched",
+      "instrument_id": "EVA_V1",
+      "split": "evaluation",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": 0.5125890532295168,
+      "a_std": 0.1737403251592216,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V1|matched|P1|r0",
+        "prior|evaluation|EVA_V1|matched|P2|r1",
+        "prior|evaluation|EVA_V1|matched|P3|r2",
+        "prior|evaluation|EVA_V1|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V1|nominal",
+      "instrument_id": "EVA_V1",
+      "split": "evaluation",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 1.400047983340828,
+      "a_std": 0.12478393821399221,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V1|nominal|P1|r0",
+        "prior|evaluation|EVA_V1|nominal|P2|r1",
+        "prior|evaluation|EVA_V1|nominal|P3|r2",
+        "prior|evaluation|EVA_V1|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V1|stronger",
+      "instrument_id": "EVA_V1",
+      "split": "evaluation",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 2.518454496768313,
+      "a_std": 0.15040175564927583,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V1|stronger|P1|r0",
+        "prior|evaluation|EVA_V1|stronger|P2|r1",
+        "prior|evaluation|EVA_V1|stronger|P3|r2",
+        "prior|evaluation|EVA_V1|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V1|weak",
+      "instrument_id": "EVA_V1",
+      "split": "evaluation",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.8587038444485573,
+      "a_std": 0.07801311414666508,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V1|weak|P1|r0",
+        "prior|evaluation|EVA_V1|weak|P2|r1",
+        "prior|evaluation|EVA_V1|weak|P3|r2",
+        "prior|evaluation|EVA_V1|weak|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V2|matched",
+      "instrument_id": "EVA_V2",
+      "split": "evaluation",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": -0.5186972780444277,
+      "a_std": 0.17136317263388787,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V2|matched|P1|r0",
+        "prior|evaluation|EVA_V2|matched|P2|r1",
+        "prior|evaluation|EVA_V2|matched|P3|r2",
+        "prior|evaluation|EVA_V2|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V2|nominal",
+      "instrument_id": "EVA_V2",
+      "split": "evaluation",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 0.566114028005466,
+      "a_std": 0.13088745694950882,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V2|nominal|P1|r0",
+        "prior|evaluation|EVA_V2|nominal|P2|r1",
+        "prior|evaluation|EVA_V2|nominal|P3|r2",
+        "prior|evaluation|EVA_V2|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V2|stronger",
+      "instrument_id": "EVA_V2",
+      "split": "evaluation",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 1.4394052746235526,
+      "a_std": 0.07139897030251931,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V2|stronger|P1|r0",
+        "prior|evaluation|EVA_V2|stronger|P2|r1",
+        "prior|evaluation|EVA_V2|stronger|P3|r2",
+        "prior|evaluation|EVA_V2|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V2|weak",
+      "instrument_id": "EVA_V2",
+      "split": "evaluation",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.07482624661141407,
+      "a_std": 0.09377501476752886,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V2|weak|P1|r0",
+        "prior|evaluation|EVA_V2|weak|P2|r1",
+        "prior|evaluation|EVA_V2|weak|P3|r2",
+        "prior|evaluation|EVA_V2|weak|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V3|matched",
+      "instrument_id": "EVA_V3",
+      "split": "evaluation",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": 0.298716547072433,
+      "a_std": 0.13149492294477502,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V3|matched|P1|r0",
+        "prior|evaluation|EVA_V3|matched|P2|r1",
+        "prior|evaluation|EVA_V3|matched|P3|r2",
+        "prior|evaluation|EVA_V3|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V3|nominal",
+      "instrument_id": "EVA_V3",
+      "split": "evaluation",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 1.3614245459422347,
+      "a_std": 0.16250936967695725,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V3|nominal|P1|r0",
+        "prior|evaluation|EVA_V3|nominal|P2|r1",
+        "prior|evaluation|EVA_V3|nominal|P3|r2",
+        "prior|evaluation|EVA_V3|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V3|stronger",
+      "instrument_id": "EVA_V3",
+      "split": "evaluation",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 2.2544986885656733,
+      "a_std": 0.08726666733102838,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V3|stronger|P1|r0",
+        "prior|evaluation|EVA_V3|stronger|P2|r1",
+        "prior|evaluation|EVA_V3|stronger|P3|r2",
+        "prior|evaluation|EVA_V3|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V3|weak",
+      "instrument_id": "EVA_V3",
+      "split": "evaluation",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.7108973736434967,
+      "a_std": 0.14909621358118955,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V3|weak|P1|r0",
+        "prior|evaluation|EVA_V3|weak|P2|r1",
+        "prior|evaluation|EVA_V3|weak|P3|r2",
+        "prior|evaluation|EVA_V3|weak|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V4|matched",
+      "instrument_id": "EVA_V4",
+      "split": "evaluation",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": -0.15887134021368496,
+      "a_std": 0.08050919661015982,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V4|matched|P1|r0",
+        "prior|evaluation|EVA_V4|matched|P2|r1",
+        "prior|evaluation|EVA_V4|matched|P3|r2",
+        "prior|evaluation|EVA_V4|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V4|nominal",
+      "instrument_id": "EVA_V4",
+      "split": "evaluation",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 0.9032307280144872,
+      "a_std": 0.2500828984823624,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V4|nominal|P1|r0",
+        "prior|evaluation|EVA_V4|nominal|P2|r1",
+        "prior|evaluation|EVA_V4|nominal|P3|r2",
+        "prior|evaluation|EVA_V4|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V4|stronger",
+      "instrument_id": "EVA_V4",
+      "split": "evaluation",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 1.854653965554467,
+      "a_std": 0.07794157271848486,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V4|stronger|P1|r0",
+        "prior|evaluation|EVA_V4|stronger|P2|r1",
+        "prior|evaluation|EVA_V4|stronger|P3|r2",
+        "prior|evaluation|EVA_V4|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V4|weak",
+      "instrument_id": "EVA_V4",
+      "split": "evaluation",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.26653330299410327,
+      "a_std": 0.13127060082119518,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V4|weak|P1|r0",
+        "prior|evaluation|EVA_V4|weak|P2|r1",
+        "prior|evaluation|EVA_V4|weak|P3|r2",
+        "prior|evaluation|EVA_V4|weak|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V5|matched",
+      "instrument_id": "EVA_V5",
+      "split": "evaluation",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": 0.3043047249644735,
+      "a_std": 0.14108145589555796,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V5|matched|P1|r0",
+        "prior|evaluation|EVA_V5|matched|P2|r1",
+        "prior|evaluation|EVA_V5|matched|P3|r2",
+        "prior|evaluation|EVA_V5|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V5|nominal",
+      "instrument_id": "EVA_V5",
+      "split": "evaluation",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 1.1834235583539547,
+      "a_std": 0.10667232670195508,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V5|nominal|P1|r0",
+        "prior|evaluation|EVA_V5|nominal|P2|r1",
+        "prior|evaluation|EVA_V5|nominal|P3|r2",
+        "prior|evaluation|EVA_V5|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V5|stronger",
+      "instrument_id": "EVA_V5",
+      "split": "evaluation",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 2.2040563611826083,
+      "a_std": 0.09306019355094436,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V5|stronger|P1|r0",
+        "prior|evaluation|EVA_V5|stronger|P2|r1",
+        "prior|evaluation|EVA_V5|stronger|P3|r2",
+        "prior|evaluation|EVA_V5|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "EVA_V5|weak",
+      "instrument_id": "EVA_V5",
+      "split": "evaluation",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.7884027605035673,
+      "a_std": 0.14072033745432005,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|EVA_V5|weak|P1|r0",
+        "prior|evaluation|EVA_V5|weak|P2|r1",
+        "prior|evaluation|EVA_V5|weak|P3|r2",
+        "prior|evaluation|EVA_V5|weak|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "I0|matched",
+      "instrument_id": "I0",
+      "split": "evaluation",
+      "level_name": "matched",
+      "f_level_1_per_K": 0.0,
+      "a_mean": -0.0071839024146980335,
+      "a_std": 0.08839407724264689,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|I0|matched|P1|r0",
+        "prior|evaluation|I0|matched|P2|r1",
+        "prior|evaluation|I0|matched|P3|r2",
+        "prior|evaluation|I0|matched|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "I0|nominal",
+      "instrument_id": "I0",
+      "split": "evaluation",
+      "level_name": "nominal",
+      "f_level_1_per_K": 0.005,
+      "a_mean": 1.0661354371270888,
+      "a_std": 0.13464523977145945,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|I0|nominal|P1|r0",
+        "prior|evaluation|I0|nominal|P2|r1",
+        "prior|evaluation|I0|nominal|P3|r2",
+        "prior|evaluation|I0|nominal|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "I0|stronger",
+      "instrument_id": "I0",
+      "split": "evaluation",
+      "level_name": "stronger",
+      "f_level_1_per_K": 0.01,
+      "a_mean": 2.0018875165537007,
+      "a_std": 0.09083892973728236,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|I0|stronger|P1|r0",
+        "prior|evaluation|I0|stronger|P2|r1",
+        "prior|evaluation|I0|stronger|P3|r2",
+        "prior|evaluation|I0|stronger|P6|r3"
+      ]
+    },
+    {
+      "prior_key": "I0|weak",
+      "instrument_id": "I0",
+      "split": "evaluation",
+      "level_name": "weak",
+      "f_level_1_per_K": 0.0025,
+      "a_mean": 0.3681250374756062,
+      "a_std": 0.17110537779543294,
+      "n_runs": 4,
+      "duration_s": 3840.0,
+      "protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "run_ids": [
+        "prior|evaluation|I0|weak|P1|r0",
+        "prior|evaluation|I0|weak|P2|r1",
+        "prior|evaluation|I0|weak|P3|r2",
+        "prior|evaluation|I0|weak|P6|r3"
+      ]
+    }
+  ]
+}

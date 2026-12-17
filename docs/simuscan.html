@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SimuScan under thermal drift — AFM Thermal Digital Twin</title>
+  <meta name="description" content="A SimuScan-AFMtools detection study under synthetic thermal-drift warping: drift augmentation, CPU fine-tuning and box mAP evaluation on clean and drift test sets.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#061a20">
+  <link rel="canonical" href="https://wang-1971.github.io/AFM_thermal_drift_simulation/simuscan.html">
+  <meta property="og:title" content="SimuScan under thermal drift — AFM Thermal Digital Twin">
+  <meta property="og:description" content="The same thermal drift warps SimuScan-style AFM images. A short CPU fine-tune raises box mAP50–95 on all four clean and drift test sets.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://wang-1971.github.io/AFM_thermal_drift_simulation/simuscan.html">
+  <meta property="og:image" content="https://wang-1971.github.io/AFM_thermal_drift_simulation/assets/img/social-card-simuscan.png">
+  <meta property="og:image:alt" content="Dark title card: SimuScan under thermal drift — a CPU fine-tune raises box mAP50–95 across clean and drift test sets.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://wang-1971.github.io/AFM_thermal_drift_simulation/assets/img/social-card-simuscan.png">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/research.css">
+  <script defer src="assets/js/site.js"></script>
+  <script defer src="assets/js/research-data.js"></script>
+  <script defer src="assets/js/research.js"></script>
+</head>
+<body class="study-page">
+  <a class="skip-link" href="#main">Skip to the main content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html" aria-label="AFM Thermal Digital Twin — main story">
+        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="1" y="1" width="46" height="46" rx="13" fill="#0b2f36" stroke="rgba(251,247,236,.18)"/>
+          <path d="M9 31c5.5 0 6.5-17 12-17s5.8 17 11.5 17 6-17 12-17" fill="none" stroke="#fbf7ec" stroke-width="2.1" stroke-linecap="round"/>
+          <path d="M9 37c5 0 6-10 11-10s5.4 10 10.5 10 5.4-10 10.5-10" fill="none" stroke="#63d5c5" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+          <path d="M31 7v10l-2.2 3.6" fill="none" stroke="#f1b35d" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="28.8" cy="22.2" r="2" fill="#f1b35d"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">AFM Thermal</span>
+          <span class="brand__sub">Digital Twin</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html#puzzle">The puzzle</a></li>
+          <li><a href="index.html#clock">Scan clock</a></li>
+          <li><a href="index.html#result">The result</a></li>
+          <li><a href="index.html#evidence">Evidence</a></li>
+          <li><a href="index.html#reproduce">Reproduce</a></li>
+          <li><a href="multiframe.html">Multi-frame</a></li>
+          <li><a href="simuscan.html" aria-current="page">SimuScan</a></li>
+        </ul>
+        <a class="nav-download" href="assets/downloads/AFM_Digital_Twin_Demo_Final.zip" download>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download package
+        </a>
+      </nav>
+
+      <a class="header-download" href="assets/downloads/AFM_Digital_Twin_Demo_Final.zip" download>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Package</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span class="sr-only">Open navigation</span>
+        <svg class="nav-toggle__open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <svg class="nav-toggle__close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="noscript">Interactive controls need JavaScript. The detection figure, metrics table and downloads remain available below.</div>
+  </noscript>
+
+  <main id="main">
+    <section class="study-hero" id="top" aria-labelledby="study-title">
+      <div class="container study-hero__inner">
+        <a class="study-hero__back" href="index.html">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H4M9 5l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back to When Heat Bends the Image
+        </a>
+
+        <div class="study-hero__grid">
+          <div class="study-hero__copy">
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Follow-on study · SimuScan-Drift</p>
+            <h1 class="study-hero__title" id="study-title">SimuScan under <em>thermal drift</em>.</h1>
+            <p class="study-hero__dek">The same drift that bends a single AFM image is applied to labeled SimuScan images. Can a detector still find the shapes — and does a short CPU fine-tune help?</p>
+            <div class="study-hero__tags" aria-label="Detection study scope">
+              <span class="study-tag">Detection</span>
+              <span class="study-tag">Box mAP</span>
+              <span class="study-tag">CPU fine-tune · 3 epochs</span>
+              <span class="study-tag">16 test images / 128 objects</span>
+              <span class="study-tag">One seed</span>
+            </div>
+            <div class="study-hero__actions">
+              <a class="btn btn--light" href="#results">Jump to the results
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn--outline" href="assets/downloads/SimuScan_Drift_Evaluation.md" download>Download evaluation</a>
+            </div>
+            <p class="study-hero__fineprint">Only the detection model was fine-tuned. No real AFM data, live acquisition, segmentation fine-tune or hardware control is claimed.</p>
+          </div>
+
+          <aside class="study-brief" aria-labelledby="at-a-glance-title">
+            <p class="study-brief__label">The result at a glance</p>
+            <h2 id="at-a-glance-title">A short fine-tune helps on all four test sets.</h2>
+            <div class="brief-stats" aria-label="Box mAP50 to 95, base to fine-tuned">
+              <div class="brief-stat"><span class="brief-stat__label">Clean</span><span class="brief-stat__value">0.7508 <i>→</i> 0.8582</span><span class="brief-stat__delta">+0.1075</span></div>
+              <div class="brief-stat"><span class="brief-stat__label">Mild</span><span class="brief-stat__value">0.7681 <i>→</i> 0.8657</span><span class="brief-stat__delta">+0.0975</span></div>
+              <div class="brief-stat"><span class="brief-stat__label">Medium</span><span class="brief-stat__value">0.7433 <i>→</i> 0.8194</span><span class="brief-stat__delta">+0.0761</span></div>
+              <div class="brief-stat"><span class="brief-stat__label">Severe</span><span class="brief-stat__value">0.7468 <i>→</i> 0.8285</span><span class="brief-stat__delta">+0.0818</span></div>
+            </div>
+            <p class="study-brief__foot">Dataset-level box mAP50–95. Test split: 16 images, 128 objects. The base model is already strong.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <nav class="study-toc" aria-label="On this page">
+      <div class="container study-toc__inner">
+        <span class="study-toc__label">On this page</span>
+        <a href="#connection">Connection</a>
+        <a href="#method">Method</a>
+        <a href="#finetune">Fine-tune</a>
+        <a href="#results">Results</a>
+        <a href="#limits">Limits</a>
+        <a href="#reproduce">Reproduce</a>
+      </div>
+    </nav>
+
+    <section class="study-section study-section--paper" id="connection" aria-labelledby="connection-title">
+      <div class="container">
+        <header class="study-head">
+          <p class="kicker"><span class="kicker__num">01</span> Connection</p>
+          <h2 class="study-title" id="connection-title">Drift changes the image before a detector sees it.</h2>
+          <p class="study-dek">The main study asks how thermal drift distorts a height image. This follow-on treats the same drift as a data-augmentation problem for a vision model.</p>
+        </header>
+
+        <div class="study-split">
+          <div class="study-copy">
+            <p class="study-lead">SimuScan-AFMtools provides synthetic AFM images, labels and a pretrained detector. SimuScan-Drift adds thermal-drift augmentation, label transformation, CPU fine-tuning and drift-robust evaluation on top of that data and those weights.</p>
+            <p>The drift trajectories are the hold-phase <code>dx(t) / dy(t)</code> from the thermal twin. Each variant uses a window, a 0/90/180/270° rotation and a severity multiplier, then converts nanometers to pixels using the image width and field of view.</p>
+            <p>The project does not reimplement the SimuScan shape generator, COCO/YOLO/U-Net conversion, or the DriveAFM hardware interface. The source data and base weights come from <a href="https://github.com/Rmillansol/SimuScan-AFMtools" target="_blank" rel="noopener">Rmillansol/SimuScan-AFMtools</a>; see the attribution below.</p>
+            <blockquote class="study-pull">The question is not whether the detector can see the shape. It is whether the shape is still where the label says it is.</blockquote>
+          </div>
+
+          <figure class="research-figure research-figure--small">
+            <span class="research-figure__media">
+              <img src="assets/img/research/simuscan-overlay-comparison.webp" width="268" height="156" loading="lazy" decoding="async" alt="Built-in geometric demo: clean image at left and medium thermal-drift image at right, with coloured transformed label outlines.">
+            </span>
+            <figcaption><span class="fig-label">Method demo</span> Built-in geometry sample: clean (left) versus medium thermal drift (right). The coloured outlines are the transformed labels.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section study-section--sand" id="method" aria-labelledby="method-title">
+      <div class="container">
+        <header class="study-head">
+          <p class="kicker"><span class="kicker__num">02</span> Method</p>
+          <h2 class="study-title" id="method-title">The drift has to enter the labels too.</h2>
+          <p class="study-dek">A warped image with an unwarped bounding box teaches the detector the wrong geometry. Labels are transformed with the same row-wise map, then checked against the base model’s class vocabulary.</p>
+        </header>
+
+        <div class="step-grid">
+          <article class="step-card">
+            <span class="step-card__num">01</span>
+            <h3>Drift variants</h3>
+            <p>Source splits are augmented separately: train 56, validation 8, test 16. Each variant draws a hold-phase trajectory window, a 90° rotation and a severity multiplier. The default test levels are mild 0.5, medium 1.0 and severe 1.5.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__num">02</span>
+            <h3>Row-wise warp</h3>
+            <p>Each output row is resampled bilinearly using that row’s horizontal and vertical drift. The label inverse map solves the vertical displacement first, then maps x coordinates. Polygon edges are densified, clipped and reduced to detection boxes.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__num">03</span>
+            <h3>Class remap</h3>
+            <p>The source YOLO rows are hybrid <code>class cx cy w h x1 y1 …</code> labels. The parser uses the box fields and the polygon. Shapes are mapped to the base detector vocabulary: ellipse → circle, hexagon → hexagon, square → rectangle, triangle → triangle.</p>
+          </article>
+        </div>
+
+        <div class="study-split" style="margin-top: 1.5rem;">
+          <div class="study-copy">
+            <p>This gives 168 training images, 16 validation images, and 16 test images per condition: clean, mild, medium and severe. The test split contains 128 clean objects. Detection labels and segmentation-format polygon copies are retained for evaluation and visualisation, respectively.</p>
+            <p>The detector is evaluated as a detector: the reported metric is dataset-level box mAP, not a mask metric. The base model was not retrained from scratch.</p>
+          </div>
+          <aside class="study-facts" aria-labelledby="split-title">
+            <p class="study-facts__label">Dataset shape</p>
+            <h3 id="split-title">Splits and conditions</h3>
+            <ul>
+              <li><span>Source train / val / test</span><strong>56 / 8 / 16</strong></li>
+              <li><span>Generated train images</span><strong>168</strong></li>
+              <li><span>Generated val images</span><strong>16</strong></li>
+              <li><span>Test conditions</span><strong>clean + 3 drift</strong></li>
+              <li><span>Severity levels</span><strong>0.5 / 1.0 / 1.5</strong></li>
+              <li><span>Selected classes</span><strong>4 shapes</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section study-section--paper" id="finetune" aria-labelledby="finetune-title">
+      <div class="container">
+        <header class="study-head">
+          <p class="kicker"><span class="kicker__num">03</span> Fine-tune and evaluation</p>
+          <h2 class="study-title" id="finetune-title">Three epochs, CPU, about 36 seconds.</h2>
+          <p class="study-dek">The comparison is deliberately small and reproducible: the same base checkpoint, the same training and validation split, and a quick fine-tune preset.</p>
+        </header>
+
+        <div class="insight-grid">
+          <article class="insight-card">
+            <span class="insight-card__value">168</span>
+            <span class="insight-card__label">training images</span>
+            <p class="insight-card__note">plus 16 validation images; all from the declared source splits</p>
+          </article>
+          <article class="insight-card">
+            <span class="insight-card__value">3</span>
+            <span class="insight-card__label">epochs</span>
+            <p class="insight-card__note">quick preset · 256 px · batch 8 · freeze 10</p>
+          </article>
+          <article class="insight-card">
+            <span class="insight-card__value">16 / 128</span>
+            <span class="insight-card__label">test images / clean objects</span>
+            <p class="insight-card__note">four conditions · box mAP · CPU evaluation</p>
+          </article>
+        </div>
+
+        <div class="study-split" style="margin-top: 1.5rem;">
+          <div class="study-copy">
+            <p class="study-lead">The base detector is <code>geometric.pt</code>, a detection model with four shape classes. The tuned model is the best validation checkpoint from the quick fine-tune.</p>
+            <p>Training used 168 images per epoch, 16 validation images, 3 epochs, 256 px inputs, batch 8, freeze 10, seed 2025, CPU, AMP off, workers 0, no mosaic and no mixup. The README reports about 36 seconds for this run on the test machine without a GPU.</p>
+            <p>Evaluation used 16 test images per condition with box mAP at 256 px and CPU. The result file contains only box metrics; mask columns are absent because this is a detection model, not a segmentation model.</p>
+          </div>
+          <aside class="study-facts" aria-labelledby="training-title">
+            <p class="study-facts__label">Recorded settings</p>
+            <h3 id="training-title">Quick fine-tune</h3>
+            <ul>
+              <li><span>Preset</span><strong>quick</strong></li>
+              <li><span>Epochs</span><strong>3</strong></li>
+              <li><span>Image size</span><strong>256 px</strong></li>
+              <li><span>Batch</span><strong>8</strong></li>
+              <li><span>Freeze</span><strong>10 layers</strong></li>
+              <li><span>Device</span><strong>CPU</strong></li>
+              <li><span>Seed</span><strong>2025</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section study-section--sand" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <header class="study-head">
+          <p class="kicker"><span class="kicker__num">04</span> Results</p>
+          <h2 class="study-title" id="results-title">The detector improves — from a high base.</h2>
+          <p class="study-dek">On this 16-image test split, the drift-fine-tuned model improves box mAP50–95 on clean and all three drift conditions. The mean average precision at IoU 0.50 is already 1.0000 for most conditions.</p>
+        </header>
+
+        <div class="chart-panel" data-simuscan-chart-panel>
+          <div class="chart-panel__head">
+            <div>
+              <p class="mini-kicker">Interactive data view</p>
+              <h3>Box mAP by test condition</h3>
+            </div>
+            <div class="control-group">
+              <span class="control-label">Metric</span>
+              <div class="segmented segmented--light" role="group" aria-label="Detection metric">
+                <button type="button" data-simuscan-metric="mAP50-95" aria-pressed="true">mAP50–95</button>
+                <button type="button" data-simuscan-metric="mAP50" aria-pressed="false">mAP50</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-legend" aria-hidden="true">
+            <span><i class="legend-base"></i>base geometric.pt</span>
+            <span><i class="legend-tuned"></i>drift fine-tuned</span>
+          </div>
+
+          <div class="mAP-chart" data-simuscan-chart role="img" aria-label="Box mAP50-95 on clean, mild, medium and severe test sets for the base and fine-tuned detectors.">
+            <div class="mAP-chart__row" data-subset="test_clean">
+              <span class="mAP-chart__label">Clean</span>
+              <div class="mAP-chart__bars">
+                <div class="mAP-chart__bar-row"><span class="mAP-chart__method">base</span><div class="mAP-chart__track"><span class="mAP-chart__fill mAP-chart__fill--base" data-simuscan-bar="base" style="--value: 0.750770918820965"></span></div><span class="mAP-chart__value" data-simuscan-value="base">0.7508</span></div>
+                <div class="mAP-chart__bar-row"><span class="mAP-chart__method">tuned</span><div class="mAP-chart__track"><span class="mAP-chart__fill mAP-chart__fill--tuned" data-simuscan-bar="tuned" style="--value: 0.8582271701088718"></span></div><span class="mAP-chart__value" data-simuscan-value="tuned">0.8582</span></div>
+              </div>
+            </div>
+            <div class="mAP-chart__row" data-subset="test_drift_mild">
+              <span class="mAP-chart__label">Mild</span>
+              <div class="mAP-chart__bars">
+                <div class="mAP-chart__bar-row"><span class="mAP-chart__method">base</span><div class="mAP-chart__track"><span class="mAP-chart__fill mAP-chart__fill--base" data-simuscan-bar="base" style="--value: 0.7681339010682995"></span></div><span class="mAP-chart__value" data-simuscan-value="base">0.7681</span></div>
+                <div class="mAP-chart__bar-row"><span class="mAP-chart__method">tuned</span><div class="mAP-chart__track"><span class="mAP-chart__fill mAP-chart__fill--tuned" data-simuscan-bar="tuned" style="--value: 0.8656634274261371"></span></div><span class="mAP-chart__value" data-simuscan-value="tuned">0.8657</span></div>
+              </div>
+            </div>
+            <div class="mAP-chart__row" data-subset="test_drift_medium">
+              <span class="mAP-chart__label">Medium</span>
+              <div class="mAP-chart__bars">
+                <div class="mAP-chart__bar-row"><span class="mAP-chart__method">base</span><div class="mAP-chart__track"><span class="mAP-chart__fill mAP-chart__fill--base" data-simuscan-bar="base" style="--value: 0.7432599041164425"></span></div><span class="mAP-chart__value" data-simuscan-value="base">0.7433</span></div>
+                <div class="mAP-chart__bar-row"><span class="mAP-chart__method">tuned</span><div class="mAP-chart__track"><span class="mAP-chart__fill mAP-chart__fill--tuned" data-simuscan-bar="tuned" style="--value: 0.8193652437916528"></span></div><span class="mAP-chart__value" data-simuscan-value="tuned">0.8194</span></div>
+              </div>
+            </div>
+            <div class="mAP-chart__row" data-subset="test_drift_severe">
+              <span class="mAP-chart__label">Severe</span>
+              <div class="mAP-chart__bars">
+                <div class="mAP-chart__bar-row"><span class="mAP-chart__method">base</span><div class="mAP-chart__track"><span class="mAP-chart__fill mAP-chart__fill--base" data-simuscan-bar="base" style="--value: 0.7467652845290027"></span></div><span class="mAP-chart__value" data-simuscan-value="base">0.7468</span></div>
+                <div class="mAP-chart__bar-row"><span class="mAP-chart__method">tuned</span><div class="mAP-chart__track"><span class="mAP-chart__fill mAP-chart__fill--tuned" data-simuscan-bar="tuned" style="--value: 0.8285317890102946"></span></div><span class="mAP-chart__value" data-simuscan-value="tuned">0.8285</span></div>
+              </div>
+            </div>
+          </div>
+
+          <p class="mAP-chart__status" data-simuscan-status aria-live="polite">Showing box mAP50–95. The tuned detector improves on all four test sets.</p>
+          <p class="chart-panel__note">Bars start at zero. The complete table is below; the exported values are in the metrics CSV.</p>
+        </div>
+
+        <div class="figure-grid figure-grid--single">
+          <figure class="research-figure">
+            <a class="research-figure__media" href="assets/img/research/simuscan-detection-comparison.webp" data-plate="0" data-title="Detection comparison — severe drift sample" data-caption="Left: base detector, 7 detections. Right: fine-tuned detector, 8 detections. The sample is 000073__severe; the fine-tuned model recovers the lower-left rectangle." aria-label="Open detection comparison figure">
+              <img src="assets/img/research/simuscan-detection-comparison.webp" width="1036" height="542" loading="lazy" decoding="async" alt="Side-by-side detection outputs on a severe thermal-drift sample. Left: base model with 7 detections. Right: fine-tuned model with 8 detections, including a recovered lower-left rectangle.">
+              <span class="research-figure__expand" aria-hidden="true">
+                <svg viewBox="0 0 20 20"><path d="M8 3H3v5M12 17h5v-5M17 8V3h-5M3 12v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Expand
+              </span>
+            </a>
+            <figcaption><span class="fig-label">Detection comparison</span> Severe drift sample <code>000073__severe</code>. Base: 7 detections. Fine-tuned: 8 detections; the lower-left rectangle is recovered. Confidence labels are shown above the boxes.</figcaption>
+          </figure>
+        </div>
+
+        <details class="raw-data">
+          <summary>Full box-mAP table <span>8 evaluations</span></summary>
+          <div class="raw-data__body">
+            <div class="table-wrap">
+              <table>
+                <caption>Rounded for display from <code>simuscan_geometric_metrics.csv</code>. Box mAP at imgsz 256, CPU, 16 test images per condition.</caption>
+                <thead><tr><th scope="col">Weight</th><th scope="col">Condition</th><th scope="col">mAP50–95 (box)</th><th scope="col">mAP50 (box)</th><th scope="col">Δ mAP50–95 vs base</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">base</th><td>Clean</td><td>0.7508</td><td>1.0000</td><td>—</td></tr>
+                  <tr><th scope="row">base</th><td>Mild</td><td>0.7681</td><td>1.0000</td><td>—</td></tr>
+                  <tr><th scope="row">base</th><td>Medium</td><td>0.7433</td><td>1.0000</td><td>—</td></tr>
+                  <tr><th scope="row">base</th><td>Severe</td><td>0.7468</td><td>0.9632</td><td>—</td></tr>
+                  <tr><th scope="row">tuned</th><td>Clean</td><td>0.8582</td><td>1.0000</td><td>+0.1075</td></tr>
+                  <tr><th scope="row">tuned</th><td>Mild</td><td>0.8657</td><td>1.0000</td><td>+0.0975</td></tr>
+                  <tr><th scope="row">tuned</th><td>Medium</td><td>0.8194</td><td>1.0000</td><td>+0.0761</td></tr>
+                  <tr><th scope="row">tuned</th><td>Severe</td><td>0.8285</td><td>0.9901</td><td>+0.0818</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="raw-data__foot">The severe test set’s mAP50 rises from 0.9632 to 0.9901. All other mAP50 values are 1.0000 for both weights. <a class="text-link" href="assets/data/simuscan/simuscan_geometric_metrics.csv" download>Download the metrics CSV</a></p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="study-section study-section--paper" id="limits" aria-labelledby="limits-title">
+      <div class="container">
+        <header class="study-head">
+          <p class="kicker"><span class="kicker__num">05</span> Limits and attribution</p>
+          <h2 class="study-title" id="limits-title">What the gain does — and does not — show.</h2>
+          <p class="study-dek">The result is a small, single-seed, synthetic-data experiment. It supports a follow-up question; it does not establish real-instrument robustness.</p>
+        </header>
+
+        <div class="study-limits">
+          <div>
+            <h3>What this shows</h3>
+            <ul class="study-list">
+              <li>The drift transformation is implemented end to end: source images, labels, dataset splits, fine-tune and detection evaluation.</li>
+              <li>On the recorded test split, the short CPU fine-tune improves box mAP50–95 by 0.0761–0.1075 across clean and drift conditions.</li>
+              <li>The matched evaluation uses the same base checkpoint and fixed test split.</li>
+            </ul>
+          </div>
+          <div>
+            <h3>What this does not show</h3>
+            <ul class="study-list">
+              <li>Generalization to real AFM data, other drift strengths, other instruments or live acquisition.</li>
+              <li>A statistically resolved effect: only 16 test images and one seed are used; the base checkpoint is already strong.</li>
+              <li>Within-line drift. Version 1 applies uniform row-wise displacement and ignores variation within a fast-scan line.</li>
+              <li>Segmentation performance or compensation. The segmentation model was not fine-tuned; no live correction, GUI or hardware loop is implemented.</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="attribution-card" aria-labelledby="attribution-title">
+          <p class="attribution-card__label">Upstream attribution · CC BY 4.0</p>
+          <h3 id="attribution-title">SimuScan-AFMtools data, weights and paper</h3>
+          <p>This study builds on the upstream project by Ruben Millan-Solsona. The source data and base weights are read from a local clone and are not redistributed by this website. Local additions are the drift augmenter, label transformation, dataset construction, CPU fine-tuning adapters, evaluation and demo.</p>
+          <p>
+            <a href="https://github.com/Rmillansol/SimuScan-AFMtools" target="_blank" rel="noopener">GitHub repository</a> ·
+            <a href="https://doi.org/10.21203/rs.3.rs-7724735/v1" target="_blank" rel="noopener">Paper DOI</a> ·
+            <a href="https://doi.org/10.5281/zenodo.17037229" target="_blank" rel="noopener">Dataset DOI</a> ·
+            <a href="https://doi.org/10.5281/zenodo.17179725" target="_blank" rel="noopener">Model weights DOI</a> ·
+            <a href="https://doi.org/10.5281/zenodo.17957102" target="_blank" rel="noopener">Synthetic data generator DOI</a>
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="study-section study-section--sand" id="reproduce" aria-labelledby="reproduce-title">
+      <div class="container">
+        <header class="study-head">
+          <p class="kicker"><span class="kicker__num">06</span> Reproduce</p>
+          <h2 class="study-title" id="reproduce-title">The recorded path, with the external data in its own place.</h2>
+          <p class="study-dek">The detection environment is separate from the main thermal-twin virtual environment: the fine-tune needs torch and ultralytics. The upstream data and weights are not copied into this repository.</p>
+        </header>
+
+        <div class="study-repro">
+          <div class="study-copy">
+            <ul class="study-list">
+              <li>Use a local clone of <a href="https://github.com/Rmillansol/SimuScan-AFMtools" target="_blank" rel="noopener">SimuScan-AFMtools</a> and a Python environment with torch and ultralytics.</li>
+              <li>The repository already includes <code>data/drift_bank.npz</code>, the generated drift bank from the thermal twin.</li>
+              <li>The source README documents the full commands and the current environment; the run recorded here used a separate Python 3.9 conda environment on CPU.</li>
+              <li>The website reuses recorded results; the fine-tune was not re-run to create this page.</li>
+            </ul>
+
+            <div class="study-downloads">
+              <a class="download-card" href="assets/downloads/SimuScan_Drift_Evaluation.md" download>
+                <span class="download-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 13h7M9 17h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="download-card__text">
+                  <strong>Evaluation report</strong>
+                  <small>Web copy · local paths normalised · recorded metrics</small>
+                </span>
+              </a>
+              <a class="download-card download-card--small" href="assets/data/simuscan/simuscan_geometric_metrics.csv" download>
+                <span class="download-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 13h7M9 17h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="download-card__text">
+                  <strong>SimuScan metrics CSV</strong>
+                  <small>Box mAP for base and tuned weights · 8 rows</small>
+                </span>
+              </a>
+              <a class="download-card download-card--small" href="assets/downloads/SimuScan_Drift_Attribution.md" download>
+                <span class="download-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 13h7M9 17h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="download-card__text">
+                  <strong>Attribution and data policy</strong>
+                  <small>Upstream citation, DOI links and CC BY 4.0</small>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="terminal" aria-label="Commands to rebuild the SimuScan detection experiment">
+            <div class="terminal__bar">
+              <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="terminal__title">simuscan_drift</span>
+              <button class="copy-button" type="button" data-copy-target="#simuscan-code">Copy</button>
+            </div>
+            <pre><code id="simuscan-code"><span class="tok-comment"># from the repository root; $PY needs torch + ultralytics
+# $SIMUSCAN points to a local SimuScan-AFMtools clone</span>
+<span class="tok-cmd">cd</span> simuscan_drift
+
+<span class="tok-cmd">&amp;</span> $PY -m simuscan_drift build-dataset `
+  --source "$SIMUSCAN\datasets\20250922_174657_YOLO" `
+  --out runs\simuscan_geometric\dataset `
+  --config configs\simuscan_geometric.yaml `
+  --bank data\drift_bank.npz --overwrite
+
+<span class="tok-cmd">&amp;</span> $PY -m simuscan_drift train `
+  --data runs\simuscan_geometric\dataset\train_dataset\dataset.yaml `
+  --weights "$SIMUSCAN\AppAutomatitation\models\geometric.pt" `
+  --out runs\simuscan_geometric\finetune --preset quick
+
+<span class="tok-comment"># rebuild the base and tuned evaluation table</span>
+<span class="tok-cmd">&amp;</span> $PY -m simuscan_drift evaluate `
+  --data runs\simuscan_geometric\dataset `
+  --weights "base=$SIMUSCAN\AppAutomatitation\models\geometric.pt" `
+  "tuned=runs\simuscan_geometric\finetune\quick\weights\best.pt" `
+  --out runs\simuscan_geometric\eval --imgsz 256</code></pre>
+            <p class="terminal__note">The base-only evaluation and the full current commands are documented in <code>simuscan_drift/README.md</code>. The website does not redistribute the upstream data or weights.</p>
+          </div>
+        </div>
+
+        <div class="next-studies">
+          <nav class="next-grid" aria-label="Related studies">
+            <a class="next-card" href="index.html">
+              <span class="next-card__label">Main study</span>
+              <span class="next-card__title">When Heat Bends the Image</span>
+              <span class="next-card__text">Return to the thermal twin, the A/B result and the interactive reference-vs-distorted AFM map.</span>
+              <span class="next-card__link">Return to the story
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H4M9 5l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+            <a class="next-card" href="multiframe.html">
+              <span class="next-card__label">Other study</span>
+              <span class="next-card__title">Predictive multi-frame drift estimation</span>
+              <span class="next-card__text">Read the offline XY benchmark: displacement matrices, global least squares and causal prediction.</span>
+              <span class="next-card__link">Read the benchmark
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="index.html" aria-label="AFM Thermal Digital Twin — main story">
+            <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="1" y="1" width="46" height="46" rx="13" fill="#0b2f36" stroke="rgba(251,247,236,.18)"/>
+              <path d="M9 31c5.5 0 6.5-17 12-17s5.8 17 11.5 17 6-17 12-17" fill="none" stroke="#fbf7ec" stroke-width="2.1" stroke-linecap="round"/>
+              <path d="M9 37c5 0 6-10 11-10s5.4 10 10.5 10 5.4-10 10.5-10" fill="none" stroke="#63d5c5" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+              <path d="M31 7v10l-2.2 3.6" fill="none" stroke="#f1b35d" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="28.8" cy="22.2" r="2" fill="#f1b35d"/>
+            </svg>
+            <span class="brand__text">
+              <span class="brand__name">AFM Thermal</span>
+              <span class="brand__sub">Digital Twin</span>
+            </span>
+          </a>
+          <p class="footer-statement">Thermal drift changes the image before a detector ever sees it.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html#puzzle">The puzzle</a>
+          <a href="index.html#clock">Scan clock</a>
+          <a href="index.html#result">The result</a>
+          <a href="index.html#evidence">Evidence</a>
+          <a href="index.html#reproduce">Reproduce</a>
+          <a href="multiframe.html">Multi-frame</a>
+          <a href="simuscan.html">SimuScan</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Synthetic detection study · No real-instrument validation claimed · Upstream SimuScan-AFMtools data and weights are not redistributed here; see attribution.</p>
+        <a class="footer-toplink" href="#top">Back to top
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V4M5 9l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__shell">
+      <div class="lightbox__bar">
+        <p class="lightbox__count" id="lightbox-count"></p>
+        <button class="lightbox__close" type="button" data-lightbox-close>
+          <span class="sr-only">Close figure viewer</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__stage">
+        <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev>
+          <span class="sr-only">Previous figure</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <img class="lightbox__image" id="lightbox-image" alt="">
+        <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next>
+          <span class="sr-only">Next figure</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__caption">
+        <h2 id="lightbox-title"></h2>
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

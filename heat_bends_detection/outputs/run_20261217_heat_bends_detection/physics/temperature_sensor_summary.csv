@@ -1,0 +1,3 @@
+program_id,stage_hold_start_C,stage_hold_end_C,holder_mean_hold_start_C,holder_mean_hold_end_C,frame_hold_end_C,scanner_hold_end_C,sensor_noise_rms_C,sensor_noise_std_config_C,sensor_sampling_rate_hz,sensor_random_seed
+A,45.0,45.0,37.007313748282215,44.86034131956365,31.021849109468675,38.159343303249806,0.03454738839877065,0.035,1.0,2025
+B,45.0,45.0,38.80343580012505,44.886304964093895,31.257795932292108,38.409604297383524,0.03449889817123079,0.035,1.0,2025

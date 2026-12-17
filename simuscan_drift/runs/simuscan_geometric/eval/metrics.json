@@ -1,0 +1,139 @@
+{
+  "generated_at": "2026-12-17T12:35:33.182638+00:00",
+  "data_dir": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\runs\\simuscan_geometric\\dataset",
+  "imgsz": 256,
+  "batch": 8,
+  "device": "cpu",
+  "weights": {
+    "base": {
+      "path": "C:\\Users\\hzfq0862\\PycharmProjects\\SimuScan-AFMtools\\AppAutomatitation\\models\\geometric.pt",
+      "subsets": {
+        "test_clean": {
+          "metrics": {
+            "metrics/precision(B)": 0.9913223775650234,
+            "metrics/recall(B)": 1.0,
+            "metrics/mAP50(B)": 1.0,
+            "metrics/mAP50-95(B)": 0.750770918820965,
+            "fitness": 0.750770918820965
+          },
+          "box_mAP50-95_per_class": [
+            0.7226443894389438,
+            0.7900417401379646,
+            0.7215768243491015,
+            0.7688207213578501
+          ]
+        },
+        "test_drift_medium": {
+          "metrics": {
+            "metrics/precision(B)": 0.9826538151993149,
+            "metrics/recall(B)": 0.9849830541383724,
+            "metrics/mAP50(B)": 1.0,
+            "metrics/mAP50-95(B)": 0.7432599041164425,
+            "fitness": 0.7432599041164425
+          },
+          "box_mAP50-95_per_class": [
+            0.6294984544403712,
+            0.819578703279524,
+            0.7369884488448845,
+            0.78697400990099
+          ]
+        },
+        "test_drift_mild": {
+          "metrics": {
+            "metrics/precision(B)": 0.9869380127371032,
+            "metrics/recall(B)": 0.9846079246185443,
+            "metrics/mAP50(B)": 1.0,
+            "metrics/mAP50-95(B)": 0.7681339010682995,
+            "fitness": 0.7681339010682995
+          },
+          "box_mAP50-95_per_class": [
+            0.7283452298530969,
+            0.8212895087585682,
+            0.7315298535603229,
+            0.7913710121012102
+          ]
+        },
+        "test_drift_severe": {
+          "metrics": {
+            "metrics/precision(B)": 0.9738417784627964,
+            "metrics/recall(B)": 0.9585799070375456,
+            "metrics/mAP50(B)": 0.9632258592238534,
+            "metrics/mAP50-95(B)": 0.7467652845290027,
+            "fitness": 0.7467652845290027
+          },
+          "box_mAP50-95_per_class": [
+            0.6193851171272128,
+            0.8140291054967564,
+            0.7603300330033003,
+            0.7933168824887414
+          ]
+        }
+      }
+    },
+    "tuned": {
+      "path": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\runs\\simuscan_geometric\\finetune\\quick\\weights\\best.pt",
+      "subsets": {
+        "test_clean": {
+          "metrics": {
+            "metrics/precision(B)": 0.9867542831483824,
+            "metrics/recall(B)": 1.0,
+            "metrics/mAP50(B)": 1.0,
+            "metrics/mAP50-95(B)": 0.8582271701088718,
+            "fitness": 0.8582271701088718
+          },
+          "box_mAP50-95_per_class": [
+            0.8276296424343939,
+            0.8828274107583173,
+            0.8689816866302016,
+            0.8534699406125746
+          ]
+        },
+        "test_drift_medium": {
+          "metrics": {
+            "metrics/precision(B)": 0.9942013822016591,
+            "metrics/recall(B)": 1.0,
+            "metrics/mAP50(B)": 1.0,
+            "metrics/mAP50-95(B)": 0.8193652437916528,
+            "fitness": 0.8193652437916528
+          },
+          "box_mAP50-95_per_class": [
+            0.6758633432428569,
+            0.9075046822962793,
+            0.8321585865483099,
+            0.8619343630791649
+          ]
+        },
+        "test_drift_mild": {
+          "metrics": {
+            "metrics/precision(B)": 0.9894427504134006,
+            "metrics/recall(B)": 1.0,
+            "metrics/mAP50(B)": 1.0,
+            "metrics/mAP50-95(B)": 0.8656634274261371,
+            "fitness": 0.8656634274261371
+          },
+          "box_mAP50-95_per_class": [
+            0.79992747960447,
+            0.9022442605372077,
+            0.8601561584729902,
+            0.9003258110898809
+          ]
+        },
+        "test_drift_severe": {
+          "metrics": {
+            "metrics/precision(B)": 0.9877603894191488,
+            "metrics/recall(B)": 0.9866741872040644,
+            "metrics/mAP50(B)": 0.9900990099009901,
+            "metrics/mAP50-95(B)": 0.8285317890102946,
+            "fitness": 0.8285317890102946
+          },
+          "box_mAP50-95_per_class": [
+            0.6893850134539071,
+            0.9104290429042905,
+            0.8580933599458482,
+            0.8562197397371316
+          ]
+        }
+      }
+    }
+  }
+}

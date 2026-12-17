@@ -1,0 +1,101 @@
+{
+  "protocol_ranking_lowest_expected_drift_uncertainty": [
+    "P4",
+    "P1",
+    "P3",
+    "P2",
+    "P5",
+    "P6"
+  ],
+  "best_candidate_protocol": "P4",
+  "best_candidate_summary": {
+    "protocol_name": "P4",
+    "duration_s": 2400.0,
+    "peak_temperature_C": 50.0,
+    "identifiable_rank": 21,
+    "n_parameters": 21,
+    "singular_values": [
+      46928.11475840146,
+      12675.130104434887,
+      12515.465117749007,
+      9210.528751711176,
+      6121.084840664896,
+      4982.444677755902,
+      3472.549741504171,
+      3343.9119547367322,
+      2349.474637427381,
+      1920.244721766932,
+      1752.6831349471424,
+      1143.256339697165,
+      472.0690597955248,
+      358.9304240658768,
+      245.21066872674123,
+      92.29089336824217,
+      35.85228978274764,
+      14.160698975995773,
+      3.8276982949088647,
+      2.157368519701595,
+      0.5575853642373855
+    ],
+    "min_informative_singular_value": 0.5575853642373855,
+    "log_determinant_information": 263.8484118476347,
+    "a_optimality_trace_inverse": 3.505477752141238,
+    "expected_drift_prediction_std_nm": {
+      "x": 0.035756133391314324,
+      "y": 0.03635413566255701,
+      "z": 0.009859205377727652
+    },
+    "expected_drift_prediction_rms_std_nm": 0.029985152912451393,
+    "within_duration_constraint": true,
+    "within_temperature_constraint": true,
+    "metadata": {
+      "rank_tolerance": 0.07887208247444534,
+      "identifiable_rank_note": "D- and A-optimality use only singular values above the numerical rank tolerance; singular directions are not inverted.",
+      "expected_drift_note": "Local linear propagation from the retained FIM inverse into a fixed reference protocol; it is not a full nonlinear predictive distribution."
+    }
+  },
+  "recommended_protocols": [
+    "P4",
+    "P1",
+    "P3"
+  ],
+  "sampling_rate_recommendation": {
+    "best_interval_s": 20.0,
+    "note": "The information decreases as the sampling interval grows; 1 s or faster is preferred for the tested thermal time constants."
+  },
+  "cooling_duration_note": "A cooling-duration sweep on a P4-like excitation is saved in cooling_duration_sweep.csv; within the tested 150-900 s range, the shortest cooling gave the lowest expected drift uncertainty, but this is schedule-specific and not a general recommendation.",
+  "cooling_duration_ranking": [
+    "P4_cooling_150.0s",
+    "P4_cooling_300.0s",
+    "P4_cooling_600.0s",
+    "P4_cooling_900.0s"
+  ],
+  "measurement_axes_recommendation": {
+    "preferred": [
+      "x",
+      "y",
+      "z"
+    ],
+    "xy_only": "Supported, but Z coupling coefficients are then unidentifiable and left NaN."
+  },
+  "sensor_recommendation": {
+    "preferred": "all four holder sensors",
+    "note": "Any holder-only subset leaves the hidden frame/scanner states unobservable; fewer sensors also reduce identified thermal parameters."
+  },
+  "independent_hidden_temperature_measurement": {
+    "recommended": true,
+    "reason": "Independent frame and scanner temperature measurements would break the gain-coupling scaling degeneracy and anchor hidden-mode labels. They are not available in the present synthetic benchmark."
+  },
+  "metadata_required_for_real_experiments": [
+    "experiment_id and protocol_name",
+    "time_s with monotonic timestamps and time unit",
+    "stage_temperature_C and all holder sensor channels with units",
+    "XYZ drift with explicit sign convention and reference time",
+    "ambient temperature and sensor biases if independently calibrated",
+    "frame timing, frame rate, pixel size, and scan direction",
+    "per-channel uncertainty estimates",
+    "sample, probe, stage, and instrument compatibility notes"
+  ],
+  "safety_note": "All temperature limits and durations are illustrative simulation settings. Do not apply a simulated thermal protocol to a real AFM without checking instrument, stage, probe, and sample compatibility.",
+  "test_protocol_leakage": "The calibration/test split is by complete runs, and the test protocol P5 was not used in fitting or regularization selection."
+}

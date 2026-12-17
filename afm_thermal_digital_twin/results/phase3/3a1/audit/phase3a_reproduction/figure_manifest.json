@@ -1,0 +1,39 @@
+{
+  "phase": "3a",
+  "synthetic_only": true,
+  "figures": [
+    {
+      "file": "figP3A_01_paired_hidden_frame.png",
+      "caption": "Paired hidden-frame perturbation, analytical X bound, shared forecast, and dense-versus-delayed observer."
+    },
+    {
+      "file": "figP3A_02_horizon_errors.png",
+      "caption": "Mean Euclidean XY increment error versus horizon for matched, nominal-strength, and high-strength temperature coupling."
+    },
+    {
+      "file": "figP3A_03_temperature_coupling_strength.png",
+      "caption": "Model comparison across low, nominal, and high temperature-dependent coupling strengths."
+    },
+    {
+      "file": "figP3A_04_delayed_measurements.png",
+      "caption": "Dense versus sparse delayed XY history: observer error and released observation counts in the causal window."
+    },
+    {
+      "file": "figP3A_05_phase2_coverage_audit.png",
+      "caption": "Audit of the preserved Phase 2 coverage: ~82% predictive coverage versus near-zero sensor-2 parameter-interval coverage."
+    },
+    {
+      "file": "figP3A_06_predicted_image_residual.png",
+      "caption": "Representative high-strength temperature-coupling run: clean reference, true distorted image, and predicted distorted images with residuals. The XY-only extension uses the frozen M3 Z prediction as a declared fallback."
+    }
+  ],
+  "file_hashes": {
+    "figP3A_01_paired_hidden_frame.png": "1913ba7f5c3977c0e75007f1fa3cd1c213d67696df4b7f7b30996f666e5153d4",
+    "figP3A_02_horizon_errors.png": "535f9f45a07ed21e7c64d8011ebe9e8f028b341c1a41d3581888f80e5c5deeff",
+    "figP3A_03_temperature_coupling_strength.png": "9ad3ee5862301b9e50632660d7ef1c2b31855fbce5c6b66f7705f13433346cf8",
+    "figP3A_04_delayed_measurements.png": "267eb609f75abbec25b90cdb6c42d6627b503539943905662ffce403349aae2e",
+    "figP3A_05_phase2_coverage_audit.png": "726c1e35bf603448965dcc0c27a5c4133ca5d9c04d01ccdb1410425d985ca00c",
+    "figP3A_06_predicted_image_residual.png": "505fd3460f36c3b762be721ce9f90758f241d5fb8cd9853b3256af8d17ffd65a"
+  },
+  "note": "Figures are generated from development runs only. The sealed final confirmation protocols were not used."
+}

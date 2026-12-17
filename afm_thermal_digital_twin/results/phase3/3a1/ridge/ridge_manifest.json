@@ -1,0 +1,14 @@
+{
+  "phase": "3A.1-optional",
+  "screen": "conditional_ridge_residual",
+  "status": "executed",
+  "training_groups": "exploratory (reused 3A seed namespace)",
+  "replication_groups": "fresh pilot groups",
+  "alpha": 1000.0,
+  "shuffled_alpha": 100000.0,
+  "neural_network_trained": false,
+  "phase3b_executed": false,
+  "phase3c_executed": false,
+  "sealed_protocols_accessed": false,
+  "zero_origin_residual": true
+}

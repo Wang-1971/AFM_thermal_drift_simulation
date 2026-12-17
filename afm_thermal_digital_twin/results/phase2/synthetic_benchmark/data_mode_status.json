@@ -1,0 +1,22 @@
+{
+  "mode_A_synthetic_calibration": "complete",
+  "mode_B_experimental_calibration": "pending real data",
+  "mode_C_drift_only_analysis": "pending real data",
+  "capabilities": {
+    "A_synthetic_calibration": {
+      "implemented": true,
+      "populated": true,
+      "description": "Synthetic six-state model with known ground truth."
+    },
+    "B_experimental_calibration": {
+      "implemented": true,
+      "populated": false,
+      "description": "CSV/NPZ interface, alignment, sign and unit handling, and observation operators are implemented. No real synchronized data file was supplied, so parameter calibration from real measurements remains pending."
+    },
+    "C_drift_only_experimental_analysis": {
+      "implemented": true,
+      "populated": false,
+      "description": "Descriptive trajectory statistics and simulated-consistency comparison are implemented. No real drift-only trajectory was supplied."
+    }
+  }
+}

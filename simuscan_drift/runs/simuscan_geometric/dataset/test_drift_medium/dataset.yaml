@@ -1,0 +1,10 @@
+path: C:/Users/hzfq0862/PycharmProjects/drift_simulation/simuscan_drift/runs/simuscan_geometric/dataset/test_drift_medium
+train: images/test
+val: images/test
+test: images/test
+nc: 4
+names:
+- rectangle
+- circle
+- triangle
+- hexagon

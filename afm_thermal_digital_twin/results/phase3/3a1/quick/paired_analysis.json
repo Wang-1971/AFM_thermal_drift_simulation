@@ -1,0 +1,60 @@
+{
+  "preserved_3a_phase1_nominal_x_bound_nm": 1.1317328827798259,
+  "i0_theoretical_x_bound_nm": 0.8193260477503813,
+  "i0_half_bound_nm": 0.40966302387519066,
+  "rows": [
+    {
+      "group_id": "a1_replication|G000",
+      "kind": "hidden_nominal",
+      "strength_name": "zero",
+      "theoretical_i0_x_bound_nm": 0.8193260477503813,
+      "preserved_3a_nominal_x_bound_nm": 1.1317328827798259,
+      "true_x_endpoint_separation_nm": 0.8193260477503799,
+      "true_xy_endpoint_separation_nm": 1.2148727577723828,
+      "shared_M3_x_error_max_nm": 0.42322536511892395,
+      "half_true_separation_nm": 0.40966302387518994,
+      "shared_prediction_inequality_pass": true,
+      "note": "hidden_nominal uses the I0 constant-coupling bound. The preserved Phase 3A Phase-1 nominal bound is reported in a separate column and is not used for the I0 pair. combined includes the interaction-dependent hidden-frame gain and is reported as an observed separation, not a simple bound."
+    },
+    {
+      "group_id": "a1_replication|G000",
+      "kind": "combined",
+      "strength_name": "high",
+      "theoretical_i0_x_bound_nm": NaN,
+      "preserved_3a_nominal_x_bound_nm": 1.1317328827798259,
+      "true_x_endpoint_separation_nm": 0.9130703040035826,
+      "true_xy_endpoint_separation_nm": 1.3538740057277503,
+      "shared_M3_x_error_max_nm": 2.5258256363231624,
+      "half_true_separation_nm": 0.4565351520017913,
+      "shared_prediction_inequality_pass": true,
+      "note": "hidden_nominal uses the I0 constant-coupling bound. The preserved Phase 3A Phase-1 nominal bound is reported in a separate column and is not used for the I0 pair. combined includes the interaction-dependent hidden-frame gain and is reported as an observed separation, not a simple bound."
+    },
+    {
+      "group_id": "a1_replication|G001",
+      "kind": "hidden_nominal",
+      "strength_name": "zero",
+      "theoretical_i0_x_bound_nm": 0.8193260477503813,
+      "preserved_3a_nominal_x_bound_nm": 1.1317328827798259,
+      "true_x_endpoint_separation_nm": 0.8193260477503941,
+      "true_xy_endpoint_separation_nm": 1.214872757772387,
+      "shared_M3_x_error_max_nm": 0.4228806741272635,
+      "half_true_separation_nm": 0.40966302387519704,
+      "shared_prediction_inequality_pass": true,
+      "note": "hidden_nominal uses the I0 constant-coupling bound. The preserved Phase 3A Phase-1 nominal bound is reported in a separate column and is not used for the I0 pair. combined includes the interaction-dependent hidden-frame gain and is reported as an observed separation, not a simple bound."
+    },
+    {
+      "group_id": "a1_replication|G001",
+      "kind": "combined",
+      "strength_name": "high",
+      "theoretical_i0_x_bound_nm": NaN,
+      "preserved_3a_nominal_x_bound_nm": 1.1317328827798259,
+      "true_x_endpoint_separation_nm": 1.0241548902621531,
+      "true_xy_endpoint_separation_nm": 1.5185869890687487,
+      "shared_M3_x_error_max_nm": 10.45668316661947,
+      "half_true_separation_nm": 0.5120774451310766,
+      "shared_prediction_inequality_pass": true,
+      "note": "hidden_nominal uses the I0 constant-coupling bound. The preserved Phase 3A Phase-1 nominal bound is reported in a separate column and is not used for the I0 pair. combined includes the interaction-dependent hidden-frame gain and is reported as an observed separation, not a simple bound."
+    }
+  ],
+  "kept_separate_from_pixel_rmse": true
+}

@@ -1,0 +1,23 @@
+{
+  "phase": "3a1",
+  "synthetic_only": true,
+  "figures": [
+    {
+      "file": "figP3A1_01_strength_sensitivity.png",
+      "caption": "Learned interaction signal in the past and future, and conditional pre-scan strength uncertainty by observation cadence."
+    },
+    {
+      "file": "figP3A1_02_error_by_strength_cadence.png",
+      "caption": "Pixel-time XY error by strength level and observation cadence for the fixed interaction and gated adaptive estimator."
+    },
+    {
+      "file": "figP3A1_03_group_improvement_fallback.png",
+      "caption": "Individual independent-group improvements and fallback frequency for the deployment-relevant sparse cadence."
+    },
+    {
+      "file": "figP3A1_04_mode_confounding.png",
+      "caption": "Distribution of fitted hidden-mode amplitudes in strength-only, hidden-frame, and combined runs on the dense cadence."
+    }
+  ],
+  "note": "Development figures; sealed confirmation protocols were not accessed."
+}

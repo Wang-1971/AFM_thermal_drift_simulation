@@ -1,0 +1,8 @@
+{
+  "pilot_groups": 10,
+  "precision_target_half_width_nm": 0.05,
+  "pilot_paired_difference_sd_nm": 0.2792780586028832,
+  "normal_approximation_n_required": 120,
+  "recommended_research_groups": 120,
+  "note": "This is a rough normal-approximation design calculation using the pilot group-level paired SD. The pilot is small and these groups are not a substitute for the sealed Phase 3C confirmation set."
+}

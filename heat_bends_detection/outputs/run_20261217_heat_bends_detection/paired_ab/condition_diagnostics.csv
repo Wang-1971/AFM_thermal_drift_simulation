@@ -1,0 +1,4 @@
+condition,images,total_objects,kept_objects,dropped_objects,clipped_objects,out_of_domain_sampling_fraction,valid_sampling_fraction,max_abs_dx_px,max_abs_dy_px,segmentation_label_files
+clean,16,128,128,0,0,0.0,1.0,0.0,0.0,16
+program_A,16,128,120,8,8,0.024745941162109375,0.9752540588378906,15.452528620786127,21.386799540686397,16
+program_B,16,128,128,0,8,0.016803741455078125,0.9831962585449219,9.323587799600107,16.290724659920993,16

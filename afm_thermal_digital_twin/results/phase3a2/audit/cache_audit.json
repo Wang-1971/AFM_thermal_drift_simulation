@@ -1,0 +1,24 @@
+{
+  "preserved_phase3a_cache_discrepancy": {
+    "protocol_repeated": true,
+    "protocol": "P1",
+    "same_noise_seeds": false,
+    "max_abs_theta_difference_cached_vs_fresh": 0.05137879708356566,
+    "cache_key_includes_observation_history": false,
+    "finding": "The preserved Phase 3A Phase3ARunner._t_context cache key contains protocol, thermal parameters, t0 and frame duration, but not the holder-temperature observation history. Runs with the same protocol reuse the first run's temperature-conditioned context. The exact 3A reproduction reproduces this implementation behavior. Phase 3A.1 clears this cache for every run and prior-calibration trajectory."
+  },
+  "history_aware_temperature_cache": {
+    "different_histories_produce_distinct_contexts": true,
+    "different_history_theta_max_abs_difference": 0.11741976851760176,
+    "cached_vs_uncached_history1_max_abs_difference": 0.0,
+    "cached_vs_uncached_history2_max_abs_difference": 0.0,
+    "cached_vs_uncached_equivalent": true
+  },
+  "history_aware_measurement_cache": {
+    "same_key_cached_vs_fresh_max_abs_difference": 0.0,
+    "different_seed_measurements_differ": true,
+    "cache_hits": 1,
+    "cache_misses": 2
+  },
+  "note": "Phase 3A.2 uses content-addressed keys for both the temperature context and the measurement history. The preserved Phase 3A cache behavior is reported only as an audit finding; the original 3A results are not modified."
+}

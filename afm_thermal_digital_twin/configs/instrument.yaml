@@ -1,0 +1,87 @@
+# Effective instrument parameters for the Phase 1 forward model.
+# These are illustrative, uncalibrated reduced-order parameters, not measured
+# material properties. They must be identified experimentally before any
+# quantitative claim about a specific instrument is made.
+
+thermal:
+  tau_holder_s: [35.0, 70.0, 100.0, 150.0]
+  tau_frame_s: 420.0
+  tau_scanner_s: 210.0
+  frame_gain: 0.45
+  scanner_gain: 0.75
+  ambient_temperature_C: 25.0
+
+thermo_mechanical:
+  # Rows are X, Y, Z; columns are:
+  #   [T_mean-T_ambient, DeltaT_EW, DeltaT_NS,
+  #    T_frame-T_ambient, T_scanner-T_ambient]
+  # Units: nm/K. Effective and uncalibrated.
+  coupling_matrix_nm_per_K:
+    - [9.00, 18.00, 2.00, -13.00, -4.00]
+    - [-5.00, -2.00, 14.00, 8.00, 3.00]
+    - [0.75, 0.08, 0.10, -0.45, -0.80]
+
+sensors:
+  enabled: [true, true, true, true]
+  bias_C: [0.0, 0.0, 0.0, 0.0]
+  noise_std_C: 0.035
+  sampling_rate_hz: 1.0
+  random_seed: 2025
+
+reference_surface:
+  name: synthetic_nanoscale_surface
+  fov_width_nm: 1000.0
+  fov_height_nm: 1000.0
+  margin_x_nm: 250.0
+  margin_y_nm: 250.0
+  grid_resolution_x: 1201
+  grid_resolution_y: 1201
+  background_height_nm: 0.0
+  isolated_particles:
+    - label: particle_A
+      x_nm: 240.0
+      y_nm: 280.0
+      sigma_nm: 34.0
+      height_nm: 9.0
+    - label: particle_B
+      x_nm: 760.0
+      y_nm: 290.0
+      sigma_nm: 40.0
+      height_nm: 6.5
+    - label: particle_C
+      x_nm: 660.0
+      y_nm: 760.0
+      sigma_nm: 38.0
+      height_nm: 8.0
+    - label: particle_D
+      x_nm: 310.0
+      y_nm: 740.0
+      sigma_nm: 30.0
+      height_nm: 5.5
+    - label: particle_E
+      x_nm: 500.0
+      y_nm: 500.0
+      sigma_nm: 24.0
+      height_nm: 7.0
+  particle_array:
+    x_start_nm: 470.0
+    y_start_nm: 110.0
+    nx: 3
+    ny: 3
+    spacing_x_nm: 80.0
+    spacing_y_nm: 80.0
+    sigma_nm: 15.0
+    height_nm: 5.0
+  calibration_line:
+    x_start_nm: 120.0
+    y_start_nm: 900.0
+    x_end_nm: 480.0
+    y_end_nm: 900.0
+    width_sigma_nm: 10.0
+    height_nm: 6.0
+  texture:
+    amplitude_nm: 0.35
+    wavelength_x_nm: 55.0
+    wavelength_y_nm: 70.0
+    phase_x_rad: 0.0
+    phase_y_rad: 0.0

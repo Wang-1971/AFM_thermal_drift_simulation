@@ -1,0 +1,73 @@
+# Phase 2 benchmark temperature protocols.
+# Durations are illustrative simulation settings, not instrument limits.
+#
+# P1-P5 use the Phase 1 four-stage program.  P6 is a piecewise-linear
+# multi-step program that exercises multiple rates, peaks, and holds.
+
+protocols:
+  P1:
+    kind: four_stage
+    initial_temperature_C: 25.0
+    target_temperature_C: 45.0
+    heating_duration_s: 180.0
+    holding_duration_s: 480.0
+    cooling_duration_s: 300.0
+    recovery_duration_s: 900.0
+    output_interval_s: 1.0
+  P2:
+    kind: four_stage
+    initial_temperature_C: 25.0
+    target_temperature_C: 45.0
+    heating_duration_s: 600.0
+    holding_duration_s: 480.0
+    cooling_duration_s: 300.0
+    recovery_duration_s: 900.0
+    output_interval_s: 1.0
+  P3:
+    kind: four_stage
+    initial_temperature_C: 25.0
+    target_temperature_C: 40.0
+    heating_duration_s: 90.0
+    holding_duration_s: 600.0
+    cooling_duration_s: 300.0
+    recovery_duration_s: 900.0
+    output_interval_s: 1.0
+  P4:
+    kind: four_stage
+    initial_temperature_C: 25.0
+    target_temperature_C: 50.0
+    heating_duration_s: 300.0
+    holding_duration_s: 900.0
+    cooling_duration_s: 300.0
+    recovery_duration_s: 900.0
+    output_interval_s: 1.0
+  P5:
+    kind: four_stage
+    initial_temperature_C: 25.0
+    target_temperature_C: 45.0
+    heating_duration_s: 900.0
+    holding_duration_s: 300.0
+    cooling_duration_s: 300.0
+    recovery_duration_s: 900.0
+    output_interval_s: 1.0
+  P6:
+    kind: multi_step
+    initial_temperature_C: 25.0
+    segments:
+      - [heating, 120.0, 35.0]
+      - [holding, 180.0, 35.0]
+      - [heating, 180.0, 48.0]
+      - [holding, 240.0, 48.0]
+      - [cooling, 120.0, 40.0]
+      - [holding, 60.0, 40.0]
+      - [cooling, 300.0, 25.0]
+      - [recovery, 600.0, 25.0]
+    output_interval_s: 1.0
+
+splits:
+  # Complete runs are assigned to splits; neighbouring timestamps are never
+  # randomly split between calibration and test.
+  calibration: [P1, P2, P3, P6]
+  validation: [P4]
+  test: [P5]
+  split_unit: complete_protocol_run

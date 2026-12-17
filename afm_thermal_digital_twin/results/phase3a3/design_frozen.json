@@ -1,0 +1,414 @@
+{
+  "phase": "3A.3",
+  "status": "frozen_before_one_time_independent_evaluation",
+  "development_split": "development",
+  "evaluation_split": "evaluation",
+  "selected_gate_rule": "PG_innovation",
+  "selected_candidate": "F3_prior_gate",
+  "baseline": "F1_prior",
+  "f3_reference": "F3_online_prior",
+  "gate_rules": {
+    "PG_innovation": {
+      "name": "PG_innovation",
+      "max_innovation_p_value": 0.05,
+      "min_prior_z": null,
+      "max_conditional_se_a": null,
+      "max_latest_release_age_s": null,
+      "max_abs_a_update": 3.0,
+      "min_independent_contrasts": 1
+    },
+    "PG_prior_z": {
+      "name": "PG_prior_z",
+      "max_innovation_p_value": null,
+      "min_prior_z": 2.0,
+      "max_conditional_se_a": null,
+      "max_latest_release_age_s": null,
+      "max_abs_a_update": 3.0,
+      "min_independent_contrasts": 1
+    },
+    "PG_combined": {
+      "name": "PG_combined",
+      "max_innovation_p_value": 0.05,
+      "min_prior_z": 2.0,
+      "max_conditional_se_a": null,
+      "max_latest_release_age_s": null,
+      "max_abs_a_update": 3.0,
+      "min_independent_contrasts": 1
+    },
+    "PG_combined_excitation_age": {
+      "name": "PG_combined_excitation_age",
+      "max_innovation_p_value": 0.05,
+      "min_prior_z": 2.0,
+      "max_conditional_se_a": 0.25,
+      "max_latest_release_age_s": 240.0,
+      "max_abs_a_update": 3.0,
+      "min_independent_contrasts": 1
+    },
+    "PG_strict": {
+      "name": "PG_strict",
+      "max_innovation_p_value": 0.01,
+      "min_prior_z": 2.5,
+      "max_conditional_se_a": 0.2,
+      "max_latest_release_age_s": 120.0,
+      "max_abs_a_update": 3.0,
+      "min_independent_contrasts": 1
+    }
+  },
+  "primary": {
+    "category": "run_to_run",
+    "measurement": "primary",
+    "levels": [
+      "matched",
+      "weak",
+      "nominal",
+      "stronger"
+    ],
+    "level_weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "offsets_1_per_K": [
+      -0.0025,
+      0.0,
+      0.0025
+    ],
+    "offset_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "baseline": "F1_prior",
+    "candidate": "F3_prior_gate",
+    "metric": "pixel_rmse_xy_nm",
+    "scenario": "run_to_run|frame|equal_weight_four_strength_strata"
+  },
+  "primary_anchor": {
+    "category": "run_to_run",
+    "measurement": "primary",
+    "levels": [
+      "nominal"
+    ],
+    "level_weights": [
+      1.0
+    ],
+    "offsets_1_per_K": [
+      -0.0025,
+      0.0,
+      0.0025
+    ],
+    "offset_weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ]
+  },
+  "secondary": [
+    {
+      "name": "run_to_run_aux_point",
+      "category": "run_to_run",
+      "measurement": "auxiliary",
+      "levels": [
+        "matched",
+        "weak",
+        "nominal",
+        "stronger"
+      ],
+      "level_weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    {
+      "name": "slow_nominal_frame",
+      "category": "slow",
+      "measurement": "primary",
+      "levels": [
+        "nominal"
+      ],
+      "level_weights": [
+        1.0
+      ]
+    },
+    {
+      "name": "abrupt_pre_nominal_frame",
+      "category": "abrupt",
+      "subcategory": "pre",
+      "measurement": "primary",
+      "levels": [
+        "nominal"
+      ],
+      "level_weights": [
+        1.0
+      ]
+    },
+    {
+      "name": "abrupt_post_nominal_frame",
+      "category": "abrupt",
+      "subcategory": "post",
+      "measurement": "primary",
+      "levels": [
+        "nominal"
+      ],
+      "level_weights": [
+        1.0
+      ]
+    }
+  ],
+  "safety": {
+    "layers": [
+      {
+        "name": "stable_matched",
+        "category": "stable",
+        "level": "matched"
+      },
+      {
+        "name": "stable_weak",
+        "category": "stable",
+        "level": "weak"
+      },
+      {
+        "name": "stable_nominal",
+        "category": "stable",
+        "level": "nominal"
+      }
+    ],
+    "baseline": "F1_prior",
+    "reference_base": "M3_matched_base",
+    "i0_instrument": "I0",
+    "max_mean_degradation_nm": 0.05,
+    "confidence": 0.95,
+    "degradation_upper_bound_required": true,
+    "note": "The true matched base uses the true nested a=0 strength and is a reference upper bound, not deployable."
+  },
+  "tail": {
+    "worst_group_min_nm": -0.2,
+    "max_fraction_degradation_gt_0p05": 0.1,
+    "p05_report_only_nm": -0.1,
+    "primary_scenario_only": true,
+    "note": "Worst-group and fraction criteria are both required; the 5th percentile is reported."
+  },
+  "thresholds": {
+    "tie_tolerance_nm": 1e-09,
+    "provisional_primary_improvement_nm": 0.1,
+    "provisional_degradation_nm": 0.05,
+    "primary_at_least_nm": 0.1,
+    "sensitivity_nm": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "sensitivity_fovs_nm": [
+      100.0,
+      250.0,
+      500.0,
+      1000.0
+    ],
+    "image_scan_pixels": 192
+  },
+  "bootstrap": {
+    "replicates": 5000,
+    "seed": 303302,
+    "confidence": 0.95,
+    "cluster_replicates": 5000
+  },
+  "precision": {
+    "selected_rule_used_for_planning": "PG_innovation",
+    "selected_gate": "PG_innovation",
+    "pilot_group_mean_improvement_nm": 0.1430948493800791,
+    "pilot_group_sd_nm": 0.1321316658180823,
+    "pilot_n_groups": 6,
+    "planning_sd_nm": 0.1651645822726029,
+    "inflation_factor": 1.25,
+    "target_ci_halfwidth_nm": 0.1,
+    "n_required": 24,
+    "evaluation_n_groups": 30,
+    "evaluation_n_instruments": 6,
+    "evaluation_protocols": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "augmented": false,
+    "precision_target_met_at_plan": true,
+    "minimum_groups": 24,
+    "minimum_instruments": 5
+  },
+  "evaluation_design": {
+    "n_groups": 30,
+    "n_instruments": 6,
+    "protocols": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "augmented": false,
+    "n_required": 24
+  },
+  "development_group_manifest": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase3a3\\pilot\\group_assignments_development.csv",
+  "selection_table": [
+    {
+      "rule_name": "F3_online_prior",
+      "baseline": "F1_prior",
+      "category": "run_to_run",
+      "measurement": "primary",
+      "n_groups": 6,
+      "primary_mean_improvement_nm": 0.2042539307983747,
+      "primary_median_improvement_nm": 0.20573524560203216,
+      "primary_ci_low_nm": 0.06857841520067738,
+      "primary_ci_high_nm": 0.3483594793339253,
+      "primary_worst_group_nm": 0.0,
+      "primary_fraction_degradation_gt_0p05": 0.0,
+      "primary_coverage": 0.2777777777777778,
+      "primary_win_fraction": 0.6666666666666666,
+      "safety_mean_degradation_nm": "[-0.08286440990163275, -0.07031639948666836, -0.08911408461036512]",
+      "max_safety_degradation_nm": -0.07031639948666836,
+      "safety_pass": true,
+      "tail_pass": true,
+      "leave_one_min_mean_nm": 0.15077949366395413,
+      "leave_one_pass": true,
+      "coverage_pass": true,
+      "eligible": false,
+      "is_gate_candidate": false,
+      "selected": false
+    },
+    {
+      "rule_name": "PG_innovation",
+      "baseline": "F1_prior",
+      "category": "run_to_run",
+      "measurement": "primary",
+      "n_groups": 6,
+      "primary_mean_improvement_nm": 0.1430948493800791,
+      "primary_median_improvement_nm": 0.14161253692853046,
+      "primary_ci_low_nm": 0.04720417897617682,
+      "primary_ci_high_nm": 0.2389855197839814,
+      "primary_worst_group_nm": 0.0,
+      "primary_fraction_degradation_gt_0p05": 0.0,
+      "primary_coverage": 0.18055555555555555,
+      "primary_win_fraction": 0.6666666666666666,
+      "safety_mean_degradation_nm": "[-0.0, -0.0, -0.0]",
+      "max_safety_degradation_nm": -0.0,
+      "safety_pass": true,
+      "tail_pass": true,
+      "leave_one_min_mean_nm": 0.10946869890265079,
+      "leave_one_pass": true,
+      "coverage_pass": true,
+      "eligible": true,
+      "is_gate_candidate": true,
+      "selected": true
+    },
+    {
+      "rule_name": "PG_prior_z",
+      "baseline": "F1_prior",
+      "category": "run_to_run",
+      "measurement": "primary",
+      "n_groups": 6,
+      "primary_mean_improvement_nm": 0.1054306841756953,
+      "primary_median_improvement_nm": 0.06918915943336706,
+      "primary_ci_low_nm": 0.023063053144455687,
+      "primary_ci_high_nm": 0.2091725514314355,
+      "primary_worst_group_nm": 0.0,
+      "primary_fraction_degradation_gt_0p05": 0.0,
+      "primary_coverage": 0.1111111111111111,
+      "primary_win_fraction": 0.5,
+      "safety_mean_degradation_nm": "[-0.0, -0.0, -0.0]",
+      "max_safety_degradation_nm": -0.0,
+      "safety_pass": true,
+      "tail_pass": true,
+      "leave_one_min_mean_nm": 0.06427170065739027,
+      "leave_one_pass": true,
+      "coverage_pass": true,
+      "eligible": true,
+      "is_gate_candidate": true,
+      "selected": false
+    },
+    {
+      "rule_name": "PG_combined",
+      "baseline": "F1_prior",
+      "category": "run_to_run",
+      "measurement": "primary",
+      "n_groups": 6,
+      "primary_mean_improvement_nm": 0.1054306841756953,
+      "primary_median_improvement_nm": 0.06918915943336706,
+      "primary_ci_low_nm": 0.023063053144455687,
+      "primary_ci_high_nm": 0.2074837345114804,
+      "primary_worst_group_nm": 0.0,
+      "primary_fraction_degradation_gt_0p05": 0.0,
+      "primary_coverage": 0.1111111111111111,
+      "primary_win_fraction": 0.5,
+      "safety_mean_degradation_nm": "[-0.0, -0.0, -0.0]",
+      "max_safety_degradation_nm": -0.0,
+      "safety_pass": true,
+      "tail_pass": true,
+      "leave_one_min_mean_nm": 0.06427170065739027,
+      "leave_one_pass": true,
+      "coverage_pass": true,
+      "eligible": true,
+      "is_gate_candidate": true,
+      "selected": false
+    },
+    {
+      "rule_name": "PG_combined_excitation_age",
+      "baseline": "F1_prior",
+      "category": "run_to_run",
+      "measurement": "primary",
+      "n_groups": 6,
+      "primary_mean_improvement_nm": 0.08236763103123963,
+      "primary_median_improvement_nm": 0.0,
+      "primary_ci_low_nm": 0.0,
+      "primary_ci_high_nm": 0.18610949828697984,
+      "primary_worst_group_nm": 0.0,
+      "primary_fraction_degradation_gt_0p05": 0.0,
+      "primary_coverage": 0.08333333333333333,
+      "primary_win_fraction": 0.3333333333333333,
+      "safety_mean_degradation_nm": "[-0.0, -0.0, -0.0]",
+      "max_safety_degradation_nm": -0.0,
+      "safety_pass": true,
+      "tail_pass": true,
+      "leave_one_min_mean_nm": 0.036596036884043434,
+      "leave_one_pass": true,
+      "coverage_pass": true,
+      "eligible": true,
+      "is_gate_candidate": true,
+      "selected": false
+    },
+    {
+      "rule_name": "PG_strict",
+      "baseline": "F1_prior",
+      "category": "run_to_run",
+      "measurement": "primary",
+      "n_groups": 6,
+      "primary_mean_improvement_nm": 0.0,
+      "primary_median_improvement_nm": 0.0,
+      "primary_ci_low_nm": 0.0,
+      "primary_ci_high_nm": 0.0,
+      "primary_worst_group_nm": 0.0,
+      "primary_fraction_degradation_gt_0p05": 0.0,
+      "primary_coverage": 0.0,
+      "primary_win_fraction": 0.0,
+      "safety_mean_degradation_nm": "[-0.0, -0.0, -0.0]",
+      "max_safety_degradation_nm": -0.0,
+      "safety_pass": true,
+      "tail_pass": true,
+      "leave_one_min_mean_nm": 0.0,
+      "leave_one_pass": false,
+      "coverage_pass": false,
+      "eligible": false,
+      "is_gate_candidate": true,
+      "selected": false
+    }
+  ],
+  "selection_note": "The primary rule was selected on the development pilot only. The evaluation design and all thresholds are frozen here.",
+  "sealed_protocols_accessed": false,
+  "neural_network_trained": false,
+  "phase3c_executed": false
+}

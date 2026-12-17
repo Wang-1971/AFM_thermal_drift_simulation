@@ -1,0 +1,1502 @@
+{
+  "title": "When Heat Bends the Image: From Thermal Drift to Object Detection in Atomic Force Microscopy",
+  "run_id": "run_20261217_heat_bends_detection",
+  "generated_at": "2026-12-17T13:56:25.266519+00:00",
+  "origins": {
+    "newly_computed_in_this_run": "A/B forward physics, trajectories, paired replay, detection metrics, figures, tables, and preservation checks produced by this run.",
+    "newly_trained_in_this_run": "Clean FT checkpoint and training record.",
+    "imported_reference": "Original presentation notebook/package outputs, base geometric.pt, historical Drift FT checkpoint, and historical severity benchmark.",
+    "user_reported_rounded": "The rounded historical values quoted in the task prompt; retained only as a cross-check, not as computed results."
+  },
+  "central_question": "Why can a fixed surface appear distorted after the stage reaches its temperature plateau?",
+  "downstream_question": "Does a detector retain its accuracy when the same thermal model deforms labeled AFM images?",
+  "questions": {
+    "physics_and_imaging": "Why can a fixed surface appear distorted after the stage reaches its temperature plateau?",
+    "downstream_measurement": "Does a detector retain its accuracy when the same thermal model deforms labeled AFM images?"
+  },
+  "seeds": {
+    "physics_sensor_seed": 2025,
+    "clean_control_training_seed": 2025,
+    "replay": "deterministic; no random window, rotation, or severity multiplier"
+  },
+  "units": {
+    "time": "s",
+    "temperature": "degC",
+    "displacement": "nm",
+    "speed": "nm/s",
+    "detector_pixel": "px",
+    "detection_metric": "0-1 scale"
+  },
+  "available_arms": [
+    "base",
+    "drift_ft",
+    "clean_ft"
+  ],
+  "arms": {
+    "base": {
+      "sha256": "d8a40f7f42857cf1bd005ba88f3c615f699256b2169894d370fee5dea9f3f5cd",
+      "size_bytes": 22502371,
+      "task": "detect",
+      "names": [
+        "rectangle",
+        "circle",
+        "triangle",
+        "hexagon"
+      ],
+      "checkpoint_date": "2025-03-20T08:49:07.490712",
+      "checkpoint_ultralytics_version": "8.3.93",
+      "checkpoint_license_field": "AGPL-3.0 (https://ultralytics.com/license)",
+      "train_args": {
+        "epochs": 64,
+        "imgsz": 512,
+        "batch": 64,
+        "freeze": null,
+        "device": 0,
+        "seed": 0,
+        "mosaic": 0.1,
+        "amp": true,
+        "workers": 8,
+        "deterministic": true,
+        "task": "detect",
+        "plots": true,
+        "cache": false,
+        "model_name": "yolov8s.pt",
+        "data_identifier": "./synthetic/dataset.yaml",
+        "project": "./results_yolo_trainig",
+        "name": "Mi_model_n"
+      },
+      "label": "base",
+      "logical_path": "../../SimuScan-AFMtools/AppAutomatitation/models/geometric.pt",
+      "origin": "upstream_original_checkpoint",
+      "origin_note": "Original SimuScan-AFMtools geometric.pt. The checkpoint records training data './synthetic/dataset.yaml'; that training set is not present locally and no itemized image list is available, so overlap with the evaluation test split is unknown.",
+      "test_split_overlap": "unknown; not documented in the local upstream repository"
+    },
+    "drift_ft": {
+      "sha256": "6d95460deace8e5cc7c4aadcfdd1ce1beee731878307124b602a044b723c0db7",
+      "size_bytes": 22469930,
+      "task": "detect",
+      "names": [
+        "rectangle",
+        "circle",
+        "triangle",
+        "hexagon"
+      ],
+      "checkpoint_date": "2026-12-17T12:35:10.366878+00:00",
+      "checkpoint_ultralytics_version": "8.4.244",
+      "checkpoint_license_field": "AGPL-3.0 (https://ultralytics.com/license)",
+      "train_args": {
+        "epochs": 3,
+        "imgsz": 256,
+        "batch": 8,
+        "freeze": 10,
+        "device": "cpu",
+        "seed": 2025,
+        "mosaic": 0.0,
+        "amp": false,
+        "workers": 0,
+        "deterministic": true,
+        "task": "detect",
+        "plots": true,
+        "cache": false,
+        "model_name": "geometric.pt",
+        "data_identifier": "<absolute training path omitted>",
+        "name": "quick"
+      },
+      "label": "drift_ft",
+      "logical_path": "../simuscan_drift/runs/simuscan_geometric/finetune/quick/weights/best.pt",
+      "origin": "historical_simuscan_drift_quick_checkpoint",
+      "origin_note": "Existing quick fine-tuned checkpoint from the SimuScan-Drift run. Training data was the 56-image train split with two random drift variants per image; the 16 test images were not used for training.",
+      "test_split_overlap": "none by source split (train-only source IDs)"
+    },
+    "clean_ft": {
+      "sha256": "b9a37f546996c516dc35536819ebb2bab77eb0d9cde6a29f34447c713ade02d4",
+      "size_bytes": 22469866,
+      "task": "detect",
+      "names": [
+        "rectangle",
+        "circle",
+        "triangle",
+        "hexagon"
+      ],
+      "checkpoint_date": "2026-12-17T13:30:09.723252+00:00",
+      "checkpoint_ultralytics_version": "8.4.244",
+      "checkpoint_license_field": "AGPL-3.0 (https://ultralytics.com/license)",
+      "train_args": {
+        "epochs": 3,
+        "imgsz": 256,
+        "batch": 8,
+        "freeze": 10,
+        "device": "cpu",
+        "seed": 2025,
+        "mosaic": 0.0,
+        "amp": false,
+        "workers": 0,
+        "deterministic": true,
+        "task": "detect",
+        "plots": true,
+        "cache": false,
+        "model_name": "geometric.pt",
+        "data_identifier": "outputs\\run_20261217_heat_bends_detection\\clean_control\\dataset\\dataset.yaml",
+        "project": "../../outputs/run_20261217_heat_bends_detection/clean_control/train",
+        "name": "quick"
+      },
+      "label": "clean_ft",
+      "logical_path": "outputs/run_20261217_heat_bends_detection/clean_control/train/quick/weights/best.pt",
+      "origin": "new_clean_control_checkpoint_in_this_run",
+      "origin_note": "Clean-only control trained in this run from geometric.pt with the same quick budget as the historical drift arm. The 16 test images were not used for training.",
+      "test_split_overlap": "none by source split (train-only source IDs)"
+    }
+  },
+  "class_mapping": {
+    "source_dataset_yaml": "../../SimuScan-AFMtools/datasets/20250922_174657_YOLO/dataset.yaml",
+    "source_dataset_yaml_sha256": "ec9dc0212d3f80f72f117d7dd15d8e868ff9072b6990f39355ba141ff3a5166f",
+    "source_names_from_yaml": [
+      "ellipse",
+      "hexagon",
+      "square",
+      "triangle"
+    ],
+    "source_names_expected": [
+      "ellipse",
+      "hexagon",
+      "square",
+      "triangle"
+    ],
+    "source_names_match": true,
+    "target_names_configured": [
+      "rectangle",
+      "circle",
+      "triangle",
+      "hexagon"
+    ],
+    "target_names_match_base_checkpoint": true,
+    "base_checkpoint_names": [
+      "rectangle",
+      "circle",
+      "triangle",
+      "hexagon"
+    ],
+    "class_map": {
+      "0": 1,
+      "1": 3,
+      "2": 0,
+      "3": 2
+    },
+    "class_map_is_bijection": true,
+    "semantic_pairs": {
+      "ellipse": "circle",
+      "hexagon": "hexagon",
+      "square": "rectangle",
+      "triangle": "triangle"
+    },
+    "class_map_matches_semantic_pairs": true,
+    "verified": true
+  },
+  "datasets": {
+    "source": {
+      "dataset_dir": "../../SimuScan-AFMtools/datasets/20250922_174657_YOLO",
+      "split_image_counts": {
+        "train": 56,
+        "val": 8,
+        "test": 16
+      },
+      "expected_split_image_counts": {
+        "train": 56,
+        "val": 8,
+        "test": 16
+      },
+      "test_label_objects": 128,
+      "expected_test_label_objects": 128,
+      "split_counts_match": true,
+      "test_object_count_matches": true
+    },
+    "paired": {
+      "root": "outputs/run_20261217_heat_bends_detection/paired_ab",
+      "manifest_sha256": "030a30dc53f43ae7e1bcf02d1e1a584a77d44bdb91a4fa68c24400a2428f0da4",
+      "conditions": {
+        "clean": "outputs/run_20261217_heat_bends_detection/paired_ab/test_clean",
+        "program_A": "outputs/run_20261217_heat_bends_detection/paired_ab/test_drift_program_A",
+        "program_B": "outputs/run_20261217_heat_bends_detection/paired_ab/test_drift_program_B"
+      },
+      "condition_diagnostics": {
+        "clean": {
+          "images": 16,
+          "total_objects": 128,
+          "kept_objects": 128,
+          "dropped_objects": 0,
+          "clipped_objects": 0,
+          "out_of_domain_sampling_fraction": 0.0,
+          "valid_sampling_fraction": 1.0,
+          "max_abs_dx_px": 0.0,
+          "max_abs_dy_px": 0.0,
+          "segmentation_label_files": 16
+        },
+        "program_A": {
+          "images": 16,
+          "total_objects": 128,
+          "kept_objects": 120,
+          "dropped_objects": 8,
+          "clipped_objects": 8,
+          "out_of_domain_sampling_fraction": 0.024745941162109375,
+          "valid_sampling_fraction": 0.9752540588378906,
+          "max_abs_dx_px": 15.452528620786127,
+          "max_abs_dy_px": 21.386799540686397,
+          "segmentation_label_files": 16
+        },
+        "program_B": {
+          "images": 16,
+          "total_objects": 128,
+          "kept_objects": 128,
+          "dropped_objects": 0,
+          "clipped_objects": 8,
+          "out_of_domain_sampling_fraction": 0.016803741455078125,
+          "valid_sampling_fraction": 0.9831962585449219,
+          "max_abs_dx_px": 9.323587799600107,
+          "max_abs_dy_px": 16.290724659920993,
+          "segmentation_label_files": 16
+        }
+      },
+      "segmentation_labels": {
+        "clean": "outputs/run_20261217_heat_bends_detection/paired_ab/test_clean/labels_seg/test",
+        "program_A": "outputs/run_20261217_heat_bends_detection/paired_ab/test_drift_program_A/labels_seg/test",
+        "program_B": "outputs/run_20261217_heat_bends_detection/paired_ab/test_drift_program_B/labels_seg/test",
+        "note": "Additional segmentation-format copies of the transformed SimuScan hybrid polygons for visualization. The evaluator uses the detection labels under labels/test."
+      }
+    },
+    "severity": {
+      "root": "outputs/run_20261217_heat_bends_detection/severity",
+      "manifest_sha256": "803ecd9c4a23cb754cf36a7b5a62c8dc9ac1fe6605e678b82d131ec5207a5b24",
+      "note": "Historical randomized severity benchmark; separate from the controlled A/B replay."
+    }
+  },
+  "physics": {
+    "verification": true,
+    "programs": {
+      "A": {
+        "program_id": "A",
+        "program_name": "fast_heating",
+        "heating_rate_C_per_s": 0.1111111111111111,
+        "heating_duration_s": 180.0,
+        "hold_start_s": 180.0,
+        "hold_end_s": 660.0,
+        "scan_start_s": 180.0,
+        "scan_end_s": 420.0,
+        "hold_lateral_drift_nm": 36.059706004040166,
+        "hold_end_speed_nm_s": 0.10636042421292426,
+        "scan_window_endpoint_xy_nm": 48.254082513139274,
+        "scan_window_max_xy_nm": 48.509253272997434,
+        "image_height_rmse_nm": 1.3968532356930765,
+        "valid_fraction": 1.0,
+        "common_valid_fraction": 1.0,
+        "rate_ratio_to_A": 1.0,
+        "lateral_only_rmse_nm": 1.0653089715894104,
+        "vertical_only_rmse_nm": 0.9344201545950476,
+        "cross_term_mse_nm2": -0.056825268196102535,
+        "combined_rmse_nm": 1.3968532356930765,
+        "decomposition_residual_nm2": 8.326672684688674e-17,
+        "max_within_line_xy_deviation_nm": 0.22102454188508716,
+        "max_within_line_xy_deviation_detector_px": 0.11316456544516462,
+        "median_within_line_xy_deviation_detector_px": 0.023799308691633277
+      },
+      "B": {
+        "program_id": "B",
+        "program_name": "heating_rate_0p7x",
+        "heating_rate_C_per_s": 0.07782101167315175,
+        "heating_duration_s": 257.0,
+        "hold_start_s": 257.0,
+        "hold_end_s": 737.0,
+        "scan_start_s": 257.0,
+        "scan_end_s": 497.0,
+        "hold_lateral_drift_nm": 28.593610272366927,
+        "hold_end_speed_nm_s": 0.0998912524125042,
+        "scan_window_endpoint_xy_nm": 33.41395735796528,
+        "scan_window_max_xy_nm": 33.785457291961094,
+        "image_height_rmse_nm": 1.539495980254263,
+        "valid_fraction": 1.0,
+        "common_valid_fraction": 1.0,
+        "rate_ratio_to_A": 0.7003891050583658,
+        "lateral_only_rmse_nm": 0.9205179288009269,
+        "vertical_only_rmse_nm": 1.2588712683235104,
+        "cross_term_mse_nm2": -0.06206225423535758,
+        "combined_rmse_nm": 1.539495980254263,
+        "decomposition_residual_nm2": -3.608224830031759e-16,
+        "max_within_line_xy_deviation_nm": 0.16086382061334153,
+        "max_within_line_xy_deviation_detector_px": 0.08236227615403087,
+        "median_within_line_xy_deviation_detector_px": 0.019310952323509153
+      }
+    },
+    "expected_rate_ratio": 0.7003891050583658,
+    "reused_public_api": "When Heat Bends the Image Phase 1 public forward API",
+    "z_policy": "Z is retained in the physical height experiment; no nm-to-intensity conversion."
+  },
+  "detector": {
+    "settings": {
+      "imgsz": 256,
+      "batch": 8,
+      "device": "cpu",
+      "workers": 0,
+      "conf": 0.001,
+      "iou": 0.7,
+      "max_det": 300,
+      "half": false,
+      "rect": true,
+      "plots": false,
+      "verbose": false,
+      "split": "test",
+      "metric_definitions": {
+        "mAP50_95_box": "Dataset-level box mAP at IoU 0.50:0.95 on the 0-1 scale.",
+        "mAP50_box": "Dataset-level box AP at IoU 0.50 averaged over classes on the 0-1 scale."
+      },
+      "ultralytics": "8.4.244",
+      "torch": "2.8.0+cu126",
+      "explanation": "Ultralytics 8.4.244 YOLO.val method defaults are rect=True; the historical evaluator omitted rect and therefore used that default. We pass rect=True explicitly. The historical evaluator also used the validation defaults conf=0.001, iou=0.7, max_det=300; we pass those explicitly as well. No confidence threshold was selected on the test sets. Rectangular validation batching is an evaluator setting, not a test-set-tuned inference threshold."
+    },
+    "metric_definitions": {
+      "mAP50_95_box": "Dataset-level box mAP at IoU 0.50:0.95 on the 0-1 scale.",
+      "mAP50_box": "Dataset-level box AP at IoU 0.50 averaged over classes on the 0-1 scale."
+    },
+    "paired_retention": [
+      {
+        "dataset": "paired",
+        "condition": "clean",
+        "M_base": 0.750770918820965,
+        "G_base": 0.0,
+        "M_clean_ft": 0.8531718710496825,
+        "G_clean_ft": 0.0,
+        "M_drift_ft": 0.8582271701088718,
+        "G_drift_ft": 0.0,
+        "U": 0.005055299059189333,
+        "R": 0.0,
+        "retention_identified": true
+      },
+      {
+        "dataset": "paired",
+        "condition": "program_A",
+        "M_base": 0.8144284482516543,
+        "G_base": 0.06365752943068925,
+        "M_clean_ft": 0.8682472990469228,
+        "G_clean_ft": 0.015075427997240265,
+        "M_drift_ft": 0.8827432764710608,
+        "G_drift_ft": 0.024516106362188927,
+        "U": 0.014495977424137996,
+        "R": 0.009440678364948663,
+        "retention_identified": true
+      },
+      {
+        "dataset": "paired",
+        "condition": "program_B",
+        "M_base": 0.7446101581966642,
+        "G_base": -0.006160760624300821,
+        "M_clean_ft": 0.830390453479044,
+        "G_clean_ft": -0.02278141757063845,
+        "M_drift_ft": 0.8147157208392111,
+        "G_drift_ft": -0.043511449269660774,
+        "U": -0.01567473263983299,
+        "R": -0.020730031699022322,
+        "retention_identified": true
+      }
+    ],
+    "severity_retention": [
+      {
+        "dataset": "severity",
+        "condition": "clean",
+        "M_base": 0.750770918820965,
+        "G_base": 0.0,
+        "M_clean_ft": 0.8531718710496825,
+        "G_clean_ft": 0.0,
+        "M_drift_ft": 0.8582271701088718,
+        "G_drift_ft": 0.0,
+        "U": 0.005055299059189333,
+        "R": 0.0,
+        "retention_identified": true
+      },
+      {
+        "dataset": "severity",
+        "condition": "mild",
+        "M_base": 0.7681339010682995,
+        "G_base": 0.017362982247334457,
+        "M_clean_ft": 0.8687112781541731,
+        "G_clean_ft": 0.015539407104490643,
+        "M_drift_ft": 0.8656634274261371,
+        "G_drift_ft": 0.007436257317265271,
+        "U": -0.003047850728036039,
+        "R": -0.008103149787225372,
+        "retention_identified": true
+      },
+      {
+        "dataset": "severity",
+        "condition": "medium",
+        "M_base": 0.7432599041164425,
+        "G_base": -0.007511014704522534,
+        "M_clean_ft": 0.8351829569841838,
+        "G_clean_ft": -0.01798891406549874,
+        "M_drift_ft": 0.8193652437916528,
+        "G_drift_ft": -0.038861926317219075,
+        "U": -0.015817713192531002,
+        "R": -0.020873012251720335,
+        "retention_identified": true
+      },
+      {
+        "dataset": "severity",
+        "condition": "severe",
+        "M_base": 0.7467652845290027,
+        "G_base": -0.004005634291962323,
+        "M_clean_ft": 0.8295355554870522,
+        "G_clean_ft": -0.02363631556263035,
+        "M_drift_ft": 0.8285317890102946,
+        "G_drift_ft": -0.029695381098577278,
+        "U": -0.001003766476757595,
+        "R": -0.006059065535946928,
+        "retention_identified": true
+      }
+    ],
+    "test_set_used_for_selection": false,
+    "test_set_used_for_threshold_tuning": false
+  },
+  "clean_control": {
+    "origin": "newly_computed_clean_control_training_in_this_run",
+    "run_id": "run_20261217_heat_bends_detection",
+    "generated_at": "2026-12-17T13:30:12.664077+00:00",
+    "initialization": "../../SimuScan-AFMtools/AppAutomatitation/models/geometric.pt",
+    "initialization_sha256": "d8a40f7f42857cf1bd005ba88f3c615f699256b2169894d370fee5dea9f3f5cd",
+    "dataset_manifest": "outputs/run_20261217_heat_bends_detection/clean_control/dataset/manifest.json",
+    "dataset_manifest_sha256": "ce692ea821377de4dfb2189cbf14c33ccebc9d65cf467d2d0f589189395e1d61",
+    "training_data": "outputs/run_20261217_heat_bends_detection/clean_control/dataset/dataset.yaml",
+    "training_exposure": {
+      "train_images": 168,
+      "val_images": 16,
+      "clean_exposures_per_source_per_epoch": 3,
+      "source_image_count": 56,
+      "epochs": 3,
+      "batch": 8,
+      "optimizer_updates_per_epoch": 21
+    },
+    "arguments": {
+      "epochs": 3,
+      "imgsz": 256,
+      "batch": 8,
+      "freeze": 10,
+      "seed": 2025,
+      "device": "cpu",
+      "amp": false,
+      "workers": 0,
+      "mosaic": 0.0,
+      "mixup": 0.0,
+      "deterministic": true,
+      "cache": false,
+      "plots": true
+    },
+    "save_dir": "outputs/run_20261217_heat_bends_detection/clean_control/train/quick",
+    "best_weights": "outputs/run_20261217_heat_bends_detection/clean_control/train/quick/weights/best.pt",
+    "best_weights_sha256": "b9a37f546996c516dc35536819ebb2bab77eb0d9cde6a29f34447c713ade02d4",
+    "last_weights": "outputs/run_20261217_heat_bends_detection/clean_control/train/quick/weights/last.pt",
+    "last_weights_sha256": "76f8e3a1e2725cd5ef6e717ef31d3a48412f0ef6fdd95a8229124e75cb16fa38",
+    "results_csv": "outputs/run_20261217_heat_bends_detection/clean_control/train/quick/results.csv",
+    "final_epoch_metrics": {
+      "epoch": 3.0,
+      "time": 36.7172,
+      "train/box_loss": 0.7573,
+      "train/cls_loss": 0.47391,
+      "train/dfl_loss": 0.80262,
+      "metrics/precision(B)": 0.96382,
+      "metrics/recall(B)": 0.97291,
+      "metrics/mAP50(B)": 0.9977,
+      "metrics/mAP50-95(B)": 0.84066,
+      "val/box_loss": 0.66104,
+      "val/cls_loss": 0.4388,
+      "val/dfl_loss": 0.77903,
+      "lr/pg0": 0.000425,
+      "lr/pg1": 0.000425,
+      "lr/pg2": 0.000425
+    },
+    "selection": "Ultralytics best.pt on the same validation set used by the drift arm",
+    "matched_to_drift_arm": {
+      "initialization": "../../SimuScan-AFMtools/AppAutomatitation/models/geometric.pt",
+      "epochs": 3,
+      "imgsz": 256,
+      "batch": 8,
+      "freeze": 10,
+      "seed": 2025,
+      "device": "cpu",
+      "amp": false,
+      "workers": 0,
+      "mosaic": 0.0,
+      "validation_set": "same historical 16-image validation set"
+    },
+    "environment": {
+      "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+      "python_version": "3.9.25",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.13.1",
+        "matplotlib": "3.9.4",
+        "pandas": "2.3.3",
+        "yaml": "6.0.3",
+        "PIL": "11.3.0",
+        "ultralytics": "8.4.244",
+        "torch": "2.8.0+cu126",
+        "cv2": "5.1.0"
+      }
+    }
+  },
+  "public_segmentation_check": {
+    "origin": "newly_computed_public_segmentation_check",
+    "run_id": "run_20261217_heat_bends_detection",
+    "generated_at": "2026-12-17T13:55:19.087428+00:00",
+    "selected_source_id": "000040",
+    "segmentation_model": {
+      "logical_path": "../../SimuScan-AFMtools/AppAutomatitation/models/geometric_bacillus_cocos_DNA.pt",
+      "sha256": "46a7592aa70e3921d0309f173e67c3549e848724251fea19995d0babe3c050d0",
+      "task": "segment",
+      "names": {
+        "0": "rectangle",
+        "1": "circle",
+        "2": "triangle",
+        "3": "hexagon",
+        "4": "bacillus",
+        "5": "cocos",
+        "6": "linearDNA",
+        "7": "circularDNA"
+      }
+    },
+    "biological_model": {
+      "logical_path": "../../SimuScan-AFMtools/AppAutomatitation/models/Bacillus_cocos.pt",
+      "sha256": "c1134177fbabb49d4e291c60a3c5e24f783e77c8ca063359900c73b34b794183",
+      "task": "segment",
+      "names": {
+        "0": "bacillus",
+        "1": "cocos"
+      }
+    },
+    "settings": {
+      "conf": 0.25,
+      "iou": 0.7,
+      "imgsz": 256,
+      "device": "cpu"
+    },
+    "conditions": {
+      "clean": {
+        "image": "000040.png",
+        "n_predictions": 10,
+        "n_geometry_predictions": 10,
+        "n_non_geometry_predictions": 0,
+        "class_counts": {
+          "hexagon": 4,
+          "circle": 2,
+          "triangle": 4
+        },
+        "missing_expected_classes": [
+          "rectangle"
+        ],
+        "predictions": [
+          {
+            "class_id": 3,
+            "class_name": "hexagon",
+            "confidence": 0.907799243927002,
+            "xyxy": [
+              89.52188110351562,
+              168.62945556640625,
+              133.7012481689453,
+              216.09173583984375
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "circle",
+            "confidence": 0.8812730312347412,
+            "xyxy": [
+              107.67555236816406,
+              51.32298278808594,
+              154.3420867919922,
+              98.41607666015625
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "circle",
+            "confidence": 0.7621171474456787,
+            "xyxy": [
+              44.382423400878906,
+              125.70783233642578,
+              80.64756774902344,
+              162.85186767578125
+            ]
+          },
+          {
+            "class_id": 2,
+            "class_name": "triangle",
+            "confidence": 0.5954539775848389,
+            "xyxy": [
+              338.55706787109375,
+              417.1956787109375,
+              363.71697998046875,
+              442.21160888671875
+            ]
+          },
+          {
+            "class_id": 2,
+            "class_name": "triangle",
+            "confidence": 0.5420191884040833,
+            "xyxy": [
+              49.00544738769531,
+              408.3776550292969,
+              71.7528076171875,
+              432.8690490722656
+            ]
+          },
+          {
+            "class_id": 3,
+            "class_name": "hexagon",
+            "confidence": 0.4984271824359894,
+            "xyxy": [
+              168.34629821777344,
+              274.2529296875,
+              200.33433532714844,
+              309.25115966796875
+            ]
+          },
+          {
+            "class_id": 2,
+            "class_name": "triangle",
+            "confidence": 0.4612524211406708,
+            "xyxy": [
+              158.73916625976562,
+              107.68142700195312,
+              195.8675537109375,
+              143.31948852539062
+            ]
+          },
+          {
+            "class_id": 3,
+            "class_name": "hexagon",
+            "confidence": 0.4011078476905823,
+            "xyxy": [
+              207.99154663085938,
+              428.67095947265625,
+              242.57843017578125,
+              461.24810791015625
+            ]
+          },
+          {
+            "class_id": 3,
+            "class_name": "hexagon",
+            "confidence": 0.38453853130340576,
+            "xyxy": [
+              159.3783721923828,
+              107.60176086425781,
+              195.4501190185547,
+              143.24449157714844
+            ]
+          },
+          {
+            "class_id": 2,
+            "class_name": "triangle",
+            "confidence": 0.36541488766670227,
+            "xyxy": [
+              207.42625427246094,
+              429.2049560546875,
+              242.7720489501953,
+              461.556884765625
+            ]
+          }
+        ],
+        "mask_shape": [
+          10,
+          512,
+          512
+        ]
+      },
+      "program_A": {
+        "image": "000040.png",
+        "n_predictions": 9,
+        "n_geometry_predictions": 8,
+        "n_non_geometry_predictions": 1,
+        "class_counts": {
+          "hexagon": 4,
+          "circle": 2,
+          "triangle": 2,
+          "circularDNA": 1
+        },
+        "missing_expected_classes": [
+          "rectangle"
+        ],
+        "predictions": [
+          {
+            "class_id": 3,
+            "class_name": "hexagon",
+            "confidence": 0.9051836133003235,
+            "xyxy": [
+              75.0967788696289,
+              177.89157104492188,
+              119.5564956665039,
+              228.1026611328125
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "circle",
+            "confidence": 0.8933638334274292,
+            "xyxy": [
+              100.94650268554688,
+              53.21867370605469,
+              147.5559844970703,
+              104.00811767578125
+            ]
+          },
+          {
+            "class_id": 2,
+            "class_name": "triangle",
+            "confidence": 0.8035349249839783,
+            "xyxy": [
+              34.541526794433594,
+              428.37835693359375,
+              58.481971740722656,
+              452.38714599609375
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "circle",
+            "confidence": 0.6641473174095154,
+            "xyxy": [
+              31.47779083251953,
+              133.20106506347656,
+              67.16706085205078,
+              172.20249938964844
+            ]
+          },
+          {
+            "class_id": 3,
+            "class_name": "hexagon",
+            "confidence": 0.6544294953346252,
+            "xyxy": [
+              194.63185119628906,
+              448.6285400390625,
+              227.79920959472656,
+              482.5751953125
+            ]
+          },
+          {
+            "class_id": 3,
+            "class_name": "hexagon",
+            "confidence": 0.6078348159790039,
+            "xyxy": [
+              152.65487670898438,
+              290.4879150390625,
+              185.11920166015625,
+              326.24322509765625
+            ]
+          },
+          {
+            "class_id": 3,
+            "class_name": "hexagon",
+            "confidence": 0.5846660733222961,
+            "xyxy": [
+              147.39907836914062,
+              112.11280822753906,
+              184.09732055664062,
+              152.0671844482422
+            ]
+          },
+          {
+            "class_id": 2,
+            "class_name": "triangle",
+            "confidence": 0.5704425573348999,
+            "xyxy": [
+              147.3858184814453,
+              111.86341094970703,
+              183.75502014160156,
+              152.5401611328125
+            ]
+          },
+          {
+            "class_id": 7,
+            "class_name": "circularDNA",
+            "confidence": 0.5431065559387207,
+            "xyxy": [
+              324.59320068359375,
+              437.99798583984375,
+              349.61419677734375,
+              462.30145263671875
+            ]
+          }
+        ],
+        "mask_shape": [
+          9,
+          512,
+          512
+        ]
+      },
+      "program_B": {
+        "image": "000040.png",
+        "n_predictions": 9,
+        "n_geometry_predictions": 8,
+        "n_non_geometry_predictions": 1,
+        "class_counts": {
+          "circle": 2,
+          "hexagon": 2,
+          "triangle": 4,
+          "circularDNA": 1
+        },
+        "missing_expected_classes": [
+          "rectangle"
+        ],
+        "predictions": [
+          {
+            "class_id": 1,
+            "class_name": "circle",
+            "confidence": 0.8853865265846252,
+            "xyxy": [
+              102.40876770019531,
+              53.66938781738281,
+              149.1737060546875,
+              103.73719787597656
+            ]
+          },
+          {
+            "class_id": 3,
+            "class_name": "hexagon",
+            "confidence": 0.8850637674331665,
+            "xyxy": [
+              80.45135498046875,
+              177.43963623046875,
+              124.1436767578125,
+              226.18218994140625
+            ]
+          },
+          {
+            "class_id": 2,
+            "class_name": "triangle",
+            "confidence": 0.7863605618476868,
+            "xyxy": [
+              201.69631958007812,
+              443.9313659667969,
+              235.43112182617188,
+              476.9361267089844
+            ]
+          },
+          {
+            "class_id": 2,
+            "class_name": "triangle",
+            "confidence": 0.6749016642570496,
+            "xyxy": [
+              41.42669677734375,
+              423.46331787109375,
+              65.45913696289062,
+              447.38775634765625
+            ]
+          },
+          {
+            "class_id": 1,
+            "class_name": "circle",
+            "confidence": 0.5843077898025513,
+            "xyxy": [
+              36.03143310546875,
+              131.07101440429688,
+              71.26115417480469,
+              170.971435546875
+            ]
+          },
+          {
+            "class_id": 3,
+            "class_name": "hexagon",
+            "confidence": 0.46092578768730164,
+            "xyxy": [
+              151.31027221679688,
+              112.02693176269531,
+              188.1343994140625,
+              150.46559143066406
+            ]
+          },
+          {
+            "class_id": 2,
+            "class_name": "triangle",
+            "confidence": 0.44311124086380005,
+            "xyxy": [
+              151.21493530273438,
+              112.05984497070312,
+              187.9228515625,
+              150.97671508789062
+            ]
+          },
+          {
+            "class_id": 2,
+            "class_name": "triangle",
+            "confidence": 0.41954249143600464,
+            "xyxy": [
+              331.4894104003906,
+              433.5589599609375,
+              356.2017517089844,
+              457.419921875
+            ]
+          },
+          {
+            "class_id": 7,
+            "class_name": "circularDNA",
+            "confidence": 0.28355175256729126,
+            "xyxy": [
+              159.41888427734375,
+              287.5733642578125,
+              191.72955322265625,
+              322.5450439453125
+            ]
+          }
+        ],
+        "mask_shape": [
+          9,
+          512,
+          512
+        ]
+      }
+    },
+    "figure": "outputs/run_20261217_heat_bends_detection/figures/Segmentation_model_check.png",
+    "used_for_detection_metrics": false,
+    "training_overlap": "unknown",
+    "local_public_data": {
+      "only_local_dataset": "datasets/20250922_174657_YOLO (geometric; 80 images)",
+      "biological_public_data_present": false,
+      "zenodo_status": "HTTP/API requests to Zenodo timed out or failed in this environment"
+    },
+    "notes": [
+      "The local SimuScan-AFMtools repository has no module named sys; the public models are segmentation (seg) checkpoints.",
+      "The combined geometric_bacillus_cocos_DNA checkpoint reports more than the eight geometric objects in the selected image, including duplicates/false positives and no rectangle class; it is not used for the main Figure 5 or the detection metrics.",
+      "The Bacillus_cocos checkpoint has only bacillus/cocos classes and is not applicable to the local geometric dataset.",
+      "The main Figure 5 uses the ground-truth SimuScan hybrid-label polygons, not this model's predictions."
+    ],
+    "environment": {
+      "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+      "python_version": "3.9.25",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.13.1",
+        "matplotlib": "3.9.4",
+        "pandas": "2.3.3",
+        "yaml": "6.0.3",
+        "PIL": "11.3.0",
+        "ultralytics": "8.4.244",
+        "torch": "2.8.0+cu126",
+        "cv2": "5.1.0"
+      }
+    }
+  },
+  "figure5": {
+    "main_png": "outputs/run_20261217_heat_bends_detection/figures/Figure5.png",
+    "main_pdf": "outputs/run_20261217_heat_bends_detection/figures/Figure5.pdf",
+    "full_backup_png": "outputs/run_20261217_heat_bends_detection/figures/Figure5_full.png",
+    "full_backup_pdf": "outputs/run_20261217_heat_bends_detection/figures/Figure5_full.pdf",
+    "zoom_metadata": "outputs/run_20261217_heat_bends_detection/figures/Figure5_zoom_metadata.json",
+    "caption": "outputs/run_20261217_heat_bends_detection/FIGURE5_CAPTION.md",
+    "full_backup_caption": "outputs/run_20261217_heat_bends_detection/FIGURE5_FULL_CAPTION.md"
+  },
+  "historical_reference": {
+    "local_historical_eval": "../simuscan_drift/runs/simuscan_geometric/eval/metrics.json",
+    "reported_rounded_file": "configs/historical_reference.yaml",
+    "crosscheck": {
+      "available": true,
+      "origin": "newly_computed_values_compared_to_imported_and_user_reported_records",
+      "historical_source": "../simuscan_drift/runs/simuscan_geometric/eval/metrics.json",
+      "historical_source_sha256": "1fd4c719389b64d205b9dfbb623867b3b2b20eb03f5abc17ef787194cff8544c",
+      "historical_arm_mapping": {
+        "base": "base",
+        "drift_ft": "tuned"
+      },
+      "historical_condition_mapping": {
+        "clean": "test_clean",
+        "mild": "test_drift_mild",
+        "medium": "test_drift_medium",
+        "severe": "test_drift_severe"
+      },
+      "rows": [
+        {
+          "arm": "base",
+          "condition": "clean",
+          "new_value": 0.750770918820965,
+          "historical_value": 0.750770918820965,
+          "absolute_difference": 0.0,
+          "user_reported_rounded": 0.7508,
+          "historical_arm_label": "base",
+          "historical_subset": "test_clean"
+        },
+        {
+          "arm": "base",
+          "condition": "mild",
+          "new_value": 0.7681339010682995,
+          "historical_value": 0.7681339010682995,
+          "absolute_difference": 0.0,
+          "user_reported_rounded": 0.7681,
+          "historical_arm_label": "base",
+          "historical_subset": "test_drift_mild"
+        },
+        {
+          "arm": "base",
+          "condition": "medium",
+          "new_value": 0.7432599041164425,
+          "historical_value": 0.7432599041164425,
+          "absolute_difference": 0.0,
+          "user_reported_rounded": 0.7433,
+          "historical_arm_label": "base",
+          "historical_subset": "test_drift_medium"
+        },
+        {
+          "arm": "base",
+          "condition": "severe",
+          "new_value": 0.7467652845290027,
+          "historical_value": 0.7467652845290027,
+          "absolute_difference": 0.0,
+          "user_reported_rounded": 0.7468,
+          "historical_arm_label": "base",
+          "historical_subset": "test_drift_severe"
+        },
+        {
+          "arm": "drift_ft",
+          "condition": "clean",
+          "new_value": 0.8582271701088718,
+          "historical_value": 0.8582271701088718,
+          "absolute_difference": 0.0,
+          "user_reported_rounded": 0.8582,
+          "historical_arm_label": "tuned",
+          "historical_subset": "test_clean"
+        },
+        {
+          "arm": "drift_ft",
+          "condition": "mild",
+          "new_value": 0.8656634274261371,
+          "historical_value": 0.8656634274261371,
+          "absolute_difference": 0.0,
+          "user_reported_rounded": 0.8657,
+          "historical_arm_label": "tuned",
+          "historical_subset": "test_drift_mild"
+        },
+        {
+          "arm": "drift_ft",
+          "condition": "medium",
+          "new_value": 0.8193652437916528,
+          "historical_value": 0.8193652437916528,
+          "absolute_difference": 0.0,
+          "user_reported_rounded": 0.8194,
+          "historical_arm_label": "tuned",
+          "historical_subset": "test_drift_medium"
+        },
+        {
+          "arm": "drift_ft",
+          "condition": "severe",
+          "new_value": 0.8285317890102946,
+          "historical_value": 0.8285317890102946,
+          "absolute_difference": 0.0,
+          "user_reported_rounded": 0.8285,
+          "historical_arm_label": "tuned",
+          "historical_subset": "test_drift_severe"
+        }
+      ],
+      "note": "The user_reported_rounded column is the rounded value quoted in the task prompt. It is a cross-check only and is not used as a computed result."
+    }
+  },
+  "source_revisions": {
+    "presentation_notebook_sha256": "557dfa50f1bf4101c1c742c117035af4bbb4f87f6004477e47f86c376cb56d16",
+    "presentation_manifest_sha256": "c8aeff76b72427b29c3d4af12f87bb6ffe4894d27e5dbe6bba61ad36ab130b1e",
+    "simuscan_upstream_commit": "dc74a54a29060b03a125b9b0a1ce9e93a5dd6af3",
+    "simuscan_drift_git": null,
+    "integration_code_snapshot_sha256": "2d09e6df56abfe848e03a7800c18c039fa9481a20893e54e7eb5c1ff7b414d26",
+    "integration_git": null
+  },
+  "preservation": {
+    "origin": "newly_computed_verification_of_original_artifacts",
+    "run_id": "run_20261217_heat_bends_detection",
+    "generated_at": "2026-12-17T13:56:24.883208+00:00",
+    "known_before": {
+      "presentation_notebook_sha256": "557dfa50f1bf4101c1c742c117035af4bbb4f87f6004477e47f86c376cb56d16",
+      "simuscan_commit": "dc74a54a29060b03a125b9b0a1ce9e93a5dd6af3"
+    },
+    "presentation_package": {
+      "root": "../final_release/AFM_Digital_Twin_Demo_Final",
+      "manifest_file": "MANIFEST.json",
+      "manifest_sha256": "c8aeff76b72427b29c3d4af12f87bb6ffe4894d27e5dbe6bba61ad36ab130b1e",
+      "files_checked": 25,
+      "mismatches": [],
+      "all_listed_files_match": true,
+      "notebook_sha256": "557dfa50f1bf4101c1c742c117035af4bbb4f87f6004477e47f86c376cb56d16",
+      "notebook_matches_known": true,
+      "original_a_b_metrics_sha256": "6bc9b7df61411fc78fd908f567b673ccc7e3859f6b7b9b89884c79a28d97d9d4"
+    },
+    "upstream_simuscan": {
+      "commit": "dc74a54a29060b03a125b9b0a1ce9e93a5dd6af3",
+      "clean": true,
+      "commit_matches_known": true
+    },
+    "historical_simuscan_drift": {
+      "root": "../simuscan_drift",
+      "file_hashes": {
+        "drift_weights": "6d95460deace8e5cc7c4aadcfdd1ce1beee731878307124b602a044b723c0db7",
+        "historical_eval_metrics": "1fd4c719389b64d205b9dfbb623867b3b2b20eb03f5abc17ef787194cff8544c",
+        "severity_dataset_manifest": "f95018b2c84595b803a3046c2caaed5c4ae0b22b2788f148b2eeb751dd5d7cb8",
+        "historical_training_manifest": "aecd44bb0e65d51cf1304631bc0d79d3e14a9e6b12bfefc9eb5febd3935ae1ed"
+      }
+    },
+    "known_after": {
+      "base_weights_sha256": "d8a40f7f42857cf1bd005ba88f3c615f699256b2169894d370fee5dea9f3f5cd",
+      "drift_weights_sha256": "6d95460deace8e5cc7c4aadcfdd1ce1beee731878307124b602a044b723c0db7"
+    },
+    "cache_note": "Ultralytics label cache files under historical benchmark directories are tool-generated caches and are excluded from the original-artifact preservation claim. The original notebook, package outputs, checkpoints, source splits, and the upstream repository were not written by the integration.",
+    "no_original_files_written": true
+  },
+  "artifacts": [
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/assets.json",
+      "sha256": "be02b4d7cb7689f878ee874b44e9e381afde759cacdac43a7d8cef413c9cd1b6",
+      "size_bytes": 7431,
+      "origin": "newly_computed_in_this_run",
+      "description": "Checkpoint, class-mapping, and split metadata."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/physics/ab_metrics.json",
+      "sha256": "dd38554c0a3ada117f3094acf3156e759b1fe5327634dfcc7f4405154ee5f2ea",
+      "size_bytes": 4313,
+      "origin": "newly_computed_in_this_run",
+      "description": "A/B physical metrics."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/physics/verification.json",
+      "sha256": "2f14f23ff9ac8fee60521697b10dd8730c137a7a3f6351477d6c245a19df1bcb",
+      "size_bytes": 2751,
+      "origin": "newly_computed_in_this_run",
+      "description": "Comparison to the imported A/B metrics."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/physics/model_configuration_summary.json",
+      "sha256": "e90bedb56de0975c81f1c567f1f650c04435afd22e7cfc017f7e05cbc00c49b7",
+      "size_bytes": 3047,
+      "origin": "read_from_presentation_package_configs",
+      "description": "Actual forward-model configuration."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/trajectories/trajectory_metadata.json",
+      "sha256": "fd78f2c5e65bc357bf0803ce99f58bd716791428e550c6568b2199f5e5e8ca55",
+      "size_bytes": 4624,
+      "origin": "newly_computed_in_this_run",
+      "description": "Trajectory export metadata."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/paired_ab/manifest.json",
+      "sha256": "030a30dc53f43ae7e1bcf02d1e1a584a77d44bdb91a4fa68c24400a2428f0da4",
+      "size_bytes": 6181,
+      "origin": "newly_computed_in_this_run",
+      "description": "Paired clean/A/B dataset manifest."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/paired_ab/row_schedule.csv",
+      "sha256": "a02a48795fdbe2221da93322f09de31136329cb0242cccabed2fe964ae69a652",
+      "size_bytes": 113591,
+      "origin": "newly_computed_in_this_run",
+      "description": "Detector-row timestamps and shifts."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/severity/manifest.json",
+      "sha256": "803ecd9c4a23cb754cf36a7b5a62c8dc9ac1fe6605e678b82d131ec5207a5b24",
+      "size_bytes": 1620,
+      "origin": "copied_from_existing_benchmark",
+      "description": "Separate historical severity benchmark copy."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/evaluation/detection_metrics.json",
+      "sha256": "06d17ae6d48bb32b3cc35b6e242cd41b587e8acb456a032752ccbff95a8a157b",
+      "size_bytes": 26726,
+      "origin": "newly_computed_in_this_run",
+      "description": "Detection metrics, evaluator settings, and arm metadata."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/evaluation/predictions.json",
+      "sha256": "baf7ddae2f0a4301fa01a3b5f0bcba990ac8a21df0b341b3cc3f1ae23fc3b251",
+      "size_bytes": 22249,
+      "origin": "newly_computed_in_this_run",
+      "description": "Display predictions for the selected source image."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/evaluation/historical_crosscheck.json",
+      "sha256": "201cb62533e00c3e07eb230e3791804b80175f15d98846c81f8a895b1adc6574",
+      "size_bytes": 3251,
+      "origin": "newly_computed_in_this_run",
+      "description": "Cross-check against imported and user-reported historical values."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/preservation.json",
+      "sha256": "f92720a3ca9252f91222c57db5f3a95df6656e6190afbac79340f4e0476daaed",
+      "size_bytes": 2138,
+      "origin": "newly_computed_in_this_run",
+      "description": "Original-artifact preservation check."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/clean_control/training_record.json",
+      "sha256": "de1bc0b9b449c86cc25ce5f0045f26852bc9d83f5f55a1bc8d84444969a2d01e",
+      "size_bytes": 3141,
+      "origin": "newly_trained_in_this_run",
+      "description": "Matched clean-control training record."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/clean_control/train/quick/weights/best.pt",
+      "sha256": "b9a37f546996c516dc35536819ebb2bab77eb0d9cde6a29f34447c713ade02d4",
+      "size_bytes": 22469866,
+      "origin": "newly_trained_in_this_run",
+      "description": "Clean-control best checkpoint."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/clean_control/train/quick/results.csv",
+      "sha256": "d242ef4b51f639286c40d08f1abaad5b0ae8141bfd3d62d51241d08e76a83b39",
+      "size_bytes": 559,
+      "origin": "newly_trained_in_this_run",
+      "description": "Clean-control per-epoch training results."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/segmentation_model_check.json",
+      "sha256": "0c3eb29d38c006e4223961bee094d500d192ee11183cc9620b2998a77642e84e",
+      "size_bytes": 12158,
+      "origin": "newly_computed_in_this_run",
+      "description": "Visualization-only public segmentation checkpoint check."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/SEGMENTATION_MODEL_CHECK.md",
+      "sha256": "4615ba11dce5d555a5ce883eda232696281d29c61e43da1fdda9f66e5787bd79",
+      "size_bytes": 1474,
+      "origin": "newly_computed_in_this_run",
+      "description": "Public segmentation checkpoint notes."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/figures/Segmentation_model_check.png",
+      "sha256": "e59b89ca831046a1792013d836648828a4d4d348f473cfd8b52c55ee100bc0f3",
+      "size_bytes": 287412,
+      "origin": "newly_computed_in_this_run",
+      "description": "Public segmentation checkpoint diagnostic figure."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/figures/Figure5.png",
+      "sha256": "a52aca58c8767469b3a1cd0d3c76fd70a243dfa510d58c39808a802ccc37d59d",
+      "size_bytes": 494617,
+      "origin": "newly_computed_in_this_run",
+      "description": "Main zoomed Figure 5 with segmentation-label masks, PNG."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/figures/Figure5.pdf",
+      "sha256": "98d506558402c736911f327bd445f1b6ed195a2a7adf9da5bef2dbfbc652211c",
+      "size_bytes": 100080,
+      "origin": "newly_computed_in_this_run",
+      "description": "Main zoomed Figure 5 with segmentation-label masks, PDF."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/figures/Figure5_full.png",
+      "sha256": "13254ed1cccbad1d3b29edb17a15aa9802af7aeba9db60a0c263463395a53b5b",
+      "size_bytes": 482983,
+      "origin": "newly_computed_in_this_run",
+      "description": "Figure 5 full-frame backup, PNG."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/figures/Figure5_full.pdf",
+      "sha256": "2ef892316edda9c7ed3dabfc484352d5ac08d52e9a7cd4cb730e00f1605682da",
+      "size_bytes": 57470,
+      "origin": "newly_computed_in_this_run",
+      "description": "Figure 5 full-frame backup, PDF."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/figures/Figure5_zoom_metadata.json",
+      "sha256": "9755092ae9b6004dace9d6f68332a6fadc1e5f1c7d872e6b3722943e1b038d3c",
+      "size_bytes": 855,
+      "origin": "newly_computed_in_this_run",
+      "description": "Figure 5 zoom-crop selection metadata."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/FIGURE5_CAPTION.md",
+      "sha256": "c15d9acbc39a727c7a0de875c1fad9c4ec805b839ae308c64e9b62db25d8522d",
+      "size_bytes": 1806,
+      "origin": "newly_computed_in_this_run",
+      "description": "Main Figure 5 caption."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/FIGURE5_FULL_CAPTION.md",
+      "sha256": "72577cbd4e28689418b52a0649b0062d405c36f754cbc38180d92398e24a18e0",
+      "size_bytes": 558,
+      "origin": "newly_computed_in_this_run",
+      "description": "Full-frame backup caption."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/REPORT.md",
+      "sha256": "d8b5206236fc547f9f09afb562f01dfabf14030a2981d1a189c6af2a39bd9239",
+      "size_bytes": 10499,
+      "origin": "newly_computed_in_this_run",
+      "description": "Run report."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/APPENDIX.md",
+      "sha256": "27951dc9dffa90e154bdcbcd0cc23104b92c0c5868aabefd4b97e608bfeba395",
+      "size_bytes": 7907,
+      "origin": "newly_computed_in_this_run",
+      "description": "Backup appendix with full severity table and diagnostics."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/clean_control_training.csv",
+      "sha256": "fa492973a9aef0d3ff445231b51c1a156e8def4498538202cd0b26678ae5cbd9",
+      "size_bytes": 489,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/detection_metrics_paired.csv",
+      "sha256": "27fb266033468de2a3f857e5e6be37c61b3f254978b75a17bfa7c529be0b2d81",
+      "size_bytes": 797,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/detection_metrics_severity.csv",
+      "sha256": "3260215c6311c82eca3243c7532cc35dbe828e8fe49dcac5d9a7f234a1ed1777",
+      "size_bytes": 1045,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/figure5_performance.csv",
+      "sha256": "d4dfd96ea72df561786c81c9de95abf3e535a6ff1d569b09fe5c011d26c51852",
+      "size_bytes": 406,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/historical_crosscheck.csv",
+      "sha256": "843d610ae64163d48506eeb6009cc6dae8f30d9a154feec0aa232581a7d14c95",
+      "size_bytes": 797,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/paired_condition_diagnostics.csv",
+      "sha256": "f10a633d84d6debcf6ead57789370e31d604ec6c68d867145f79867bd2cfa103",
+      "size_bytes": 440,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/paired_row_schedule.csv",
+      "sha256": "a02a48795fdbe2221da93322f09de31136329cb0242cccabed2fe964ae69a652",
+      "size_bytes": 113591,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/physics_ab_metrics.csv",
+      "sha256": "7b37edfac8467158ffe12a002ecd5211cd61d0794f3aef97eb1bbf2d9355091f",
+      "size_bytes": 1188,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/physics_original_vs_recomputed.csv",
+      "sha256": "0082effa7e15b4232ff90722e37fb996d56f7b89c0dd26cfc57b5cb2598a03c2",
+      "size_bytes": 1139,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/physics_percentage_changes.csv",
+      "sha256": "50f4b1de3cc1a84d29a50e5d72b3203c5ed8c5908acc4e732c6aca2cb3359f17",
+      "size_bytes": 746,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/physics_residual_decomposition.csv",
+      "sha256": "873f771315dcde42876f3fa33fded0db23a808b1ad58b1ee832464f6847a0d4e",
+      "size_bytes": 325,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/physics_temperature_sensor_summary.csv",
+      "sha256": "d8884a138f7defc415f5d9a23918e7c8213259a801b140d3ca3465612946932b",
+      "size_bytes": 466,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/retention_metrics_paired.csv",
+      "sha256": "bd7a739dc442419b4307095fdb3e91b55b9491495810842f157b30043217d0fb",
+      "size_bytes": 585,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/retention_metrics_severity.csv",
+      "sha256": "e5bed15b37beecd6eced1aaa180a08bc896f28ad3be411021018c206d7d5a883",
+      "size_bytes": 776,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/tables/within_line_summary.csv",
+      "sha256": "2a582ae9b13646dd4c5e4590841e1d095acaa5e3d9ac7989f3f8229fa56425c6",
+      "size_bytes": 257,
+      "origin": "newly_computed_in_this_run",
+      "description": "Report table."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/TALK.md",
+      "sha256": "9ae4dc2a1523650a37b76293259b1fab2ed2d5616ee2680e57eba123f734abb1",
+      "size_bytes": 1549,
+      "origin": "newly_computed_in_this_run",
+      "description": "Four-cue talk script."
+    },
+    {
+      "path": "outputs/run_20261217_heat_bends_detection/SPEAKER_NOTES.md",
+      "sha256": "dc7b33cc4d144d7b9212ca757a39c114fa03369482de0259fe8a6b48bb98ff5c",
+      "size_bytes": 17655,
+      "origin": "newly_computed_in_this_run",
+      "description": "Speaker notes."
+    },
+    {
+      "path": "README.md",
+      "sha256": "6a8de08b28828784c448b0df4b2fe58c4fa38ae8ab42ad6e115396f1bdb409ae",
+      "size_bytes": 24169,
+      "origin": "newly_computed_in_this_run",
+      "description": "Project README with exact commands and results."
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "sha256": "b9e9509f61b55ffd4cfef106616ecfd5c35dc305a31575db1272eb50ad6997c4",
+      "size_bytes": 5249,
+      "origin": "newly_computed_in_this_run",
+      "description": "Upstream attribution and data/license policy."
+    },
+    {
+      "path": "When_Heat_Bends_the_Image_Detection_Companion.ipynb",
+      "sha256": "9bdb1fae67dff4abbfd34fe5599217ccd19782629d610cfc451fd17f8ca4bd25",
+      "size_bytes": 11845,
+      "origin": "newly_computed_in_this_run",
+      "description": "Extended main-talk companion notebook with original Figures 1-4 and new Figure 5."
+    }
+  ],
+  "report_generated_without_retraining": true,
+  "report_command": "python -m heat_bends_detection report --run-id run_20261217_heat_bends_detection",
+  "limitations": [
+    "Synthetic AFM-style data; no physical AFM validation.",
+    "16 test images, one new-control training seed, and one deterministic replay.",
+    "No formal paired uncertainty interval.",
+    "Program A loses labels at the image boundary; the evaluated object set differs from clean.",
+    "The base checkpoint training overlap with the evaluation test split is unknown.",
+    "The detector replay is XY-only and row-wise; Z is not applied to SimuScan intensity."
+  ],
+  "data_policy": "Upstream datasets and weights are referenced, not copied into this integration by default. Derived evaluation images, labels, and the newly trained clean-control checkpoint are local audit artifacts. The upstream SimuScan repository is CC BY 4.0; Ultralytics checkpoint metadata internally reports AGPL-3.0. Check upstream terms before redistribution.",
+  "environment": {
+    "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "python_version": "3.14.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "pandas": "3.1.2",
+      "yaml": "6.0.4",
+      "PIL": "13.0.0",
+      "ultralytics": null,
+      "torch": null,
+      "cv2": null
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "phase": "3A.2",
+  "mode": "pilot",
+  "status": "development_pilot_completed",
+  "n_instruments": 2,
+  "n_groups": 2,
+  "n_runs": 56,
+  "n_timing_runs": 0,
+  "n_stability_rows": 784,
+  "selected_rule": "A1_frozen",
+  "primary_rule_baseline": "A1_frozen",
+  "prior_calibration_runs": 0,
+  "sealed_protocols_accessed": false,
+  "neural_network_trained": false,
+  "runtime_s": 121.94960569999239
+}

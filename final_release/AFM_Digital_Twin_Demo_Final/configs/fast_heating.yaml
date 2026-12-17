@@ -1,0 +1,9 @@
+# Experiment A: fast heating. Instrument parameters are unchanged.
+name: fast_heating
+initial_temperature_C: 25.0
+target_temperature_C: 45.0
+heating_duration_s: 180.0
+holding_duration_s: 480.0
+cooling_duration_s: 300.0
+recovery_duration_s: 900.0
+output_interval_s: 1.0

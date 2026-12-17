@@ -1,0 +1,3 @@
+protocol,heating_rate_C_per_s,heating_duration_s,hold_start_s,hold_end_s,scan_start_s,scan_end_s,hold_lateral_drift_nm,hold_end_speed_nm_s,image_height_rmse_nm,valid_fraction,common_valid_fraction,rate_ratio_to_A
+A,0.1111111111111111,180.0,180.0,660.0,180.0,420.0,36.059706004040166,0.10636042421292426,1.3968532356930765,1.0,1.0,1.0
+B,0.07782101167315175,257.0,257.0,737.0,257.0,497.0,28.593610272366927,0.0998912524125042,1.539495980254263,1.0,1.0,0.7003891050583658

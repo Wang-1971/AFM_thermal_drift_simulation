@@ -1,0 +1,10 @@
+path: C:/Users/hzfq0862/PycharmProjects/drift_simulation/simuscan_drift/runs/demo/dataset/test_drift_severe
+train: images/test
+val: images/test
+test: images/test
+nc: 4
+names:
+- ellipse
+- hexagon
+- square
+- triangle

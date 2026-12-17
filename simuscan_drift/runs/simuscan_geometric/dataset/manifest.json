@@ -1,0 +1,152 @@
+{
+  "package": "simuscan-drift",
+  "version": "0.1.0",
+  "generated_at": "2026-12-17T12:34:07.442384+00:00",
+  "source_dir": "C:\\Users\\hzfq0862\\PycharmProjects\\SimuScan-AFMtools\\datasets\\20250922_174657_YOLO",
+  "output_dir": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\runs\\simuscan_geometric\\dataset",
+  "seed": 2025,
+  "config": {
+    "frame_time_s": 240.0,
+    "fov_nm": 1000.0,
+    "rotate_multiples_of_90": true,
+    "train_severity": [
+      0.5,
+      1.5
+    ],
+    "severity_levels": {
+      "mild": 0.5,
+      "medium": 1.0,
+      "severe": 1.5
+    },
+    "max_edge_step_px": 2.0,
+    "min_polygon_area_px2": 1.0,
+    "variants_train": 2,
+    "variants_val": 1,
+    "variants_test": 1,
+    "seed": 2025,
+    "label_format": "detect",
+    "source_label_format": "hybrid",
+    "class_map": {
+      "0": 1,
+      "1": 3,
+      "2": 0,
+      "3": 2
+    },
+    "target_names": [
+      "rectangle",
+      "circle",
+      "triangle",
+      "hexagon"
+    ]
+  },
+  "source_names": [
+    "ellipse",
+    "hexagon",
+    "square",
+    "triangle"
+  ],
+  "target_names": [
+    "rectangle",
+    "circle",
+    "triangle",
+    "hexagon"
+  ],
+  "class_map": {
+    "0": 1,
+    "1": 3,
+    "2": 0,
+    "3": 2
+  },
+  "label_format": "detect",
+  "source_label_format": "hybrid",
+  "bank": {
+    "path": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\data\\drift_bank.npz",
+    "sha256": "866befa489b27252e92dca0f9378235864755bb2cbd8e66533e067d742f70ce8"
+  },
+  "counts": {
+    "train": {
+      "source_images": 56,
+      "clean": 56,
+      "drift_variants": 112,
+      "total": 168
+    },
+    "val": {
+      "source_images": 8,
+      "clean": 8,
+      "drift_variants": 8,
+      "total": 16
+    },
+    "test_clean": {
+      "source_images": 16,
+      "clean": 16,
+      "total": 16
+    },
+    "test_drift_mild": {
+      "source_images": 16,
+      "variants_per_image": 1,
+      "total": 16
+    },
+    "test_drift_medium": {
+      "source_images": 16,
+      "variants_per_image": 1,
+      "total": 16
+    },
+    "test_drift_severe": {
+      "source_images": 16,
+      "variants_per_image": 1,
+      "total": 16
+    }
+  },
+  "source_label_stats": {
+    "train": {
+      "missing_label_files": 0,
+      "invalid_lines": 0,
+      "errors_sample": [],
+      "errors_count": 0
+    },
+    "val": {
+      "missing_label_files": 0,
+      "invalid_lines": 0,
+      "errors_sample": [],
+      "errors_count": 0
+    },
+    "test": {
+      "missing_label_files": 0,
+      "invalid_lines": 0,
+      "errors_sample": [],
+      "errors_count": 0
+    }
+  },
+  "drift_label_stats": {
+    "train": {
+      "total": 896,
+      "kept": 896,
+      "dropped": 0,
+      "clipped": 26
+    },
+    "val": {
+      "total": 64,
+      "kept": 64,
+      "dropped": 0,
+      "clipped": 5
+    },
+    "test_mild": {
+      "total": 128,
+      "kept": 128,
+      "dropped": 0,
+      "clipped": 0
+    },
+    "test_medium": {
+      "total": 128,
+      "kept": 128,
+      "dropped": 0,
+      "clipped": 3
+    },
+    "test_severe": {
+      "total": 128,
+      "kept": 128,
+      "dropped": 0,
+      "clipped": 8
+    }
+  }
+}

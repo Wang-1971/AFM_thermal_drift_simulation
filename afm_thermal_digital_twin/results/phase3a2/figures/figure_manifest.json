@@ -1,0 +1,55 @@
+{
+  "phase": "3A.2",
+  "synthetic_only": true,
+  "figures": [
+    {
+      "file": "figP3A2_01_measurement_timeline.png",
+      "svg": "figP3A2_01_measurement_timeline.svg"
+    },
+    {
+      "file": "figP3A2_02_error_vs_interval.png",
+      "svg": "figP3A2_02_error_vs_interval.svg"
+    },
+    {
+      "file": "figP3A2_03_error_vs_latency.png",
+      "svg": "figP3A2_03_error_vs_latency.svg"
+    },
+    {
+      "file": "figP3A2_04_history_duration_count.png",
+      "svg": "figP3A2_04_history_duration_count.svg"
+    },
+    {
+      "file": "figP3A2_05_offline_vs_online.png",
+      "svg": "figP3A2_05_offline_vs_online.svg"
+    },
+    {
+      "file": "figP3A2_06_instrument_stability.png",
+      "svg": "figP3A2_06_instrument_stability.svg"
+    },
+    {
+      "file": "figP3A2_07_operating_regimes.png",
+      "svg": "figP3A2_07_operating_regimes.svg"
+    },
+    {
+      "file": "figP3A2_08_acceptance_risk_coverage.png",
+      "svg": "figP3A2_08_acceptance_risk_coverage.svg"
+    },
+    {
+      "file": "figP3A2_09_group_stability.png",
+      "svg": "figP3A2_09_group_stability.svg"
+    },
+    {
+      "file": "figP3A2_10_pixel_equivalent_image.png",
+      "svg": "figP3A2_10_pixel_equivalent_image.svg"
+    },
+    {
+      "file": "figP3A2_11_safety_controls.png",
+      "svg": "figP3A2_11_safety_controls.svg"
+    },
+    {
+      "file": "figP3A2_12_method_selection.png",
+      "svg": "figP3A2_12_method_selection.svg"
+    }
+  ],
+  "note": "All figures are development/replication evidence; the sealed protocols were not accessed."
+}

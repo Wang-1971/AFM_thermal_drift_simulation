@@ -1,0 +1,104 @@
+{
+  "purpose": "deliberate numerical-budget stress test (max_nfev=1)",
+  "result": {
+    "method": "varpro",
+    "tau_hat_s": [
+      35.0,
+      70.0,
+      100.0,
+      150.0
+    ],
+    "tau_frame_hat_s": 420.0,
+    "tau_scanner_hat_s": 210.0,
+    "coupling_nm_per_K": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "coupling_std_nm_per_K": null,
+    "active_sensor_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "active_tau_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "estimated_axes": [
+      "x",
+      "y",
+      "z"
+    ],
+    "convergence": {
+      "success": false,
+      "message": "All calibration starts failed."
+    },
+    "per_start": [
+      {
+        "start_index": 0,
+        "success": false,
+        "status": 0,
+        "message": "The maximum number of function evaluations is exceeded.",
+        "cost": 7252601.32480298,
+        "nfev": 1,
+        "initial_guess_s": [
+          34.99999999999999,
+          70.00000000000003,
+          100.00000000000004,
+          149.99999999999997,
+          419.99999999999994,
+          209.99999999999994
+        ],
+        "estimated_s": [
+          34.99999999999999,
+          70.00000000000003,
+          100.00000000000004,
+          149.99999999999997
+        ],
+        "tau_frame_s": 419.99999999999994,
+        "tau_scanner_s": 209.99999999999994,
+        "runtime_s": 1.1895296000002418,
+        "error": null
+      }
+    ],
+    "temperature_residual_statistics": {
+      "n": 0,
+      "reason": "calibration failed"
+    },
+    "drift_residual_statistics": {},
+    "runtime_s": 1.1895389999990584,
+    "success": false,
+    "regularization": {
+      "lambda_d": 1.0,
+      "lambda_r": 1e-06,
+      "scale_nm_per_K": 1.0
+    },
+    "metadata": {
+      "method": "varpro",
+      "failure": true,
+      "note": "No optimized parameters are reported in this failure state."
+    }
+  }
+}

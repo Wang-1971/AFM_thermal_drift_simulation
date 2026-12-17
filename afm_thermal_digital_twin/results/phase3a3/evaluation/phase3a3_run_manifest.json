@@ -1,0 +1,31 @@
+{
+  "phase": "3A.3",
+  "mode": "evaluation",
+  "status": "one_time_evaluation_completed",
+  "selected_gate_rule": "PG_innovation",
+  "selected_candidate": "F3_prior_gate",
+  "evaluation_design": {
+    "n_groups": 30,
+    "n_instruments": 6,
+    "protocols": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "augmented": false,
+    "n_required": 24
+  },
+  "n_instruments": 6,
+  "n_groups": 30,
+  "n_runs": 840,
+  "n_metric_rows": 13440,
+  "n_prediction_rows": 67200,
+  "n_prior_runs": 96,
+  "development_used_for_selection": true,
+  "evaluation_used_for_selection": false,
+  "sealed_protocols_accessed": false,
+  "neural_network_trained": false,
+  "runtime_s": 354.20526610000525
+}

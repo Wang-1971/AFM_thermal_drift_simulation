@@ -1,0 +1,57 @@
+{
+  "scope": "Phase 1 baseline reproduction and repository audit. Synthetic model outputs only; no experimental validation.",
+  "phase1_reproduction": {
+    "fast_heating": {
+      "reference_metrics_file": "results\\fast_heating\\metrics.json",
+      "n_reference_scalar_metrics": 111,
+      "n_mismatched_metrics": 0,
+      "mismatches": {},
+      "max_abs_difference": 0.0
+    },
+    "slow_heating": {
+      "reference_metrics_file": "results\\slow_heating\\metrics.json",
+      "n_reference_scalar_metrics": 111,
+      "n_mismatched_metrics": 0,
+      "mismatches": {},
+      "max_abs_difference": 0.0
+    }
+  },
+  "all_reported_scalar_metrics_reproduced": true,
+  "max_abs_difference_by_protocol": {
+    "fast_heating": 0.0,
+    "slow_heating": 0.0
+  },
+  "added_phase2_modules": [
+    "state_space",
+    "experimental_data",
+    "observation_model",
+    "synthetic_benchmark",
+    "thermal_identification",
+    "coupling_identification",
+    "joint_calibration",
+    "identifiability",
+    "observability",
+    "uncertainty",
+    "experimental_design",
+    "phase2_evaluation",
+    "phase2_visualization",
+    "thermal_network"
+  ],
+  "phase1_preserved": {
+    "configs": true,
+    "results": true,
+    "notebook": true,
+    "tests": true,
+    "implementation": true
+  },
+  "existing_result_dirs": [
+    "comparison",
+    "fast_heating",
+    "figures",
+    "phase2",
+    "sensitivity",
+    "slow_heating",
+    "verification"
+  ],
+  "future_hidden_truth_policy": "The synthetic benchmark writes observations and ground truth to separate files. Calibration routines receive only ObservationDataset objects, not SyntheticRun.truth."
+}

@@ -1,0 +1,57 @@
+{
+  "phase": 2,
+  "created_utc": "2026-12-16T12:16:21.399886+00:00",
+  "python": "3.14.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.2",
+    "PyYAML": "6.0.4",
+    "pytest": "9.2.0"
+  },
+  "random_seeds": {
+    "benchmark": 202601,
+    "sensor_measurements": 2025,
+    "uncertainty": 202602
+  },
+  "protocol_splits": {
+    "calibration": [
+      "P1",
+      "P2",
+      "P3",
+      "P6"
+    ],
+    "validation": [
+      "P4"
+    ],
+    "test": [
+      "P5"
+    ]
+  },
+  "solver": "exact piecewise-linear state-space propagation for inverse modelling; Phase 1 solve_ivp baseline preserved",
+  "iterations": {
+    "thermal_identification": 200,
+    "varpro": 100,
+    "explicit_joint": 60
+  },
+  "stage_completed": [
+    "audit",
+    "benchmark",
+    "coupling_identification",
+    "experimental_design",
+    "figures",
+    "identifiability",
+    "joint_calibration",
+    "model_mismatch",
+    "model_validation",
+    "practical_identifiability",
+    "sensor_subset_analysis",
+    "state_space",
+    "thermal_identification",
+    "uncertainty"
+  ],
+  "software_project_root": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin",
+  "results_directory": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2"
+}

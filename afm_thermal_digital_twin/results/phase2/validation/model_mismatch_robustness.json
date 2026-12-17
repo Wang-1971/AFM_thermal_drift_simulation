@@ -1,0 +1,83 @@
+{
+  "rows": [
+    {
+      "category": "matched",
+      "fit_success": true,
+      "runtime_s": 5.06833120000374,
+      "tau_holder_rmse_vs_primary_s": 0.013932620144008895,
+      "B_rmse_vs_primary_nm_per_K": 1.8637773694727442,
+      "test_drift_rmse_x_nm": 0.007336747812569235,
+      "test_drift_rmse_y_nm": 0.018418497232099054,
+      "test_drift_rmse_z_nm": 0.0028028826889835556,
+      "test_image_rmse_vs_ground_truth_nm": 0.0008818358705469177,
+      "test_image_ssim_vs_ground_truth": 0.9999955195232292
+    },
+    {
+      "category": "mismatch_holder_coupling",
+      "fit_success": true,
+      "runtime_s": 5.018771799994283,
+      "tau_holder_rmse_vs_primary_s": 2.7590251286553342,
+      "B_rmse_vs_primary_nm_per_K": 20.41291383566668,
+      "test_drift_rmse_x_nm": 0.01812390676292326,
+      "test_drift_rmse_y_nm": 0.027519876979443997,
+      "test_drift_rmse_z_nm": 0.005288463215815605,
+      "test_image_rmse_vs_ground_truth_nm": 0.0005836972516573064,
+      "test_image_ssim_vs_ground_truth": 0.9999972939036046
+    },
+    {
+      "category": "mismatch_ambient_fluctuation",
+      "fit_success": true,
+      "runtime_s": 4.612858699998469,
+      "tau_holder_rmse_vs_primary_s": 0.01165961314783073,
+      "B_rmse_vs_primary_nm_per_K": 5.13721276648539,
+      "test_drift_rmse_x_nm": 0.1030125224908768,
+      "test_drift_rmse_y_nm": 0.11186426343357729,
+      "test_drift_rmse_z_nm": 0.008698986879990647,
+      "test_image_rmse_vs_ground_truth_nm": 0.012952087234706368,
+      "test_image_ssim_vs_ground_truth": 0.999348896098094
+    },
+    {
+      "category": "mismatch_extra_slow_mode",
+      "fit_success": true,
+      "runtime_s": 4.7624309999955585,
+      "tau_holder_rmse_vs_primary_s": 6.858647322545036,
+      "B_rmse_vs_primary_nm_per_K": 16.60497712084475,
+      "test_drift_rmse_x_nm": 0.016897352662935683,
+      "test_drift_rmse_y_nm": 0.02447725646948607,
+      "test_drift_rmse_z_nm": 0.008345337273910715,
+      "test_image_rmse_vs_ground_truth_nm": 0.0025545063420038304,
+      "test_image_ssim_vs_ground_truth": 0.9999670321110649
+    },
+    {
+      "category": "mismatch_temperature_dependent_coupling",
+      "fit_success": true,
+      "runtime_s": 9.83565059999819,
+      "tau_holder_rmse_vs_primary_s": 0.011311842161717885,
+      "B_rmse_vs_primary_nm_per_K": 20.804140175628763,
+      "test_drift_rmse_x_nm": 1.0989471227094558,
+      "test_drift_rmse_y_nm": 0.5542528310485915,
+      "test_drift_rmse_z_nm": 0.0778260758765142,
+      "test_image_rmse_vs_ground_truth_nm": 0.0359608044667089,
+      "test_image_ssim_vs_ground_truth": 0.998201471301954
+    },
+    {
+      "category": "mismatch_nonthermal_drift",
+      "fit_success": true,
+      "runtime_s": 5.74375969999528,
+      "tau_holder_rmse_vs_primary_s": 0.014428622587590962,
+      "B_rmse_vs_primary_nm_per_K": 1.571365881730652,
+      "test_drift_rmse_x_nm": 0.13113216542921713,
+      "test_drift_rmse_y_nm": 0.07830490242238428,
+      "test_drift_rmse_z_nm": 0.03506848813211681,
+      "test_image_rmse_vs_ground_truth_nm": 0.021552091378493163,
+      "test_image_ssim_vs_ground_truth": 0.9986986728033241
+    }
+  ],
+  "mechanisms": [
+    "holder_coupling",
+    "ambient_fluctuation",
+    "extra_slow_mode",
+    "temperature_dependent_coupling",
+    "nonthermal_drift"
+  ]
+}

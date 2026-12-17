@@ -1,0 +1,133 @@
+{
+  "package": "AFM_Digital_Twin_Demo",
+  "demo": "When_Heat_Bends_the_Image",
+  "source": "Phase 1 non-sealed forward model only",
+  "files": [
+    {
+      "path": "configs/fast_heating.yaml",
+      "size_bytes": 269,
+      "sha256": "6627762e6b2ea72870e41a7726a544de47fdc3f1d5640c6fc0bb590778ee51e2"
+    },
+    {
+      "path": "configs/instrument.yaml",
+      "size_bytes": 2124,
+      "sha256": "486e51127ede98ece63762e2e99f6e7ae0f00b68325023e60efe00401dcf7a4c"
+    },
+    {
+      "path": "configs/program_b_heating_rate_0p7.yaml",
+      "size_bytes": 555,
+      "sha256": "1cdf8b9d11b3a1f0403c2bb9dce4ebcbd8252526cc3150a6601773829fb15348"
+    },
+    {
+      "path": "configs/scan.yaml",
+      "size_bytes": 256,
+      "sha256": "0e0b5f68755d5777b4fd22a59c66892a1f4d64fc3bd291ddbbd9bac91490dc82"
+    },
+    {
+      "path": "outputs/00_hero.png",
+      "size_bytes": 737496,
+      "sha256": "c1ab87d5c94c5214f1216cf84d079d023461c76d6bd5d19b424b17f76f6bc561"
+    },
+    {
+      "path": "outputs/01_programs_thermal_sensors.png",
+      "size_bytes": 1238630,
+      "sha256": "7ec6476ebe7dbb1040c058382cb21afeb718bc5fc3c1440678f4da57f86bf061"
+    },
+    {
+      "path": "outputs/02_pixel_timing_decomposition.png",
+      "size_bytes": 433702,
+      "sha256": "00f1e0c5d1f3eee32da57e226ba5bf23ce15c99c16ebd36c7e2b8eb6e4a1d24d"
+    },
+    {
+      "path": "outputs/03_reference_A_B_images.png",
+      "size_bytes": 322799,
+      "sha256": "4765cdb9e4774f7c248b90c1814542c9518ae3e0abeaa25e087de290670fcdbd"
+    },
+    {
+      "path": "outputs/04_difference_maps.png",
+      "size_bytes": 216048,
+      "sha256": "7c6369d781e4da6213e79d1c42f0d4ad06b96ace34ad062d6451da871c8333d0"
+    },
+    {
+      "path": "outputs/a_b_metrics.csv",
+      "size_bytes": 472,
+      "sha256": "6bc9b7df61411fc78fd908f567b673ccc7e3859f6b7b9b89884c79a28d97d9d4"
+    },
+    {
+      "path": "APPENDIX.md",
+      "size_bytes": 1215,
+      "sha256": "1ad238937d01b093835824bd8684100d4803b7fd68676608b02d127698a309a7"
+    },
+    {
+      "path": "DEMO_TALK.md",
+      "size_bytes": 1299,
+      "sha256": "0800e016b446757c2cc139ddad5b619b941aca3b2cf99d2b9f0d1da2dfed1c34"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3099,
+      "sha256": "18de50c2044336de523b5cb6ed1e71e4b5623f85775b26eaafd52db2ecf4d585"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 123,
+      "sha256": "11494ccc711fc8510db7a1a803373d71496f95a61a63458838309d935361e8c2"
+    },
+    {
+      "path": "src/__init__.py",
+      "size_bytes": 121,
+      "sha256": "f5573afd93660cc798f2600a2abc1f0b77b6751948942574471f54dfbb18fc78"
+    },
+    {
+      "path": "src/configuration.py",
+      "size_bytes": 5173,
+      "sha256": "cd1411723dafa9e5b57712b1f28bc7b260fc777885469d2c044881c1514e61c9"
+    },
+    {
+      "path": "src/drift_model.py",
+      "size_bytes": 14429,
+      "sha256": "2808345e83868b2122e7d46ec838a4fa2e8e89ae85b2f5866da2db0a99f13f6b"
+    },
+    {
+      "path": "src/evaluation.py",
+      "size_bytes": 22192,
+      "sha256": "4ec21533fb578ea31ecd9a35fb77eba757b0c7b451189a958e9b5aac4dae4d4b"
+    },
+    {
+      "path": "src/pipeline.py",
+      "size_bytes": 9159,
+      "sha256": "552bb9808b348f0cc10ca153ea74a5d56e9f60ad1dd1286047294ccabdbc1d82"
+    },
+    {
+      "path": "src/raster_scan.py",
+      "size_bytes": 16222,
+      "sha256": "4ab622d2d771d1b8276870cac996af85f9bab92caba13f04991aadfeda89990f"
+    },
+    {
+      "path": "src/reference_surface.py",
+      "size_bytes": 24596,
+      "sha256": "ac564701bc361269493fa44a6baa82c72a0cb3ab99eba5bb47807da13a2c3977"
+    },
+    {
+      "path": "src/temperature_program.py",
+      "size_bytes": 14078,
+      "sha256": "ac137a9c08806d21c0adc598ba656b671c1638b7dd7edf6c2fc5de8d903d824e"
+    },
+    {
+      "path": "src/thermal_model.py",
+      "size_bytes": 25321,
+      "sha256": "4517fd4390f410836b1c4a5e54ba3ec731fb21391c46cb012ccd11e654cc6c78"
+    },
+    {
+      "path": "src/virtual_sensors.py",
+      "size_bytes": 11483,
+      "sha256": "b7c1f43c4e2b482c41e0d323820054a3bc24ff0f3c4afd9046fc61d444c1be81"
+    },
+    {
+      "path": "When_Heat_Bends_the_Image.ipynb",
+      "size_bytes": 2107520,
+      "sha256": "557dfa50f1bf4101c1c742c117035af4bbb4f87f6004477e47f86c376cb56d16"
+    }
+  ],
+  "note": "No sealed protocol, Phase 3B/3C, Phase 4 correction, neural network, tuning, or hardware control."
+}

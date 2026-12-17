@@ -1,0 +1,125 @@
+instrument:
+  thermal:
+    tau_holder_s:
+    - 35.0
+    - 70.0
+    - 100.0
+    - 150.0
+    tau_frame_s: 420.0
+    tau_scanner_s: 210.0
+    frame_gain: 0.45
+    scanner_gain: 0.75
+    ambient_temperature_C: 25.0
+  thermo_mechanical:
+    coupling_matrix_nm_per_K:
+    - - 9.0
+      - 18.0
+      - 2.0
+      - -13.0
+      - -4.0
+    - - -5.0
+      - -2.0
+      - 14.0
+      - 8.0
+      - 3.0
+    - - 0.75
+      - 0.08
+      - 0.1
+      - -0.45
+      - -0.8
+  sensors:
+    enabled:
+    - true
+    - true
+    - true
+    - true
+    bias_C:
+    - 0.0
+    - 0.0
+    - 0.0
+    - 0.0
+    noise_std_C: 0.035
+    sampling_rate_hz: 1.0
+    random_seed: 2025
+  reference_surface:
+    name: synthetic_nanoscale_surface
+    fov_width_nm: 1000.0
+    fov_height_nm: 1000.0
+    margin_x_nm: 250.0
+    margin_y_nm: 250.0
+    grid_resolution_x: 1201
+    grid_resolution_y: 1201
+    background_height_nm: 0.0
+    isolated_particles:
+    - label: particle_A
+      x_nm: 240.0
+      y_nm: 280.0
+      sigma_nm: 34.0
+      height_nm: 9.0
+    - label: particle_B
+      x_nm: 760.0
+      y_nm: 290.0
+      sigma_nm: 40.0
+      height_nm: 6.5
+    - label: particle_C
+      x_nm: 660.0
+      y_nm: 760.0
+      sigma_nm: 38.0
+      height_nm: 8.0
+    - label: particle_D
+      x_nm: 310.0
+      y_nm: 740.0
+      sigma_nm: 30.0
+      height_nm: 5.5
+    - label: particle_E
+      x_nm: 500.0
+      y_nm: 500.0
+      sigma_nm: 24.0
+      height_nm: 7.0
+    particle_array:
+      x_start_nm: 470.0
+      y_start_nm: 110.0
+      nx: 3
+      ny: 3
+      spacing_x_nm: 80.0
+      spacing_y_nm: 80.0
+      sigma_nm: 15.0
+      height_nm: 5.0
+    calibration_line:
+      x_start_nm: 120.0
+      y_start_nm: 900.0
+      x_end_nm: 480.0
+      y_end_nm: 900.0
+      width_sigma_nm: 10.0
+      height_nm: 6.0
+    texture:
+      amplitude_nm: 0.35
+      wavelength_x_nm: 55.0
+      wavelength_y_nm: 70.0
+      phase_x_rad: 0.0
+      phase_y_rad: 0.0
+temperature_program:
+  name: fast_heating
+  initial_temperature_C: 25.0
+  target_temperature_C: 45.0
+  heating_duration_s: 180.0
+  holding_duration_s: 480.0
+  cooling_duration_s: 300.0
+  recovery_duration_s: 900.0
+  output_interval_s: 1.0
+scan:
+  n_x: 192
+  n_y: 192
+  frame_time_s: 240.0
+  trace_fraction: 0.8
+  retrace_fraction: 0.2
+  fast_axis: x
+  slow_axis: y
+  start_at: holding_start
+  start_offset_s: 0.0
+  drift_reference: scan_start
+  bidirectional: false
+  line_time_s: 1.25
+  trace_time_per_line_s: 1.0
+  retrace_time_per_line_s: 0.25
+  pixel_dwell_time_s: 0.005208333333333333

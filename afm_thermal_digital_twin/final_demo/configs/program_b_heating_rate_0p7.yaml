@@ -1,0 +1,13 @@
+# Experiment B: public synthetic heating-rate-only control.
+# Same start/target temperatures, hold/cool/recovery durations, instrument,
+# raster, relative scan start, and sensor noise settings as A.  Only the
+# heating duration is changed: 180 s -> 257 s, so the heating rate is 0.7004
+# times A (the nearest 1 s grid point to the requested 0.7x).
+name: heating_rate_0p7x
+initial_temperature_C: 25.0
+target_temperature_C: 45.0
+heating_duration_s: 257.0
+holding_duration_s: 480.0
+cooling_duration_s: 300.0
+recovery_duration_s: 900.0
+output_interval_s: 1.0

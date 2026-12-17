@@ -1,0 +1,92 @@
+{
+  "max_speed_nm_s": 0.30662229304284877,
+  "time_of_max_speed_s": 1289.0,
+  "initial_speed_nm_s": 0.0,
+  "final_speed_nm_s": 0.03410734646610077,
+  "axes": {
+    "x": {
+      "max_displacement_nm": 60.64126122112924,
+      "time_of_max_displacement_s": 663.0,
+      "min_displacement_nm": -59.85079640661749,
+      "time_of_min_displacement_s": 1505.0,
+      "max_abs_velocity_nm_s": 0.3039558604769927,
+      "velocity_sign_reversals": [
+        {
+          "time_s": 662.8736470393504,
+          "displacement_nm": 60.64125090700702,
+          "from": "positive",
+          "to": "negative"
+        },
+        {
+          "time_s": 1504.5824287424916,
+          "displacement_nm": -59.85077328242793,
+          "from": "negative",
+          "to": "positive"
+        }
+      ],
+      "number_of_velocity_sign_reversals": 2
+    },
+    "y": {
+      "max_displacement_nm": 25.16666817340643,
+      "time_of_max_displacement_s": 1645.0,
+      "min_displacement_nm": -11.08437478426952,
+      "time_of_min_displacement_s": 1247.0,
+      "max_abs_velocity_nm_s": 0.22211091975075134,
+      "velocity_sign_reversals": [
+        {
+          "time_s": 197.10664543557158,
+          "displacement_nm": 8.633714602033246,
+          "from": "positive",
+          "to": "negative"
+        },
+        {
+          "time_s": 789.1217106522137,
+          "displacement_nm": -7.884911334397477,
+          "from": "negative",
+          "to": "positive"
+        },
+        {
+          "time_s": 1084.5459878857891,
+          "displacement_nm": 0.6955579723781962,
+          "from": "positive",
+          "to": "negative"
+        },
+        {
+          "time_s": 1247.105995300052,
+          "displacement_nm": -11.08436891525692,
+          "from": "negative",
+          "to": "positive"
+        },
+        {
+          "time_s": 1645.3096833035388,
+          "displacement_nm": 25.1666571198367,
+          "from": "positive",
+          "to": "negative"
+        }
+      ],
+      "number_of_velocity_sign_reversals": 5
+    },
+    "z": {
+      "max_displacement_nm": 4.965521214791403,
+      "time_of_max_displacement_s": 606.0,
+      "min_displacement_nm": -7.541821305400859,
+      "time_of_min_displacement_s": 1413.0,
+      "max_abs_velocity_nm_s": 0.031634505473408535,
+      "velocity_sign_reversals": [
+        {
+          "time_s": 606.0513839745057,
+          "displacement_nm": 4.965520613377593,
+          "from": "positive",
+          "to": "negative"
+        },
+        {
+          "time_s": 1412.747060781554,
+          "displacement_nm": -7.541813164907135,
+          "from": "negative",
+          "to": "positive"
+        }
+      ],
+      "number_of_velocity_sign_reversals": 2
+    }
+  }
+}

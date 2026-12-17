@@ -1,0 +1,16 @@
+{
+  "phase": "3A.2",
+  "mode": "evaluation",
+  "status": "independent_evaluation_completed",
+  "selected_rule": "A1_frozen",
+  "n_instruments": 6,
+  "n_groups": 30,
+  "n_runs": 840,
+  "n_metric_rows": 11760,
+  "n_prediction_rows": 58800,
+  "n_prior_runs": 96,
+  "development_groups_not_used_for_selection": true,
+  "sealed_protocols_accessed": false,
+  "neural_network_trained": false,
+  "runtime_s": 643.5962850999931
+}

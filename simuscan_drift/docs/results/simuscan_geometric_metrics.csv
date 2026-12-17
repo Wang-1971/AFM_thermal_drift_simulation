@@ -1,0 +1,9 @@
+weight,subset,mAP50-95 (B),mAP50-95 (M),mAP50 (B),mAP50 (M),Precision (M),Recall (M)
+base,test_clean,0.750770918820965,,1.0,,,
+base,test_drift_medium,0.7432599041164425,,1.0,,,
+base,test_drift_mild,0.7681339010682995,,1.0,,,
+base,test_drift_severe,0.7467652845290027,,0.9632258592238534,,,
+tuned,test_clean,0.8582271701088718,,1.0,,,
+tuned,test_drift_medium,0.8193652437916528,,1.0,,,
+tuned,test_drift_mild,0.8656634274261371,,1.0,,,
+tuned,test_drift_severe,0.8285317890102946,,0.9900990099009901,,,

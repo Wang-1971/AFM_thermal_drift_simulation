@@ -1,0 +1,35 @@
+{
+  "phase": "3A.2",
+  "status": "application_metrics_completed",
+  "selected_groups": [
+    "a2_evaluation|G000|I0|P1",
+    "a2_evaluation|G006|EVA_V1|P2",
+    "a2_evaluation|G012|EVA_V2|P3",
+    "a2_evaluation|G018|EVA_V3|P4"
+  ],
+  "methods": [
+    "F0_nominal",
+    "F1_prior",
+    "F2_online_nominal",
+    "F3_online_prior"
+  ],
+  "fovs_nm": [
+    100.0,
+    250.0,
+    500.0,
+    1000.0
+  ],
+  "feature_variants": [
+    "nominal",
+    "small",
+    "large"
+  ],
+  "n_image_rows": 384,
+  "mean_image_rmse_nm": 0.23848446295465844,
+  "mean_z_rmse_m3_fallback_nm": 0.17837659886943383,
+  "mean_feature_localization_proxy_nm": 0.6493325127328358,
+  "note": "Pixel-equivalent lateral displacement is a conversion using FOV/n_x; it is not an image-registration accuracy claim. Image predictions use the declared M3 Z fallback because Z is never observed. Feature localization is a displacement proxy at reference feature centers.",
+  "sealed_protocols_accessed": false,
+  "neural_network_trained": false,
+  "runtime_s": 98.5670509999909
+}

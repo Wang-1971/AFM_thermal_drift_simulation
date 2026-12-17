@@ -1,0 +1,67 @@
+# Phase 3A.3 new evaluation temperature-program implementations.
+# These are non-sealed synthetic programs.  They are not used for development
+# and are not the Phase 3C sealed confirmation protocols.
+
+protocols:
+  E1:
+    kind: four_stage
+    initial_temperature_C: 25.0
+    target_temperature_C: 43.0
+    heating_duration_s: 240.0
+    holding_duration_s: 540.0
+    cooling_duration_s: 240.0
+    recovery_duration_s: 900.0
+    output_interval_s: 1.0
+  E2:
+    kind: four_stage
+    initial_temperature_C: 25.0
+    target_temperature_C: 47.0
+    heating_duration_s: 420.0
+    holding_duration_s: 600.0
+    cooling_duration_s: 360.0
+    recovery_duration_s: 900.0
+    output_interval_s: 1.0
+  E3:
+    kind: four_stage
+    initial_temperature_C: 25.0
+    target_temperature_C: 41.0
+    heating_duration_s: 150.0
+    holding_duration_s: 660.0
+    cooling_duration_s: 240.0
+    recovery_duration_s: 900.0
+    output_interval_s: 1.0
+  E4:
+    kind: four_stage
+    initial_temperature_C: 25.0
+    target_temperature_C: 51.0
+    heating_duration_s: 360.0
+    holding_duration_s: 780.0
+    cooling_duration_s: 360.0
+    recovery_duration_s: 900.0
+    output_interval_s: 1.0
+  E5:
+    kind: multi_step
+    initial_temperature_C: 25.0
+    segments:
+      - [heating, 120.0, 34.0]
+      - [holding, 150.0, 34.0]
+      - [heating, 150.0, 48.0]
+      - [holding, 210.0, 48.0]
+      - [cooling, 180.0, 38.0]
+      - [holding, 90.0, 38.0]
+      - [cooling, 240.0, 26.0]
+      - [recovery, 600.0, 25.0]
+    output_interval_s: 1.0
+  E6:
+    kind: multi_step
+    initial_temperature_C: 25.0
+    segments:
+      - [heating, 180.0, 36.0]
+      - [holding, 240.0, 36.0]
+      - [heating, 240.0, 46.0]
+      - [holding, 180.0, 46.0]
+      - [cooling, 180.0, 38.0]
+      - [holding, 120.0, 38.0]
+      - [cooling, 240.0, 26.0]
+      - [recovery, 600.0, 25.0]
+    output_interval_s: 1.0

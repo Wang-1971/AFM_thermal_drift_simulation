@@ -1,0 +1,662 @@
+{
+  "1_holder_sensor": {
+    "label": "1_holder_sensor",
+    "kind": "phase1_baseline",
+    "sensor_indices": [
+      0
+    ],
+    "drift_axes": [],
+    "state_scales": [
+      19.999995721980305,
+      19.99244372440082,
+      19.924100802247267,
+      19.536176696614838,
+      6.592689524184081,
+      13.522278976586634
+    ],
+    "output_names": [
+      "temperature_sensor_1"
+    ],
+    "rank": 1,
+    "singular_values": [
+      571.6618281959753,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gramian": [
+      [
+        5715838.092101236,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "gramian_eigenvalues": [
+      5715838.092101236,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "condition_number": null,
+    "effective_observable_dimension": 1,
+    "noise_amplification": 0.00041827320179677524,
+    "hidden_column_norm": 0.0,
+    "metadata": {
+      "horizon_s": 2400.0,
+      "temperature_noise_std_C": 0.035,
+      "drift_noise_std_nm": [
+        0.75,
+        0.75,
+        0.2
+      ],
+      "state_scaling": "per-state maximum absolute excursion over the reference protocol",
+      "output_scaling": "rows divided by nominal measurement standard deviation",
+      "rank_tolerance": 3.4299709691758523e-06,
+      "finite_horizon_gramian": "trapezoidal integral of exp(A^T t) C^T C exp(A t) using exact discrete transition matrices; max step 1 s by default",
+      "note": "Rank and Gramian diagnostics are local/linear. Hidden states can be computed by a forward model with known parameters; that is not output-based state reconstruction."
+    }
+  },
+  "2_holder_sensors": {
+    "label": "2_holder_sensors",
+    "kind": "phase1_baseline",
+    "sensor_indices": [
+      0,
+      1
+    ],
+    "drift_axes": [],
+    "state_scales": [
+      19.999995721980305,
+      19.99244372440082,
+      19.924100802247267,
+      19.536176696614838,
+      6.592689524184081,
+      13.522278976586634
+    ],
+    "output_names": [
+      "temperature_sensor_1",
+      "temperature_sensor_2"
+    ],
+    "rank": 2,
+    "singular_values": [
+      571.6618281959753,
+      571.2709737709647,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gramian": [
+      [
+        5715838.092101236,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        11420714.172295604,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "gramian_eigenvalues": [
+      11420714.172295604,
+      5715838.092101236,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "condition_number": null,
+    "effective_observable_dimension": 2,
+    "noise_amplification": 0.00041827320179677524,
+    "hidden_column_norm": 0.0,
+    "metadata": {
+      "horizon_s": 2400.0,
+      "temperature_noise_std_C": 0.035,
+      "drift_noise_std_nm": [
+        0.75,
+        0.75,
+        0.2
+      ],
+      "state_scaling": "per-state maximum absolute excursion over the reference protocol",
+      "output_scaling": "rows divided by nominal measurement standard deviation",
+      "rank_tolerance": 6.859941938351705e-06,
+      "finite_horizon_gramian": "trapezoidal integral of exp(A^T t) C^T C exp(A t) using exact discrete transition matrices; max step 1 s by default",
+      "note": "Rank and Gramian diagnostics are local/linear. Hidden states can be computed by a forward model with known parameters; that is not output-based state reconstruction."
+    }
+  },
+  "3_holder_sensors": {
+    "label": "3_holder_sensors",
+    "kind": "phase1_baseline",
+    "sensor_indices": [
+      0,
+      1,
+      2
+    ],
+    "drift_axes": [],
+    "state_scales": [
+      19.999995721980305,
+      19.99244372440082,
+      19.924100802247267,
+      19.536176696614838,
+      6.592689524184081,
+      13.522278976586634
+    ],
+    "output_names": [
+      "temperature_sensor_1",
+      "temperature_sensor_2",
+      "temperature_sensor_3"
+    ],
+    "rank": 3,
+    "singular_values": [
+      571.6618281959753,
+      571.2709737709647,
+      569.2884880573995,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gramian": [
+      [
+        5715838.092101236,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        11420714.172295604,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        16203388.776176415,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "gramian_eigenvalues": [
+      16203388.776176415,
+      11420714.172295604,
+      5715838.092101236,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "condition_number": null,
+    "effective_observable_dimension": 3,
+    "noise_amplification": 0.00041827320179677524,
+    "hidden_column_norm": 0.0,
+    "metadata": {
+      "horizon_s": 2400.0,
+      "temperature_noise_std_C": 0.035,
+      "drift_noise_std_nm": [
+        0.75,
+        0.75,
+        0.2
+      ],
+      "state_scaling": "per-state maximum absolute excursion over the reference protocol",
+      "output_scaling": "rows divided by nominal measurement standard deviation",
+      "rank_tolerance": 1.0289912907527557e-05,
+      "finite_horizon_gramian": "trapezoidal integral of exp(A^T t) C^T C exp(A t) using exact discrete transition matrices; max step 1 s by default",
+      "note": "Rank and Gramian diagnostics are local/linear. Hidden states can be computed by a forward model with known parameters; that is not output-based state reconstruction."
+    }
+  },
+  "4_holder_sensors": {
+    "label": "4_holder_sensors",
+    "kind": "phase1_baseline",
+    "sensor_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "drift_axes": [],
+    "state_scales": [
+      19.999995721980305,
+      19.99244372440082,
+      19.924100802247267,
+      19.536176696614838,
+      6.592689524184081,
+      13.522278976586634
+    ],
+    "output_names": [
+      "temperature_sensor_1",
+      "temperature_sensor_2",
+      "temperature_sensor_3",
+      "temperature_sensor_4"
+    ],
+    "rank": 4,
+    "singular_values": [
+      571.6618281959753,
+      571.2709737709647,
+      569.2884880573995,
+      558.1888813813296,
+      0.0,
+      0.0
+    ],
+    "gramian": [
+      [
+        5715838.092101236,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        11420714.172295604,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        16203388.776176415,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        23367419.642413013,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "gramian_eigenvalues": [
+      23367419.642413013,
+      16203388.776176415,
+      11420714.172295604,
+      5715838.092101236,
+      0.0,
+      0.0
+    ],
+    "condition_number": null,
+    "effective_observable_dimension": 4,
+    "noise_amplification": 0.00041827320179677524,
+    "hidden_column_norm": 0.0,
+    "metadata": {
+      "horizon_s": 2400.0,
+      "temperature_noise_std_C": 0.035,
+      "drift_noise_std_nm": [
+        0.75,
+        0.75,
+        0.2
+      ],
+      "state_scaling": "per-state maximum absolute excursion over the reference protocol",
+      "output_scaling": "rows divided by nominal measurement standard deviation",
+      "rank_tolerance": 1.371988387670341e-05,
+      "finite_horizon_gramian": "trapezoidal integral of exp(A^T t) C^T C exp(A t) using exact discrete transition matrices; max step 1 s by default",
+      "note": "Rank and Gramian diagnostics are local/linear. Hidden states can be computed by a forward model with known parameters; that is not output-based state reconstruction."
+    }
+  },
+  "4_holder_sensors_plus_XY": {
+    "label": "4_holder_sensors_plus_XY",
+    "kind": "phase1_baseline",
+    "sensor_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "drift_axes": [
+      "x",
+      "y"
+    ],
+    "state_scales": [
+      19.999995721980305,
+      19.99244372440082,
+      19.924100802247267,
+      19.536176696614838,
+      6.592689524184081,
+      13.522278976586634
+    ],
+    "output_names": [
+      "temperature_sensor_1",
+      "temperature_sensor_2",
+      "temperature_sensor_3",
+      "temperature_sensor_4",
+      "drift_x",
+      "drift_y"
+    ],
+    "rank": 6,
+    "singular_values": [
+      758.5207778604967,
+      682.2388577027779,
+      570.3217732294639,
+      566.7658422939757,
+      122.87382575565324,
+      5.604889892088039
+    ],
+    "gramian": [
+      [
+        6759435.257062268,
+        -642625.266153886,
+        9534.602233449856,
+        -2547045.245876538,
+        1146315.964451826,
+        698797.1284723685
+      ],
+      [
+        -642625.266153886,
+        15566444.233893866,
+        -3792538.4671271727,
+        2260985.34508551,
+        -1386886.2360506402,
+        -745793.0247026739
+      ],
+      [
+        9534.602233449856,
+        -3792538.4671271727,
+        20339066.5731806,
+        -851943.5372484996,
+        1232687.7771833232,
+        468648.38512932556
+      ],
+      [
+        -2547045.245876538,
+        2260985.34508551,
+        -851943.5372484996,
+        32006447.255392715,
+        -4672875.873973121,
+        -2611792.377135802
+      ],
+      [
+        1146315.964451826,
+        -1386886.2360506402,
+        1232687.7771833232,
+        -4672875.873973121,
+        3780715.794155892,
+        1686294.592033774
+      ],
+      [
+        698797.1284723685,
+        -745793.0247026739,
+        468648.38512932556,
+        -2611792.377135802,
+        1686294.592033774,
+        853315.9170592106
+      ]
+    ],
+    "gramian_eigenvalues": [
+      33865574.91786666,
+      22143983.124292936,
+      13366502.248742811,
+      6649221.980568027,
+      3207782.9263134864,
+      72359.83296064864
+    ],
+    "condition_number": 135.33196770399323,
+    "effective_observable_dimension": 6,
+    "noise_amplification": 0.00371750209704626,
+    "hidden_column_norm": 161.6496631083502,
+    "metadata": {
+      "horizon_s": 2400.0,
+      "temperature_noise_std_C": 0.035,
+      "drift_noise_std_nm": [
+        0.75,
+        0.75,
+        0.2
+      ],
+      "state_scaling": "per-state maximum absolute excursion over the reference protocol",
+      "output_scaling": "rows divided by nominal measurement standard deviation",
+      "rank_tolerance": 2.7306748002977882e-05,
+      "finite_horizon_gramian": "trapezoidal integral of exp(A^T t) C^T C exp(A t) using exact discrete transition matrices; max step 1 s by default",
+      "note": "Rank and Gramian diagnostics are local/linear. Hidden states can be computed by a forward model with known parameters; that is not output-based state reconstruction."
+    }
+  },
+  "4_holder_sensors_plus_XYZ": {
+    "label": "4_holder_sensors_plus_XYZ",
+    "kind": "phase1_baseline",
+    "sensor_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "drift_axes": [
+      "x",
+      "y",
+      "z"
+    ],
+    "state_scales": [
+      19.999995721980305,
+      19.99244372440082,
+      19.924100802247267,
+      19.536176696614838,
+      6.592689524184081,
+      13.522278976586634
+    ],
+    "output_names": [
+      "temperature_sensor_1",
+      "temperature_sensor_2",
+      "temperature_sensor_3",
+      "temperature_sensor_4",
+      "drift_x",
+      "drift_y",
+      "drift_z"
+    ],
+    "rank": 6,
+    "singular_values": [
+      758.8461730769468,
+      682.2462078097406,
+      571.2663192363709,
+      566.922933929421,
+      129.78917036809798,
+      34.99963431951471
+    ],
+    "gramian": [
+      [
+        6765372.902204182,
+        -632313.5077254273,
+        13851.28892804152,
+        -2539707.8482753644,
+        1142855.5925521299,
+        681654.2997950881
+      ],
+      [
+        -632313.5077254273,
+        15587739.43269293,
+        -3784749.533073092,
+        2277366.3709404413,
+        -1400426.7147625694,
+        -798487.4013003387
+      ],
+      [
+        13851.28892804152,
+        -3784749.533073092,
+        20343782.58073804,
+        -845370.0074403095,
+        1236007.026169718,
+        466594.12814112706
+      ],
+      [
+        -2539707.8482753644,
+        2277366.3709404413,
+        -845370.0074403095,
+        32020339.788088966,
+        -4681233.966979782,
+        -2651378.40620848
+      ],
+      [
+        1142855.5925521299,
+        -1400426.7147625694,
+        1236007.026169718,
+        -4681233.966979782,
+        3826922.570811274,
+        1798621.781141287
+      ],
+      [
+        681654.2997950881,
+        -798487.4013003387,
+        466594.12814112706,
+        -2651378.40620848,
+        1798621.781141287,
+        1160509.647200524
+      ]
+    ],
+    "gramian_eigenvalues": [
+      33899828.15688017,
+      22146948.42991491,
+      13388442.564121611,
+      6661005.990480238,
+      3359006.73511456,
+      249435.04522446712
+    ],
+    "condition_number": 21.68154575986063,
+    "effective_observable_dimension": 6,
+    "noise_amplification": 0.002002263656415956,
+    "hidden_column_norm": 171.10332515858832,
+    "metadata": {
+      "horizon_s": 2400.0,
+      "temperature_noise_std_C": 0.035,
+      "drift_noise_std_nm": [
+        0.75,
+        0.75,
+        0.2
+      ],
+      "state_scaling": "per-state maximum absolute excursion over the reference protocol",
+      "output_scaling": "rows divided by nominal measurement standard deviation",
+      "rank_tolerance": 3.187153926923177e-05,
+      "finite_horizon_gramian": "trapezoidal integral of exp(A^T t) C^T C exp(A t) using exact discrete transition matrices; max step 1 s by default",
+      "note": "Rank and Gramian diagnostics are local/linear. Hidden states can be computed by a forward model with known parameters; that is not output-based state reconstruction."
+    }
+  }
+}

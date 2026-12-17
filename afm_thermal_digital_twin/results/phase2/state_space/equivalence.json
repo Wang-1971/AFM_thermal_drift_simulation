@@ -1,0 +1,51 @@
+{
+  "equivalence": {
+    "fast_heating": {
+      "n_samples": 1861,
+      "max_abs_temperature_difference_C": 8.048473532085154e-08,
+      "max_abs_feature_difference_K": 4.194301972404446e-08,
+      "max_abs_rate_difference_C_per_s": 2.299563834490259e-09,
+      "baseline_solver": "solve_ivp",
+      "state_space_solver": "exact_piecewise_linear",
+      "absolute_tolerance_C": 1e-08,
+      "rtol": 1e-08,
+      "atol": 1e-10
+    },
+    "slow_heating": {
+      "n_samples": 2281,
+      "max_abs_temperature_difference_C": 4.8911097394466196e-08,
+      "max_abs_feature_difference_K": 2.5481352139422597e-08,
+      "max_abs_rate_difference_C_per_s": 1.397459929025624e-09,
+      "baseline_solver": "solve_ivp",
+      "state_space_solver": "exact_piecewise_linear",
+      "absolute_tolerance_C": 1e-08,
+      "rtol": 1e-08,
+      "atol": 1e-10
+    }
+  },
+  "definition": "x=[delta_T_holder1..4, delta_T_frame, delta_T_scanner]; dx/dt=Ax+Gu, u=T_stage-T_ambient; y_T=T_ambient+C_T x+b_T+eps; theta=Mx; d=B theta; y_d=S_d d+b_d+eps. The explicit T_ambient term preserves the Phase 1 absolute-temperature sensor convention; it can be absorbed into b_T, which is the formal affine-offset convention.",
+  "phase1_convention_difference": "The Phase 1 virtual sensors measure absolute holder temperature, not temperature excursion. The formal brief writes y_T=C_Tx+b_T+eps with x a temperature excursion; this audit keeps the verified Phase 1 convention by adding the known ambient offset explicitly.",
+  "units": {
+    "thermal_state": "K or degrees C (temperature excursion)",
+    "stage_input": "K or degrees C",
+    "time": "s",
+    "thermal_time_constants": "s",
+    "gains": "dimensionless",
+    "M": "dimensionless mapping to K features",
+    "B": "nm/K",
+    "drift": "nm"
+  },
+  "initial_conditions": "x(0)=0 for the documented ambient initialization",
+  "coordinate_conventions": {
+    "x": "east / nominal fast axis, positive tip-relative sample displacement",
+    "y": "north / nominal slow axis",
+    "z": "apparent-height channel in nm; positive d_z adds apparent height"
+  },
+  "assumptions": [
+    "linear lumped reduced-order thermal model",
+    "constant ambient temperature",
+    "temperature-independent coupling for the baseline six-state model",
+    "hidden frame/scanner states driven by holder mean with no feedback in baseline",
+    "dissipative hidden states with gains in [0,1]"
+  ]
+}

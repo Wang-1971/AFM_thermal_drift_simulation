@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>When Heat Bends the Image — AFM Thermal Digital Twin</title>
+  <meta name="description" content="A synthetic A/B digital-twin study of thermal drift in atomic force microscopy. Slower heating cuts full-hold lateral drift by 20.7%, yet scan-window image-height RMSE rises by 10.2%.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#061a20">
+  <link rel="canonical" href="https://wang-1971.github.io/AFM_thermal_drift_simulation/">
+  <meta property="og:title" content="When Heat Bends the Image — AFM Thermal Digital Twin">
+  <meta property="og:description" content="A controlled synthetic A/B shows why a flat stage set-point is not a flat instrument. Interactive AFM comparison, frozen evidence and reproducibility details.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://wang-1971.github.io/AFM_thermal_drift_simulation/">
+  <meta property="og:image" content="https://wang-1971.github.io/AFM_thermal_drift_simulation/assets/img/social-card.png">
+  <meta property="og:image:alt" content="Dark title card: When heat bends the image, with a split reference and Program A AFM height map and the result −20.7% hold drift, +10.2% image RMSE.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://wang-1971.github.io/AFM_thermal_drift_simulation/assets/img/social-card.png">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/img/comparison/reference.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/img/comparison/a.webp" type="image/webp">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/js/site-data.js"></script>
+  <script defer src="assets/js/site.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the main content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="AFM Thermal Digital Twin — back to top">
+        <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="1" y="1" width="46" height="46" rx="13" fill="#0b2f36" stroke="rgba(251,247,236,.18)"/>
+          <path d="M9 31c5.5 0 6.5-17 12-17s5.8 17 11.5 17 6-17 12-17" fill="none" stroke="#fbf7ec" stroke-width="2.1" stroke-linecap="round"/>
+          <path d="M9 37c5 0 6-10 11-10s5.4 10 10.5 10 5.4-10 10.5-10" fill="none" stroke="#63d5c5" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+          <path d="M31 7v10l-2.2 3.6" fill="none" stroke="#f1b35d" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="28.8" cy="22.2" r="2" fill="#f1b35d"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">AFM Thermal</span>
+          <span class="brand__sub">Digital Twin</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#puzzle">The puzzle</a></li>
+          <li><a href="#clock">Scan clock</a></li>
+          <li><a href="#result">The result</a></li>
+          <li><a href="#evidence">Evidence</a></li>
+          <li><a href="#reproduce">Reproduce</a></li>
+          <li><a href="multiframe.html">Multi-frame</a></li>
+          <li><a href="simuscan.html">SimuScan</a></li>
+        </ul>
+        <a class="nav-download" href="assets/downloads/AFM_Digital_Twin_Demo_Final.zip" download>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download package
+        </a>
+      </nav>
+
+      <a class="header-download" href="assets/downloads/AFM_Digital_Twin_Demo_Final.zip" download>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Package</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+        <span class="sr-only">Open navigation</span>
+        <svg class="nav-toggle__open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <svg class="nav-toggle__close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="noscript">Interactive controls need JavaScript. The source figures, A/B table and frozen package remain available below.</div>
+  </noscript>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <span class="hero__ghost" aria-hidden="true">45°C</span>
+      <div class="container hero__inner">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Microscopy Hackathon · Digital Twin</p>
+            <h1 class="hero__title" id="hero-title"><span>When heat</span> <span><em>bends</em> the image.</span></h1>
+            <p class="hero__deck">A digital twin of thermal drift in atomic force microscopy.</p>
+            <p class="hero__lede">The stage reaches 45&nbsp;°C. The image keeps moving. In a controlled synthetic A/B, slower heating reduced full-hold lateral drift — while scan-window image error rose.</p>
+
+            <p class="hero__compare-label">Controlled A/B · B relative to A</p>
+            <div class="hero__results">
+              <div class="hero__result">
+                <span class="hero__delta hero__delta--down">−20.7%</span>
+                <span class="hero__result-label">Full-hold lateral drift</span>
+                <span class="hero__pair">A 36.06 → B 28.59 nm</span>
+              </div>
+              <div class="hero__result">
+                <span class="hero__delta hero__delta--up">+10.2%</span>
+                <span class="hero__result-label">Scan-window height RMSE</span>
+                <span class="hero__pair">A 1.3969 → B 1.5395 nm</span>
+              </div>
+            </div>
+
+            <div class="hero__actions">
+              <a class="btn btn--light" href="#result">Explore the result
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+              <a class="btn btn--outline" href="assets/downloads/AFM_Digital_Twin_Demo_Final.zip" download>Download the evidence</a>
+            </div>
+            <p class="hero__fineprint">Synthetic forward model. No real-instrument validation is claimed.</p>
+          </div>
+
+          <div class="hero__stage">
+            <div class="viewer" data-viewer data-mode="height" data-protocol="A" role="group" aria-label="Interactive AFM height-map comparison">
+              <div class="viewer__topbar">
+                <div class="segmented" role="group" aria-label="Map view">
+                  <button type="button" data-viewer-mode="height" aria-pressed="true">Height maps</button>
+                  <button type="button" data-viewer-mode="difference" aria-pressed="false">Differences</button>
+                </div>
+                <div class="segmented segmented--protocols" data-protocol-group role="group" aria-label="Heating protocol">
+                  <button type="button" data-viewer-protocol="A" aria-pressed="true" title="Program A: 180 s ramp">A <span class="segmented__note">180 s</span></button>
+                  <button type="button" data-viewer-protocol="B" aria-pressed="false" title="Program B: 257 s ramp">B <span class="segmented__note">257 s</span></button>
+                </div>
+                <span class="viewer__scale-note" data-viewer-scale-note hidden>Zero-centred difference scale</span>
+              </div>
+
+              <div class="viewer__map" data-compare style="--reveal: 52%;">
+                <img class="map-layer" data-map-base src="assets/img/comparison/reference.webp" width="983" height="983" alt="Reference AFM height map of a synthetic 1 by 1 micrometre surface." decoding="async">
+                <img class="map-layer map-layer--overlay" data-map-overlay src="assets/img/comparison/a.webp" width="983" height="983" alt="Program A distorted AFM height map of the same surface." decoding="async">
+                <span class="map-tag map-tag--left" data-map-label-left>Reference</span>
+                <span class="map-tag map-tag--right" data-map-label-right data-tone="a">Program A</span>
+                <span class="compare-divider" aria-hidden="true"></span>
+                <span class="compare-handle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="map-scale" aria-hidden="true"><i></i><span>200 nm</span></span>
+                <input class="compare-range" data-compare-range type="range" min="0" max="100" value="52" aria-label="Reveal split between the two images" aria-valuetext="52 percent from the left">
+              </div>
+
+              <div class="viewer__footer">
+                <p class="viewer__caption" data-viewer-caption>Reference ↔ Program A · shared height scale · RMSE 1.3969 nm.</p>
+                <p class="viewer__hint">Drag or use ← →</p>
+              </div>
+            </div>
+            <p class="viewer__source">Interactive panels are cropped from final plates 03 and 04. 1 × 1 µm field of view; shared scales; no scientific processing.</p>
+          </div>
+        </div>
+
+        <div class="hero__meta" aria-label="Study facts">
+          <span>Synthetic forward model</span>
+          <span>Six-state thermal network</span>
+          <span>192 × 192 raster</span>
+          <span>240 s scan / 480 s hold</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="puzzle" aria-labelledby="puzzle-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker"><span class="kicker__num">01</span> The puzzle</p>
+          <h2 class="section-title" id="puzzle-title">The set-point is not the sample.</h2>
+          <p class="section-dek">A flat stage temperature is not evidence that the instrument has stopped moving. Heat is still flowing through parts the controller does not see.</p>
+        </header>
+
+        <div class="split">
+          <div class="story-copy">
+            <p class="lead">A constant temperature reading tells you about the controller. It does not tell you that the tip, the scanner and the sample holder have reached equilibrium.</p>
+            <p>The digital twin represents the instrument as six effective thermal states: four holder regions, a frame and a scanner. Their time constants range from 35 seconds to seven minutes. When the ramp ends, that network is still catching up.</p>
+            <p>The stage can therefore sit at 45&nbsp;°C while the states around it keep warming and relaxing. The tip–sample separation keeps changing. So does the relative lateral position.</p>
+
+            <blockquote class="pullquote">The stage is one node of the thermal network. The instrument’s memory lives in the others.</blockquote>
+
+            <aside class="thermal-clock" aria-labelledby="clock-card-title">
+              <div class="thermal-clock__head">
+                <p class="thermal-clock__eyebrow">Effective instrument clocks</p>
+                <h3 id="clock-card-title">Six states, six time constants</h3>
+              </div>
+              <div class="thermal-clock__rows" role="list" aria-label="Time constants in seconds">
+                <div class="thermal-clock__row" role="listitem"><span>Holder 1</span><i style="--bar: 8.33%"></i><b>35 s</b></div>
+                <div class="thermal-clock__row" role="listitem"><span>Holder 2</span><i style="--bar: 16.67%"></i><b>70 s</b></div>
+                <div class="thermal-clock__row" role="listitem"><span>Holder 3</span><i style="--bar: 23.81%"></i><b>100 s</b></div>
+                <div class="thermal-clock__row" role="listitem"><span>Holder 4</span><i style="--bar: 35.71%"></i><b>150 s</b></div>
+                <div class="thermal-clock__row thermal-clock__row--scanner" role="listitem"><span>Scanner</span><i style="--bar: 50%"></i><b>210 s</b></div>
+                <div class="thermal-clock__row thermal-clock__row--frame" role="listitem"><span>Frame</span><i style="--bar: 100%"></i><b>420 s</b></div>
+              </div>
+              <p class="thermal-clock__note">Lumped illustrative parameters, not a finite-element heat-transfer calculation.</p>
+            </aside>
+          </div>
+
+          <figure class="story-figure">
+            <div class="figure-mat">
+              <img src="assets/img/figures/fig-01-programs-large.webp" width="1800" height="1800" loading="lazy" decoding="async" alt="Six-panel final figure showing programs A and B, their internal six-state temperatures, four noisy virtual holder sensors and XYZ drift curves.">
+            </div>
+            <figcaption>
+              <span class="fig-label">Plate 01</span>
+              <span>Programs A and B, internal six-state temperatures, virtual holder sensors and XYZ drift. The two protocols differ only in heating duration.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="clock" aria-labelledby="clock-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker"><span class="kicker__num">02</span> The scan is a clock</p>
+          <h2 class="section-title" id="clock-title">Every pixel has a timestamp.</h2>
+          <p class="section-dek">The scan starts at hold onset and lasts 240 seconds — the first half of the 480-second hold. It does not wait for equilibrium.</p>
+        </header>
+
+        <div class="split split--reverse">
+          <figure class="story-figure story-figure--wide">
+            <div class="figure-mat">
+              <img src="assets/img/figures/fig-02-timing-large.webp" width="2000" height="1620" loading="lazy" decoding="async" alt="Four-panel figure showing per-pixel acquisition time, the reference height map, A with XY drift only, and A with Z drift only.">
+            </div>
+            <figcaption>
+              <span class="fig-label">Plate 02</span>
+              <span>Raster timing. XY drift changes which surface location is sampled; Z drift changes apparent height. Both distortions act inside the same acquisition.</span>
+            </figcaption>
+          </figure>
+
+          <div class="story-copy">
+            <div class="raster-stat" aria-label="Raster size and frame time">
+              <strong>36,864</strong>
+              <span>pixels in a serial 192 × 192 raster</span>
+              <em>240 s frame</em>
+            </div>
+            <p class="lead">A serial image is not a snapshot. Each pixel is recorded at a different moment in a thermal transient.</p>
+            <p>Lateral drift changes where the tip actually samples the surface as the raster advances. Vertical drift adds an apparent height offset to each acquired pixel. The surface is static; the measurement is not.</p>
+            <ol class="steps">
+              <li><span>Time is inside the image.</span> The 240-second acquisition samples a changing state, not a frozen temperature.</li>
+              <li><span>XY drift warps geometry.</span> It shifts the sampling coordinate from pixel to pixel, rather than applying one global translation.</li>
+              <li><span>Z drift bends height.</span> It offsets apparent topography even where the surface itself is unchanged.</li>
+            </ol>
+            <p class="takeaway">One full-hold drift number cannot determine the image error. The image integrates only part of the transient.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ink" id="result" aria-labelledby="result-title">
+      <div class="container">
+        <div class="result-head">
+          <header class="section-head">
+            <p class="kicker"><span class="kicker__num">03</span> The result</p>
+            <h2 class="section-title" id="result-title">Two windows.<br>Two answers.</h2>
+            <p class="section-dek">Program B ramps more slowly. It ends the full hold with less lateral drift. Yet the image acquired during the first 240 seconds has a larger height RMSE. Both numbers belong to the same controlled comparison.</p>
+          </header>
+
+          <aside class="protocol-card" aria-label="Controlled protocol change">
+            <p class="protocol-card__label">Controlled change</p>
+            <div class="protocol-card__flow">
+              <span class="protocol-chip protocol-chip--a"><i aria-hidden="true"></i>A · 180 s ramp</span>
+              <svg viewBox="0 0 40 16" aria-hidden="true"><path d="M2 8h34M28 2l8 6-8 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="protocol-chip protocol-chip--b"><i aria-hidden="true"></i>B · 257 s ramp</span>
+            </div>
+            <p>Heating rate ratio <strong>0.7004×</strong>. Hold, cooling, recovery, raster, sensors, reference surface and seed are shared.</p>
+            <p class="protocol-card__small">Program B was not used in setup, fitting or parameter selection.</p>
+          </aside>
+        </div>
+
+        <div class="delta-grid">
+          <article class="delta-card delta-card--good">
+            <p class="delta-card__eyebrow">Full hold · 480 s window</p>
+            <p class="delta-card__value">−20.7%</p>
+            <p class="delta-card__title">Hold-period lateral drift</p>
+            <div class="delta-card__pair">
+              <span class="protocol-tag protocol-tag--a">A</span><span>36.06 nm</span>
+              <svg viewBox="0 0 40 16" aria-hidden="true"><path d="M2 8h34M28 2l8 6-8 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="protocol-tag protocol-tag--b">B</span><span>28.59 nm</span>
+            </div>
+          </article>
+
+          <article class="delta-card delta-card--bad">
+            <p class="delta-card__eyebrow">Scan window · 240 s</p>
+            <p class="delta-card__value">+10.2%</p>
+            <p class="delta-card__title">Image-height RMSE</p>
+            <div class="delta-card__pair">
+              <span class="protocol-tag protocol-tag--a">A</span><span>1.3969 nm</span>
+              <svg viewBox="0 0 40 16" aria-hidden="true"><path d="M2 8h34M28 2l8 6-8 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="protocol-tag protocol-tag--b">B</span><span>1.5395 nm</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="result-grid">
+          <article class="chart-card" aria-labelledby="chart-heading">
+            <div class="card-head">
+              <p class="mini-kicker">The trade-off</p>
+              <h3 id="chart-heading">Lower is better on both axes.</h3>
+              <p>Each metric uses its own scale. The crossing lines are the point: the same protocol change moves the two metrics in opposite directions.</p>
+            </div>
+            <div class="tradeoff" data-tradeoff>
+              <p class="tradeoff__empty" data-tradeoff-empty hidden>Chart data are unavailable. The A/B table below still reports the same values.</p>
+              <div class="tradeoff__labels" aria-hidden="true">
+                <div class="tradeoff__label tradeoff__label--left">
+                  <span>Hold-period lateral drift</span>
+                  <small>nm · full 480 s hold · lower is better ↓</small>
+                </div>
+                <div class="tradeoff__label tradeoff__label--right">
+                  <span>Image-height RMSE</span>
+                  <small>nm · 240 s scan · lower is better ↓</small>
+                </div>
+              </div>
+              <div class="tradeoff__plot" data-tradeoff-plot role="img" aria-label="Slope chart. Program A has higher hold-period lateral drift and lower scan-window image-height RMSE than program B. The two lines cross.">
+                <div class="tradeoff__axis tradeoff__axis--left" data-axis-left aria-hidden="true"></div>
+                <div class="tradeoff__field" data-tradeoff-field>
+                  <svg class="tradeoff__svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" data-tradeoff-lines></svg>
+                  <span class="tradeoff__gridline tradeoff__gridline--top" aria-hidden="true"></span>
+                  <span class="tradeoff__gridline tradeoff__gridline--bottom" aria-hidden="true"></span>
+                  <span class="tradeoff__point tradeoff__point--a" data-tradeoff-point="A-left" aria-hidden="true"></span>
+                  <span class="tradeoff__point tradeoff__point--a" data-tradeoff-point="A-right" aria-hidden="true"></span>
+                  <span class="tradeoff__point tradeoff__point--b" data-tradeoff-point="B-left" aria-hidden="true"></span>
+                  <span class="tradeoff__point tradeoff__point--b" data-tradeoff-point="B-right" aria-hidden="true"></span>
+                </div>
+                <div class="tradeoff__axis tradeoff__axis--right" data-axis-right aria-hidden="true"></div>
+              </div>
+              <div class="tradeoff__controls" data-tradeoff-controls role="group" aria-label="Highlight a protocol"></div>
+              <p class="tradeoff__readout" data-tradeoff-readout aria-live="polite">Both protocols highlighted.</p>
+            </div>
+          </article>
+
+          <article class="window-card" aria-labelledby="window-heading">
+            <div class="card-head">
+              <p class="mini-kicker">What each number integrates</p>
+              <h3 id="window-heading">A single scalar hides a window.</h3>
+            </div>
+            <div class="window-graphic" role="img" aria-label="The full-hold drift window spans 0 to 480 seconds. The image RMSE window spans the first 240 seconds of that same hold.">
+              <div class="window-scale" aria-hidden="true">
+                <span></span>
+                <div class="window-scale__ticks"><span>0 s</span><span>240 s</span><span>480 s</span></div>
+              </div>
+              <div class="window-row">
+                <span class="window-label">Hold drift</span>
+                <div class="window-track"><span class="window-fill window-fill--drift" style="width: 100%"></span></div>
+              </div>
+              <div class="window-row">
+                <span class="window-label">Image RMSE</span>
+                <div class="window-track"><span class="window-fill window-fill--scan" style="width: 50%"></span></div>
+              </div>
+              <p class="window-note">The scan starts at hold onset and ends halfway through the hold. The two reported quantities therefore integrate different intervals of the same transient.</p>
+            </div>
+            <dl class="window-facts">
+              <div><dt>Scan start</dt><dd>Hold onset</dd></div>
+              <div><dt>Scan length</dt><dd>240 s</dd></div>
+              <div><dt>Common valid pixels</dt><dd>100% for A and B</dd></div>
+            </dl>
+          </article>
+        </div>
+
+        <p class="definition-note"><strong>Definitions.</strong> Hold-period lateral drift is the absolute start-to-end XY displacement over the full 480 s hold. Image-height RMSE (root-mean-square error) is computed over the 240 s scan on common valid pixels; common valid coverage is 100% for both protocols.</p>
+
+        <aside class="caveat" aria-label="Interpretation limits">
+          <p class="caveat__label">What this does — and does not — say</p>
+          <p>The aggregate results do not identify which term caused the RMSE increase. Possible contributors include the finite holder, frame and scanner time constants and the scan-relative phase of the drift. No real-instrument validation, statistical significance, registration accuracy or universal heating-rate effect is claimed.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="evidence" aria-labelledby="evidence-title">
+      <div class="container">
+        <header class="section-head section-head--compact">
+          <p class="kicker"><span class="kicker__num">04</span> Evidence</p>
+          <h2 class="section-title" id="evidence-title">The frozen evidence.</h2>
+          <p class="section-dek">Five final plates from the executed notebook. Open any plate to inspect it full-screen; the package archive contains the original files.</p>
+        </header>
+
+        <div class="plate-grid" aria-label="Final demonstration figures">
+          <a class="plate" href="assets/img/figures/fig-00-hero-large.webp" data-plate="0" data-title="Plate 00 — A/B overview" data-caption="Programs A and B, internal temperatures, scan-relative lateral drift, and reference, A and B height maps on a shared scale. Shaded: 480 s holds. Hatched: 240 s scans starting at hold onset." aria-label="Open Plate 00: A/B overview at full size">
+            <span class="plate__frame">
+              <img src="assets/img/figures/fig-00-hero-small.webp" width="900" height="518" loading="lazy" decoding="async" alt="Composite plate: stage programs A and B, internal thermal states, scan-relative lateral drift, and reference, A and B AFM height images.">
+              <span class="plate__zoom" aria-hidden="true">
+                <svg viewBox="0 0 20 20"><path d="M8 3H3v5M12 17h5v-5M17 8V3h-5M3 12v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+            <span class="plate__meta">
+              <span class="plate__num">00</span>
+              <span class="plate__title">A/B overview</span>
+            </span>
+            <span class="plate__desc">Program windows, internal states, XYZ drift and the three height maps.</span>
+          </a>
+
+          <a class="plate" href="assets/img/figures/fig-01-programs-large.webp" data-plate="1" data-title="Plate 01 — Programs, thermal states and sensors" data-caption="Programs A and B, internal six-state temperatures, virtual holder sensors and XYZ drift. The two protocols differ only in heating duration." aria-label="Open Plate 01: programs, thermal states and sensors at full size">
+            <span class="plate__frame">
+              <img src="assets/img/figures/fig-01-programs-small.webp" width="900" height="900" loading="lazy" decoding="async" alt="Six-panel plate showing A and B programs, internal states, noisy holder sensors and XYZ drift.">
+              <span class="plate__zoom" aria-hidden="true">
+                <svg viewBox="0 0 20 20"><path d="M8 3H3v5M12 17h5v-5M17 8V3h-5M3 12v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+            <span class="plate__meta">
+              <span class="plate__num">01</span>
+              <span class="plate__title">Programs, states, sensors</span>
+            </span>
+            <span class="plate__desc">The full A/B thermal timeline, including virtual sensor traces.</span>
+          </a>
+
+          <a class="plate" href="assets/img/figures/fig-02-timing-large.webp" data-plate="2" data-title="Plate 02 — Pixel timing and image decomposition" data-caption="Raster timing. XY drift changes which surface location is sampled; Z drift changes apparent height. Reference and A-only maps share a height scale." aria-label="Open Plate 02: pixel timing and image decomposition at full size">
+            <span class="plate__frame">
+              <img src="assets/img/figures/fig-02-timing-small.webp" width="900" height="729" loading="lazy" decoding="async" alt="Four-panel plate showing per-pixel acquisition time, reference height, XY-only and Z-only distorted images.">
+              <span class="plate__zoom" aria-hidden="true">
+                <svg viewBox="0 0 20 20"><path d="M8 3H3v5M12 17h5v-5M17 8V3h-5M3 12v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+            <span class="plate__meta">
+              <span class="plate__num">02</span>
+              <span class="plate__title">Pixel timing</span>
+            </span>
+            <span class="plate__desc">A serial scan, XY sampling shifts and Z height offsets.</span>
+          </a>
+
+          <a class="plate" href="assets/img/figures/fig-03-maps-large.webp" data-plate="3" data-title="Plate 03 — Reference, A and B height maps" data-caption="Same synthetic surface, same raster and a shared height scale. A: distorted height with RMSE 1.3969 nm. B: distorted height with RMSE 1.5395 nm." aria-label="Open Plate 03: reference, A and B height maps at full size">
+            <span class="plate__frame">
+              <img src="assets/img/figures/fig-03-maps-small.webp" width="900" height="279" loading="lazy" decoding="async" alt="Three AFM height maps: reference, A distorted and B distorted, with a shared height colour bar.">
+              <span class="plate__zoom" aria-hidden="true">
+                <svg viewBox="0 0 20 20"><path d="M8 3H3v5M12 17h5v-5M17 8V3h-5M3 12v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+            <span class="plate__meta">
+              <span class="plate__num">03</span>
+              <span class="plate__title">Height maps</span>
+            </span>
+            <span class="plate__desc">Reference, A and B on one height scale.</span>
+          </a>
+
+          <a class="plate" href="assets/img/figures/fig-04-differences-large.webp" data-plate="4" data-title="Plate 04 — Difference maps" data-caption="Image minus reference for A and B on a shared zero-centred scale. The residuals expose local feature displacement and height offsets." aria-label="Open Plate 04: difference maps at full size">
+            <span class="plate__frame">
+              <img src="assets/img/figures/fig-04-differences-small.webp" width="900" height="398" loading="lazy" decoding="async" alt="Two difference maps showing A minus reference and B minus reference on a shared red-blue zero-centred scale.">
+              <span class="plate__zoom" aria-hidden="true">
+                <svg viewBox="0 0 20 20"><path d="M8 3H3v5M12 17h5v-5M17 8V3h-5M3 12v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+            <span class="plate__meta">
+              <span class="plate__num">04</span>
+              <span class="plate__title">Difference maps</span>
+            </span>
+            <span class="plate__desc">A − reference and B − reference, zero-centred.</span>
+          </a>
+        </div>
+
+        <div class="evidence-foot">
+          <p>The interactive viewer above is a clean panel crop from plates 03 and 04. No scientific processing is applied.</p>
+          <a class="btn btn--ink" href="assets/downloads/AFM_Digital_Twin_Demo_Final.zip" download>Download final package
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0 3.5-3.5M10 12 6.5 8.5M4 16h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="reproduce" aria-labelledby="reproduce-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker"><span class="kicker__num">05</span> Reproduce</p>
+          <h2 class="section-title" id="reproduce-title">Same package. Same result.</h2>
+          <p class="section-dek">The A/B story on this page is a reading of the frozen final demonstration package. No new simulations were run to build it, and no physics, configuration or verified submission file was modified. The two follow-on studies use their own recorded benchmark outputs.</p>
+        </header>
+
+        <div class="repro-grid">
+          <div class="repro-copy">
+            <ul class="guardrails">
+              <li>No new experiments were run for this website.</li>
+              <li>The A/B story uses only the frozen final outputs and figures.</li>
+              <li>No image correction, neural network, tuning or hardware control is part of the A/B demonstration.</li>
+              <li>Synthetic forward model; no real-instrument validation is claimed.</li>
+            </ul>
+
+            <div class="download-row">
+              <a class="download-card" href="assets/downloads/AFM_Digital_Twin_Demo_Final.zip" download>
+                <span class="download-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 19h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="download-card__text">
+                  <strong>Final demonstration package</strong>
+                  <small>Notebook, source, configs, figures, metrics · 4.4 MB ZIP</small>
+                </span>
+              </a>
+              <a class="download-card download-card--small" href="assets/data/a_b_metrics.csv" download>
+                <span class="download-card__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M6 4h9l4 4v12H6zM14 4v5h5M9 13h7M9 17h7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="download-card__text">
+                  <strong>a_b_metrics.csv</strong>
+                  <small>Exact source table · SHA-256 verified</small>
+                </span>
+              </a>
+            </div>
+
+            <div class="env">
+              <p class="env__label">Tested environment</p>
+              <ul class="env__list" aria-label="Tested software versions">
+                <li>Python 3.14.0</li>
+                <li>NumPy 2.4.6</li>
+                <li>SciPy 1.18.1</li>
+                <li>Matplotlib 3.11.2</li>
+                <li>pandas 3.1.2</li>
+                <li>PyYAML 6.0.4</li>
+                <li>nbformat 5.11.1</li>
+                <li>nbclient 0.11.0</li>
+                <li>ipykernel 7.4.0</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="repro-term">
+            <div class="terminal" aria-label="Commands to run the final notebook">
+              <div class="terminal__bar">
+                <span class="terminal__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="terminal__title">reproduce — final package</span>
+                <button class="copy-button" type="button" data-copy-target="#repro-code">Copy</button>
+              </div>
+              <pre><code id="repro-code"><span class="tok-comment"># from inside the extracted package directory</span>
+<span class="tok-cmd">python</span> -m pip install -r requirements.txt
+<span class="tok-cmd">python</span> -m jupyter lab When_Heat_Bends_the_Image.ipynb
+
+<span class="tok-comment"># non-interactive, clean-kernel execution</span>
+<span class="tok-cmd">python</span> -m nbconvert --to notebook --execute --inplace When_Heat_Bends_the_Image.ipynb</code></pre>
+              <p class="terminal__note">The notebook writes into <code>outputs/</code> when executed. Work from a copy if you want to preserve the frozen hashes.</p>
+            </div>
+
+            <aside class="hash-card" aria-label="Source file integrity">
+              <p class="hash-card__label">Source integrity</p>
+              <p class="hash-card__title">The current <code>a_b_metrics.csv</code> matches the frozen package manifest.</p>
+              <code class="hash-card__hash">6bc9b7df61411fc78fd908f567b673ccc7e3859f6b7b9b89884c79a28d97d9d4</code>
+              <p class="hash-card__note">SHA-256. The archive includes <code>MANIFEST.json</code> with a hash and byte size for every package file.</p>
+            </aside>
+          </div>
+        </div>
+
+        <div class="repro-facts">
+          <article class="fact-card">
+            <p class="mini-kicker">Changed</p>
+            <h3>One control knob</h3>
+            <p>Heating duration: <strong>180 s → 257 s</strong>.</p>
+            <p>Heating rate: <strong>0.1111 → 0.07782 °C/s</strong>, a ratio of <strong>0.7004×</strong>. B is the nearest 1 s grid point to the requested 0.7× ramp.</p>
+          </article>
+          <article class="fact-card">
+            <p class="mini-kicker">Held fixed</p>
+            <h3>Everything else</h3>
+            <ul class="fact-list">
+              <li>25 → 45 °C start and target</li>
+              <li>480 s hold · 300 s cooling · 900 s recovery</li>
+              <li>192 × 192 raster · 240 s frame · scan starts at hold onset</li>
+              <li>Instrument, reference surface, observation-only holder-sensor noise and seed 2025</li>
+            </ul>
+          </article>
+          <article class="fact-card">
+            <p class="mini-kicker">Independent control</p>
+            <h3>B was not tuned</h3>
+            <p>Program B was created as a synthetic control. It was not used in model setup, fitting, or parameter selection.</p>
+            <p class="fact-card__small">The model is an illustrative six-state forward network, not a calibrated instrument model or a finite-element thermal solve.</p>
+          </article>
+        </div>
+
+        <details class="raw-data">
+          <summary>Inspect the A/B metrics <span>Selected columns · 2 protocols</span></summary>
+          <div class="raw-data__body">
+            <div class="table-wrap">
+              <table>
+                <caption>Selected columns from <code>outputs/a_b_metrics.csv</code>. Values are rounded for display; the download is exact.</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Protocol</th>
+                    <th scope="col">Heating rate<br>(°C/s)</th>
+                    <th scope="col">Heating duration<br>(s)</th>
+                    <th scope="col">Hold lateral drift<br>(nm)</th>
+                    <th scope="col">Hold-end speed<br>(nm/s)</th>
+                    <th scope="col">Image-height RMSE<br>(nm)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row"><span class="protocol-tag protocol-tag--a">A</span></th><td>0.1111</td><td>180</td><td>36.06</td><td>0.1064</td><td>1.3969</td></tr>
+                  <tr><th scope="row"><span class="protocol-tag protocol-tag--b">B</span></th><td>0.07782</td><td>257</td><td>28.59</td><td>0.0999</td><td>1.5395</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="raw-data__foot">Common valid pixels: 100% for both protocols. The full table also records hold, scan and recovery windows. <a class="text-link" href="assets/data/a_b_metrics.csv" download>Download the source CSV</a>.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="follow-on" aria-labelledby="follow-on-title">
+      <div class="container">
+        <header class="section-head section-head--compact">
+          <p class="kicker"><span class="kicker__num">06</span> Follow-on studies</p>
+          <h2 class="section-title" id="follow-on-title">The same twin, taken further.</h2>
+          <p class="section-dek">The thermal drift model is also a testbed for what happens next: can a multi-frame estimator recover the trajectory, and can a detector still see shapes when drift bends the image?</p>
+        </header>
+
+        <div class="extension-grid">
+          <a class="extension-card" href="multiframe.html">
+            <span class="extension-card__media">
+              <img src="assets/img/research/multiframe-03-prediction-windows.webp" width="2223" height="863" loading="lazy" decoding="async" alt="Bar chart comparing growing and sliding polynomial prediction windows for protocols A and B.">
+            </span>
+            <span class="extension-card__body">
+              <span class="mini-kicker">Offline benchmark</span>
+              <span class="extension-card__title">Predictive multi-frame drift estimation</span>
+              <span class="extension-card__text">An N × N relative-displacement matrix, global least squares and causal polynomial prediction. The estimator helps, but finite frame time and the predictor are the real limits.</span>
+              <span class="extension-card__link">Read the benchmark
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+          </a>
+
+          <a class="extension-card" href="simuscan.html">
+            <span class="extension-card__media">
+              <img src="assets/img/research/simuscan-detection-comparison.webp" width="1036" height="542" loading="lazy" decoding="async" alt="Side-by-side detector output on a severe thermal-drift sample: base model 7 detections, fine-tuned model 8 detections.">
+            </span>
+            <span class="extension-card__body">
+              <span class="mini-kicker">Detection study</span>
+              <span class="extension-card__title">SimuScan under thermal drift</span>
+              <span class="extension-card__text">The same drift warps SimuScan-style shape images. A short CPU fine-tune raises box mAP50–95 on clean and drift test sets — with clear limits on what that means.</span>
+              <span class="extension-card__link">Read the detection study
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="#top" aria-label="AFM Thermal Digital Twin — back to top">
+            <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="1" y="1" width="46" height="46" rx="13" fill="#0b2f36" stroke="rgba(251,247,236,.18)"/>
+              <path d="M9 31c5.5 0 6.5-17 12-17s5.8 17 11.5 17 6-17 12-17" fill="none" stroke="#fbf7ec" stroke-width="2.1" stroke-linecap="round"/>
+              <path d="M9 37c5 0 6-10 11-10s5.4 10 10.5 10 5.4-10 10.5-10" fill="none" stroke="#63d5c5" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
+              <path d="M31 7v10l-2.2 3.6" fill="none" stroke="#f1b35d" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="28.8" cy="22.2" r="2" fill="#f1b35d"/>
+            </svg>
+            <span class="brand__text">
+              <span class="brand__name">AFM Thermal</span>
+              <span class="brand__sub">Digital Twin</span>
+            </span>
+          </a>
+          <p class="footer-statement">The stage can hold its set-point while the image is still moving.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#puzzle">The puzzle</a>
+          <a href="#clock">Scan clock</a>
+          <a href="#result">The result</a>
+          <a href="#evidence">Evidence</a>
+          <a href="#reproduce">Reproduce</a>
+          <a href="multiframe.html">Multi-frame</a>
+          <a href="simuscan.html">SimuScan</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>Synthetic forward-model and benchmark study · No real-instrument validation claimed · Primary A/B figures and metrics from the frozen final package; follow-on studies from their recorded benchmark outputs.</p>
+        <a class="footer-toplink" href="#top">Back to top
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17V4M5 9l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__shell">
+      <div class="lightbox__bar">
+        <p class="lightbox__count" id="lightbox-count"></p>
+        <button class="lightbox__close" type="button" data-lightbox-close>
+          <span class="sr-only">Close figure viewer</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__stage">
+        <button class="lightbox__nav lightbox__nav--prev" type="button" data-lightbox-prev>
+          <span class="sr-only">Previous figure</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <img class="lightbox__image" id="lightbox-image" alt="">
+        <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next>
+          <span class="sr-only">Next figure</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="lightbox__caption">
+        <h2 id="lightbox-title"></h2>
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

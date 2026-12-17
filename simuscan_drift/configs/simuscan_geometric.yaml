@@ -1,0 +1,16 @@
+# SimuScan-AFMtools geometric.pt is a detection model with class order
+# rectangle / circle / triangle / hexagon, while the repository YOLO labels are
+# segmentation labels ordered ellipse / hexagon / square / triangle.
+# Map by shape meaning and convert the labels to detection boxes.
+label_format: detect
+source_label_format: hybrid
+class_map:
+  0: 1  # ellipse -> circle
+  1: 3  # hexagon -> hexagon
+  2: 0  # square -> rectangle
+  3: 2  # triangle -> triangle
+target_names:
+  - rectangle
+  - circle
+  - triangle
+  - hexagon

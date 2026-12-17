@@ -1,0 +1,20 @@
+{
+  "phase": "3A.3",
+  "status": "complete",
+  "one_time": true,
+  "selected_gate_rule": "PG_innovation",
+  "evaluation_design": {
+    "n_groups": 30,
+    "n_instruments": 6,
+    "protocols": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "augmented": false,
+    "n_required": 24
+  },
+  "note": "This marker prevents a second independent evaluation without an explicit new protocol."
+}

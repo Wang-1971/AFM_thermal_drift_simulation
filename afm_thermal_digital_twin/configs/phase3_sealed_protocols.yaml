@@ -1,0 +1,69 @@
+# Phase 3 final-confirmation protocols: SEALED for Phase 3A.
+#
+# These definitions are stored now so the final evaluation design is frozen
+# before any test data are generated or inspected. Stage 3A must not simulate,
+# fit, or score these programs. They are reserved for Phase 3C after the Phase
+# 3B learning decision is frozen. The file is hashed into the split manifest.
+#
+# The protocols deliberately include a ramp reversal (C1), an interrupted hold
+# (C2), and an asymmetric fast ramp with a second hold (C3). All are synthetic
+# design choices, not instrument limits.
+
+protocols:
+  C1_ramp_reversal:
+    kind: multi_step
+    initial_temperature_C: 25.0
+    segments:
+      - [heating, 300.0, 45.0]
+      - [holding, 180.0, 45.0]
+      - [cooling, 120.0, 35.0]
+      - [heating, 180.0, 47.0]
+      - [holding, 300.0, 47.0]
+      - [cooling, 300.0, 25.0]
+      - [recovery, 600.0, 25.0]
+    output_interval_s: 1.0
+    decision_time_s: 960.0
+    scan_frame_s: 240.0
+  C2_interrupted_hold:
+    kind: multi_step
+    initial_temperature_C: 25.0
+    segments:
+      - [heating, 240.0, 43.0]
+      - [holding, 180.0, 43.0]
+      - [cooling, 90.0, 38.0]
+      - [holding, 300.0, 38.0]
+      - [heating, 150.0, 48.0]
+      - [holding, 240.0, 48.0]
+      - [cooling, 360.0, 25.0]
+      - [recovery, 600.0, 25.0]
+    output_interval_s: 1.0
+    decision_time_s: 960.0
+    scan_frame_s: 240.0
+  C3_asymmetric_fast_ramp:
+    kind: multi_step
+    initial_temperature_C: 25.0
+    segments:
+      - [heating, 120.0, 50.0]
+      - [holding, 240.0, 50.0]
+      - [cooling, 60.0, 30.0]
+      - [holding, 180.0, 30.0]
+      - [heating, 90.0, 46.0]
+      - [cooling, 300.0, 25.0]
+      - [recovery, 600.0, 25.0]
+    output_interval_s: 1.0
+    decision_time_s: 960.0
+    scan_frame_s: 240.0
+
+sealed_for: phase3c_final_confirmation
+admissible_ranges:
+  initial_temperature_C: [20.0, 30.0]
+  stage_temperature_C: [20.0, 55.0]
+  segment_duration_s: [30.0, 1200.0]
+  output_interval_s: [0.5, 2.0]
+  temperature_coupling_1_per_K: [0.0, 0.02]
+  holder_time_constant_multiplier: [0.5, 2.0]
+  coupling_multiplier: [0.7, 1.3]
+  hidden_time_constant_multiplier: [0.5, 2.0]
+  hidden_gain_multiplier: [0.8, 1.2]
+  temperature_noise_std_C: [0.01, 0.10]
+  xy_noise_std_nm: [0.2, 2.0]

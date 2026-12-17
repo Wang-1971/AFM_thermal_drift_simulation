@@ -1,0 +1,27 @@
+{
+  "run_id": "run_20261217_heat_bends_detection",
+  "generated_at": "2026-12-17T13:51:33.023861+00:00",
+  "environment": {
+    "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+    "python_version": "3.9.25",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.0.2",
+      "scipy": "1.13.1",
+      "matplotlib": "3.9.4",
+      "pandas": "2.3.3",
+      "yaml": "6.0.3",
+      "PIL": "11.3.0",
+      "ultralytics": "8.4.244",
+      "torch": "2.8.0+cu126",
+      "cv2": "5.1.0"
+    }
+  },
+  "config": {
+    "presentation_root": "../final_release/AFM_Digital_Twin_Demo_Final",
+    "program_a": "../final_release/AFM_Digital_Twin_Demo_Final/configs/fast_heating.yaml",
+    "program_b": "../final_release/AFM_Digital_Twin_Demo_Final/configs/program_b_heating_rate_0p7.yaml",
+    "instrument": "../final_release/AFM_Digital_Twin_Demo_Final/configs/instrument.yaml",
+    "scan": "../final_release/AFM_Digital_Twin_Demo_Final/configs/scan.yaml"
+  }
+}

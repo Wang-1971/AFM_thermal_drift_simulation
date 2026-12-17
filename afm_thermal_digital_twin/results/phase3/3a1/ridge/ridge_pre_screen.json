@@ -1,0 +1,24 @@
+{
+  "mean_classical_error_nm": 0.5507041490841873,
+  "mean_fallback_error_nm": 1.1676078306493594,
+  "residual_is_meaningful": true,
+  "feature_standard_deviations": {
+    "a_hat_adaptive": 0.5571342807529167,
+    "a_hat_scalar": 0.601520256267937,
+    "fallback": 0.49920823386588253,
+    "conditional_se_a": 0.9628766158362871,
+    "log_conditional_information_a": 1.3770066232814024,
+    "n_obs_per_axis": 0.0,
+    "n_independent_contrasts": 0.0,
+    "mode_rank": 0.0,
+    "c_frame_hat_K": 4.5161210746573395e-17,
+    "c_scanner_hat_K": 2.1925505443757286e-17,
+    "target_temperature_C": 3.403646592491982,
+    "heating_duration_s": 173.3190516673977,
+    "holding_duration_s": 163.80290719356384,
+    "cooling_duration_s": 48.30284212095625,
+    "recovery_duration_s": 120.75710530239063
+  },
+  "causal_features_vary": true,
+  "note": "The conditional screen is run because the deployable classical estimator leaves a meaningful residual and causal summary features vary."
+}

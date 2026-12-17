@@ -1,0 +1,62 @@
+{
+  "development_group_ids": [
+    "a2_development|G000|I0|P1",
+    "a2_development|G001|DEV_V1|P2",
+    "a2_development|G002|DEV_V2|P3",
+    "a2_development|G003|DEV_V3|P4",
+    "a2_development|G004|DEV_V4|P6",
+    "a2_development|G005|DEV_V5|P1"
+  ],
+  "evaluation_group_ids": [
+    "a2_evaluation|G000|I0|P1",
+    "a2_evaluation|G001|I0|P2",
+    "a2_evaluation|G002|I0|P3",
+    "a2_evaluation|G003|I0|P4",
+    "a2_evaluation|G004|I0|P6",
+    "a2_evaluation|G005|EVA_V1|P1",
+    "a2_evaluation|G006|EVA_V1|P2",
+    "a2_evaluation|G007|EVA_V1|P3",
+    "a2_evaluation|G008|EVA_V1|P4",
+    "a2_evaluation|G009|EVA_V1|P6",
+    "a2_evaluation|G010|EVA_V2|P1",
+    "a2_evaluation|G011|EVA_V2|P2",
+    "a2_evaluation|G012|EVA_V2|P3",
+    "a2_evaluation|G013|EVA_V2|P4",
+    "a2_evaluation|G014|EVA_V2|P6",
+    "a2_evaluation|G015|EVA_V3|P1",
+    "a2_evaluation|G016|EVA_V3|P2",
+    "a2_evaluation|G017|EVA_V3|P3",
+    "a2_evaluation|G018|EVA_V3|P4",
+    "a2_evaluation|G019|EVA_V3|P6",
+    "a2_evaluation|G020|EVA_V4|P1",
+    "a2_evaluation|G021|EVA_V4|P2",
+    "a2_evaluation|G022|EVA_V4|P3",
+    "a2_evaluation|G023|EVA_V4|P4",
+    "a2_evaluation|G024|EVA_V4|P6",
+    "a2_evaluation|G025|EVA_V5|P1",
+    "a2_evaluation|G026|EVA_V5|P2",
+    "a2_evaluation|G027|EVA_V5|P3",
+    "a2_evaluation|G028|EVA_V5|P4",
+    "a2_evaluation|G029|EVA_V5|P6"
+  ],
+  "development_instrument_ids": "I0",
+  "development_instruments": [
+    "I0",
+    "DEV_V1",
+    "DEV_V2",
+    "DEV_V3",
+    "DEV_V4",
+    "DEV_V5"
+  ],
+  "evaluation_instruments": [
+    "I0",
+    "EVA_V1",
+    "EVA_V2",
+    "EVA_V3",
+    "EVA_V4",
+    "EVA_V5"
+  ],
+  "disjoint_noise_seeds": true,
+  "preassigned_before_evaluation": true,
+  "note": "Development and evaluation groups use distinct instruments and distinct noise seeds. I0 is retained as a shared fixed reference instrument; the random variants are independent across splits."
+}

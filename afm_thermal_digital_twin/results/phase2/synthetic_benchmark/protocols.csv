@@ -1,0 +1,7 @@
+protocol_name,split,total_duration_s,stage_peak_C,stage_min_C,split_policy
+P1,calibration,1860.0,45.0,25.0,complete runs; no random timestamp splitting
+P2,calibration,2280.0,45.0,25.0,complete runs; no random timestamp splitting
+P3,calibration,1890.0,40.0,25.0,complete runs; no random timestamp splitting
+P4,validation,2400.0,50.0,25.0,complete runs; no random timestamp splitting
+P5,test,2400.0,45.0,25.0,complete runs; no random timestamp splitting
+P6,calibration,1800.0,48.0,25.0,complete runs; no random timestamp splitting

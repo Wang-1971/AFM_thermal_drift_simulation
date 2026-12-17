@@ -1,0 +1,123 @@
+{
+  "package": "AFM_Digital_Twin_Demo",
+  "demo": "When_Heat_Bends_the_Image",
+  "source": "Phase 1 non-sealed forward model only",
+  "files": [
+    {
+      "path": "configs/fast_heating.yaml",
+      "size_bytes": 269,
+      "sha256": "6627762e6b2ea72870e41a7726a544de47fdc3f1d5640c6fc0bb590778ee51e2"
+    },
+    {
+      "path": "configs/instrument.yaml",
+      "size_bytes": 2124,
+      "sha256": "486e51127ede98ece63762e2e99f6e7ae0f00b68325023e60efe00401dcf7a4c"
+    },
+    {
+      "path": "configs/program_b_heating_rate_0p7.yaml",
+      "size_bytes": 555,
+      "sha256": "1cdf8b9d11b3a1f0403c2bb9dce4ebcbd8252526cc3150a6601773829fb15348"
+    },
+    {
+      "path": "configs/scan.yaml",
+      "size_bytes": 256,
+      "sha256": "0e0b5f68755d5777b4fd22a59c66892a1f4d64fc3bd291ddbbd9bac91490dc82"
+    },
+    {
+      "path": "outputs/00_hero.png",
+      "size_bytes": 777420,
+      "sha256": "1f44d852668a4d66554f0fa77ec34b4292a12d1b71b6a44dd44f8cefac74a0d4"
+    },
+    {
+      "path": "outputs/01_programs_thermal_sensors.png",
+      "size_bytes": 1258129,
+      "sha256": "f6c2c80890c8e1ece6daa9a520995118b22456de916f3a6a013eba6b8087bed1"
+    },
+    {
+      "path": "outputs/02_pixel_timing_decomposition.png",
+      "size_bytes": 415877,
+      "sha256": "8c4c639f451be21ea8cb17372d055ab02875569519c6707548532c73a5881602"
+    },
+    {
+      "path": "outputs/03_reference_A_B_images.png",
+      "size_bytes": 298737,
+      "sha256": "b54312195e69d64e9c6ecfaf6bac36e967b79f36f0d1250cca13165c4845698a"
+    },
+    {
+      "path": "outputs/04_difference_maps.png",
+      "size_bytes": 212794,
+      "sha256": "3fc65986e45e227270c82fb624e09f339b989b3cca43272004cbde0b7fa58dc8"
+    },
+    {
+      "path": "outputs/a_b_metrics.csv",
+      "size_bytes": 472,
+      "sha256": "6bc9b7df61411fc78fd908f567b673ccc7e3859f6b7b9b89884c79a28d97d9d4"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3907,
+      "sha256": "1165743861eb851d48af8fe036236b6201b642955a0ad0045ca9f1b374bcffd4"
+    },
+    {
+      "path": "requirements.txt",
+      "size_bytes": 123,
+      "sha256": "11494ccc711fc8510db7a1a803373d71496f95a61a63458838309d935361e8c2"
+    },
+    {
+      "path": "src/__init__.py",
+      "size_bytes": 121,
+      "sha256": "f5573afd93660cc798f2600a2abc1f0b77b6751948942574471f54dfbb18fc78"
+    },
+    {
+      "path": "src/configuration.py",
+      "size_bytes": 5173,
+      "sha256": "cd1411723dafa9e5b57712b1f28bc7b260fc777885469d2c044881c1514e61c9"
+    },
+    {
+      "path": "src/drift_model.py",
+      "size_bytes": 14429,
+      "sha256": "2808345e83868b2122e7d46ec838a4fa2e8e89ae85b2f5866da2db0a99f13f6b"
+    },
+    {
+      "path": "src/evaluation.py",
+      "size_bytes": 22192,
+      "sha256": "4ec21533fb578ea31ecd9a35fb77eba757b0c7b451189a958e9b5aac4dae4d4b"
+    },
+    {
+      "path": "src/pipeline.py",
+      "size_bytes": 9159,
+      "sha256": "552bb9808b348f0cc10ca153ea74a5d56e9f60ad1dd1286047294ccabdbc1d82"
+    },
+    {
+      "path": "src/raster_scan.py",
+      "size_bytes": 16222,
+      "sha256": "4ab622d2d771d1b8276870cac996af85f9bab92caba13f04991aadfeda89990f"
+    },
+    {
+      "path": "src/reference_surface.py",
+      "size_bytes": 24596,
+      "sha256": "ac564701bc361269493fa44a6baa82c72a0cb3ab99eba5bb47807da13a2c3977"
+    },
+    {
+      "path": "src/temperature_program.py",
+      "size_bytes": 14078,
+      "sha256": "ac137a9c08806d21c0adc598ba656b671c1638b7dd7edf6c2fc5de8d903d824e"
+    },
+    {
+      "path": "src/thermal_model.py",
+      "size_bytes": 25321,
+      "sha256": "4517fd4390f410836b1c4a5e54ba3ec731fb21391c46cb012ccd11e654cc6c78"
+    },
+    {
+      "path": "src/virtual_sensors.py",
+      "size_bytes": 11483,
+      "sha256": "b7c1f43c4e2b482c41e0d323820054a3bc24ff0f3c4afd9046fc61d444c1be81"
+    },
+    {
+      "path": "When_Heat_Bends_the_Image.ipynb",
+      "size_bytes": 2081113,
+      "sha256": "73fc254544b81c8b75b92347ee634ca497f167e09bc4ea91aa9b1d44ec6ed8f1"
+    }
+  ],
+  "note": "No sealed protocol, Phase 3B/3C, Phase 4 correction, neural network, tuning, or hardware control."
+}

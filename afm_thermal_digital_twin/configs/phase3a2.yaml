@@ -1,0 +1,410 @@
+# Phase 3A.2 - measurement-aware adaptive forecasting and operating-regime
+# analysis.  This is a synthetic development study.  It does not open, hash,
+# execute, or select on the sealed Phase 3 confirmation protocols.  No neural
+# network is trained and no scan correction is implemented.
+
+phase3a2:
+  random_seed: 203201
+  development_seed: 203101
+  evaluation_seed: 203301
+  t0_s: 960.0
+  frame_time_s: 240.0
+  horizons_s: [10.0, 30.0, 60.0, 120.0, 240.0]
+  protocols: [P1, P2, P3, P4, P6]
+  primary_decomposition: nominal_base
+
+  # Synthetic instrument realizations are I0 plus independent perturbations of
+  # I0's thermal time constants and coupling matrix.  The perturbations are
+  # declared synthetic hypotheses, are hidden_perturbed=False, and are bounded
+  # to physically modest ranges.  Development and evaluation instruments are
+  # drawn from different seed namespaces.
+  instrument:
+    n_variants_per_split: 5
+    thermal_scale_range: [0.95, 1.05]
+    coupling_scale_range: [0.97, 1.03]
+    hidden_perturbed: false
+
+  # Interaction-strength mismatch levels relative to nominal f_nom = 0.005 1/K.
+  nominal_strength_1_per_K: 0.005
+  mismatch_levels:
+    matched: 0.0
+    weak: 0.0025
+    nominal: 0.005
+    stronger: 0.01
+  allowed_strength_range_1_per_K: [0.0, 0.015]
+
+  # Stability benchmark profiles.  The declared baseline level is the
+  # calibration condition; the current run's variation is hidden from the
+  # forecasting methods.
+  stability:
+    run_to_run_offsets_1_per_K: [-0.0025, 0.0, 0.0025]
+    slow_delta_1_per_K: 0.0025
+    slow_profile: sigmoid
+    slow_center_s: 480.0
+    slow_width_s: 120.0
+    abrupt_delta_1_per_K: 0.0025
+    abrupt_pre_step_lead_s: 480.0
+    abrupt_post_step_delay_s: 120.0
+    abrupt_transition_s: 1.0
+    categories: [stable, run_to_run, slow, abrupt]
+
+  # Thermal and observation-noise settings.  The synthetic truth uses the
+  # declared instrument thermal realization; the estimator uses the frozen I0
+  # physical model and the history-aware temperature context.
+  temperature_noise_std_C: 0.035
+  temperature_latency_s: 0.0
+  xy_noise_std_nm: [0.75, 0.75]
+  frame_reference_noise_std_nm: 0.5
+
+  # Observation-availability model.  The primary deployment regime is the
+  # existing validated completed-frame operator.  The auxiliary mode is an
+  # explicitly labelled instantaneous synthetic drift-observation mode, not a
+  # frame-registration displacement.
+  measurement:
+    primary:
+      name: frame_240_w960_d5
+      mode: frame
+      interval_s: 240.0
+      window_s: 960.0
+      latency_s: 5.0
+      sample_noise_std_nm: [0.75, 0.75]
+      reference_noise_std_nm: 0.5
+      auxiliary: false
+    auxiliary:
+      name: point_10_w240_d5
+      mode: point
+      interval_s: 10.0
+      window_s: 240.0
+      latency_s: 5.0
+      sample_noise_std_nm: [0.75, 0.75]
+      reference_noise_std_nm: 0.0
+      auxiliary: true
+    sweeps:
+      point_interval:
+        mode: point
+        window_s: 240.0
+        latency_s: 0.0
+        values_s: [1.0, 5.0, 10.0, 30.0, 60.0, 120.0, 240.0]
+        auxiliary: true
+      point_latency:
+        mode: point
+        interval_s: 10.0
+        window_s: 240.0
+        values_s: [0.0, 5.0, 15.0, 30.0, 60.0]
+        auxiliary: true
+      point_window:
+        mode: point
+        interval_s: 10.0
+        latency_s: 5.0
+        values_s: [60.0, 120.0, 240.0, 480.0, 960.0]
+        auxiliary: true
+      frame_duration:
+        mode: frame
+        window_s: 960.0
+        latency_s: 5.0
+        values_s: [60.0, 120.0, 240.0]
+        auxiliary: false
+      frame_latency:
+        mode: frame
+        interval_s: 240.0
+        window_s: 960.0
+        values_s: [0.0, 5.0, 15.0, 30.0, 60.0]
+        auxiliary: false
+      noise:
+        mode: point
+        interval_s: 10.0
+        window_s: 240.0
+        latency_s: 5.0
+        values_s: [0.5, 0.75, 1.0, 1.5]
+        auxiliary: true
+
+  # Offline prior calibration: four completed prior experiments per
+  # instrument/declared baseline level.  These runs are disjoint from the
+  # development and evaluation groups and from the current run.
+  prior_calibration:
+    n_replicates: 4
+    protocols: [P1, P2, P3, P6]
+    mode: point
+    interval_s: 1.0
+    window_s: 960.0
+    latency_s: 0.5
+    sample_noise_std_nm: [0.75, 0.75]
+    reference_noise_std_nm: 0.0
+    duration_s: 960.0
+    broad_prior_std: 10.0
+
+  # Scalar-only adaptation and fallback.  The A1 frozen rule is the primary
+  # baseline.  Candidate rules are evaluated only on development groups.
+  adaptation:
+    a_prior_mean_nominal: 1.0
+    a_prior_std: 0.5
+    min_abs_a_update: 0.4
+    min_independent_contrasts: 1
+    max_conditional_se_a: 0.5
+    max_abs_a_deviation: 3.0
+    primary_rule: A1_frozen
+    candidate_rules:
+      - name: A1_frozen
+        min_independent_contrasts: 1
+        max_conditional_se_a: 0.5
+        min_abs_a_update: 0.4
+        max_abs_a_deviation: 3.0
+        max_latest_release_age_s: null
+        max_normalized_residual: null
+      - name: two_contrast
+        min_independent_contrasts: 2
+        max_conditional_se_a: 0.5
+        min_abs_a_update: 0.4
+        max_abs_a_deviation: 3.0
+        max_latest_release_age_s: null
+        max_normalized_residual: null
+      - name: se_025
+        min_independent_contrasts: 1
+        max_conditional_se_a: 0.25
+        min_abs_a_update: 0.4
+        max_abs_a_deviation: 3.0
+        max_latest_release_age_s: null
+        max_normalized_residual: null
+      - name: age_240
+        min_independent_contrasts: 1
+        max_conditional_se_a: 0.5
+        min_abs_a_update: 0.4
+        max_abs_a_deviation: 3.0
+        max_latest_release_age_s: 240.0
+        max_normalized_residual: null
+      - name: consistency_1p5
+        min_independent_contrasts: 1
+        max_conditional_se_a: 0.5
+        min_abs_a_update: 0.4
+        max_abs_a_deviation: 3.0
+        max_latest_release_age_s: null
+        max_normalized_residual: 1.5
+      - name: two_contrast_se_025
+        min_independent_contrasts: 2
+        max_conditional_se_a: 0.25
+        min_abs_a_update: 0.4
+        max_abs_a_deviation: 3.0
+        max_latest_release_age_s: null
+        max_normalized_residual: null
+
+  # Development-only acceptance-rule selection.  The safety constraint uses
+  # the nominal matched control; coverage is the F2 acceptance fraction on the
+  # primary development stability suite.  Objective comparisons are averaged.
+  rule_selection:
+    measurement: primary
+    safety_comparisons:
+      - safety_F2_vs_F0_nominal_frame_I0
+      - safety_F3_vs_F1_nominal_frame_all
+      - safety_F3_vs_F1_matched_base_all
+    max_matched_degradation_nm: 0.05
+    min_coverage: 0.25
+    objective_comparisons:
+      - primary_F2_vs_F0_stable_stronger_frame
+      - secondary_F3_vs_F1_run_to_run_nominal_frame
+      - secondary_F3_vs_F1_slow_nominal_frame
+    tie_break: coverage
+
+  strategies:
+    - F0_nominal
+    - F1_prior
+    - F2_online_nominal
+    - F3_online_prior
+    - F4_persistence
+    - F4_constant_velocity
+    - M3_matched_base
+
+  # Pre-specified primary comparisons.  The first two are primary and the rest
+  # are secondary/confirmatory.  The primary metric is pixel-time XY RMSE.
+  primary_metric: pixel_rmse_xy_nm
+  comparisons:
+    - name: primary_F2_vs_F0_stable_stronger_frame
+      baseline: F0_nominal
+      candidate: F2_online_nominal
+      category: stable
+      level: stronger
+      measurement: primary
+      label: primary
+    - name: primary_F2_vs_F0_stable_stronger_aux
+      baseline: F0_nominal
+      candidate: F2_online_nominal
+      category: stable
+      level: stronger
+      measurement: auxiliary
+      label: primary
+    - name: primary_F3_vs_F1_stable_nominal_frame
+      baseline: F1_prior
+      candidate: F3_online_prior
+      category: stable
+      level: nominal
+      measurement: primary
+      label: primary
+    - name: secondary_F3_vs_F1_run_to_run_nominal_frame
+      baseline: F1_prior
+      candidate: F3_online_prior
+      category: run_to_run
+      level: nominal
+      measurement: primary
+      label: secondary
+    - name: secondary_F3_vs_F1_slow_nominal_frame
+      baseline: F1_prior
+      candidate: F3_online_prior
+      category: slow
+      level: nominal
+      measurement: primary
+      label: secondary
+    - name: secondary_F3_vs_F1_abrupt_pre_nominal_frame
+      baseline: F1_prior
+      candidate: F3_online_prior
+      category: abrupt
+      subcategory: pre
+      level: nominal
+      measurement: primary
+      label: secondary
+    - name: secondary_F3_vs_F1_abrupt_post_nominal_frame
+      baseline: F1_prior
+      candidate: F3_online_prior
+      category: abrupt
+      subcategory: post
+      level: nominal
+      measurement: primary
+      label: secondary
+    - name: safety_F2_vs_F0_nominal_frame_I0
+      baseline: F0_nominal
+      candidate: F2_online_nominal
+      category: stable
+      level: nominal
+      measurement: primary
+      instrument_filter: I0
+      label: safety
+    - name: safety_F3_vs_F1_nominal_frame_all
+      baseline: F1_prior
+      candidate: F3_online_prior
+      category: stable
+      level: nominal
+      measurement: primary
+      instrument_filter: all
+      label: safety
+    - name: safety_F3_vs_F1_matched_base_all
+      baseline: M3_matched_base
+      candidate: F3_online_prior
+      category: stable
+      level: matched
+      measurement: primary
+      instrument_filter: all
+      label: safety
+    - name: safety_F2_vs_F0_nominal_frame
+      baseline: F0_nominal
+      candidate: F2_online_nominal
+      category: stable
+      level: nominal
+      measurement: primary
+      instrument_filter: all
+      label: stress
+    - name: safety_F2_vs_F0_weak_frame_I0
+      baseline: F0_nominal
+      candidate: F2_online_nominal
+      category: stable
+      level: weak
+      measurement: primary
+      instrument_filter: I0
+      label: safety
+    - name: safety_F3_vs_F1_weak_frame_all
+      baseline: F1_prior
+      candidate: F3_online_prior
+      category: stable
+      level: weak
+      measurement: primary
+      instrument_filter: all
+      label: safety
+    - name: safety_F2_vs_F0_matched_frame
+      baseline: F0_nominal
+      candidate: F2_online_nominal
+      category: stable
+      level: matched
+      measurement: primary
+      label: safety
+    - name: safety_F2_vs_M3_matched_frame
+      baseline: M3_matched_base
+      candidate: F2_online_nominal
+      category: stable
+      level: matched
+      measurement: primary
+      label: safety
+    - name: safety_F2_vs_M3_weak_frame
+      baseline: M3_matched_base
+      candidate: F2_online_nominal
+      category: stable
+      level: weak
+      measurement: primary
+      label: safety
+    - name: safety_F1_vs_F0_matched_frame
+      baseline: F0_nominal
+      candidate: F1_prior
+      category: stable
+      level: matched
+      measurement: primary
+      label: safety
+    - name: safety_F1_vs_F0_nominal_frame
+      baseline: F0_nominal
+      candidate: F1_prior
+      category: stable
+      level: nominal
+      measurement: primary
+      label: safety
+
+  bootstrap:
+    replicates: 2000
+    seed: 203302
+    confidence: 0.95
+
+  thresholds:
+    provisional_min_improvement_nm: 0.1
+    provisional_matched_degradation_nm: 0.05
+    sensitivity_nm: [0.05, 0.1, 0.2, 0.3, 0.5]
+    sensitivity_pixels: [0.02, 0.05, 0.1, 0.2, 0.5]
+
+  application:
+    fovs_nm: [100.0, 250.0, 500.0, 1000.0]
+    feature_variants: [nominal, small, large]
+    n_image_groups: 4
+    image_scan_pixels: 192
+    z_fallback: M3
+    note: "Pixel-equivalent displacement is a conversion, not an image-registration accuracy claim."
+
+  operating_regime:
+    min_groups_per_cell: 3
+    mismatch_levels: [matched, weak, nominal, stronger]
+    observation_count_bins: [1, 2, 3, 5, 10, 20, 50, 100, 300]
+    observation_age_bins_s: [0, 10, 60, 120, 240, 480, 960]
+    instrument_variation: [I0, variant]
+    note: "Cells with fewer than the minimum number of groups are marked insufficient; no interpolation is used."
+
+  modes:
+    quick:
+      n_groups: 2
+      n_instruments: 2
+      include_timing: false
+      include_stability: true
+      include_application: false
+      include_prior: false
+    pilot:
+      n_groups: 6
+      n_instruments: 6
+      include_timing: true
+      include_stability: true
+      include_application: false
+      include_prior: true
+    evaluation:
+      n_groups: 30
+      n_instruments: 6
+      include_timing: false
+      include_stability: true
+      include_application: true
+      include_prior: true
+    analysis:
+      n_groups: 0
+      n_instruments: 0
+      include_timing: false
+      include_stability: false
+      include_application: true
+      include_prior: false

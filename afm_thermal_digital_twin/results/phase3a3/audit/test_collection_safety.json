@@ -1,0 +1,19 @@
+{
+  "command": "..\\.venv\\Scripts\\python.exe -m pytest tests -q -k \"not sealed\"",
+  "canonical_command": "pytest tests -q -k \"not sealed\"",
+  "collection_safe": true,
+  "sealed_protocol_file_opened": false,
+  "sealed_protocol_file_hashed": false,
+  "source_inspection": [
+    "tests/test_phase3a.py imports load_sealed_protocol_payload at module import, but the only call is inside test_phase3_config_and_sealed_design_are_readable; importing the module does not call the function.",
+    "The test name contains 'sealed' and is deselected by -k 'not sealed'; no keyword-only assumption is used: the source was inspected first.",
+    "tests/conftest.py contains no sealed-protocol reference.",
+    "src/phase3_pipeline.py imports the lazy loader but does not call it at module import.",
+    "src/phase3_simulation.py imports the lazy loader only inside a function body, not at module import.",
+    "No Phase 3A.3 module imports or calls load_sealed_protocol_payload."
+  ],
+  "sealed_readability_test": "test_phase3_config_and_sealed_design_are_readable",
+  "sealed_readability_test_executed": false,
+  "reason": "The sealed protocol must not be opened, executed, hashed, copied, summarized, or used.",
+  "note": "This record records source inspection, not a content inspection of the sealed protocol."
+}

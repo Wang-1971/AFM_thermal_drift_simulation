@@ -1,0 +1,9 @@
+{
+  "group_id": "temperature_coupling|G000",
+  "run_id": "temperature_coupling|G000|high",
+  "image_rmse_M3_nm": 0.21159994487022535,
+  "image_rmse_TCpl_nominal_nm": 0.1996545989473892,
+  "z_source": "M3 frozen Z prediction for both images; TCpl_nominal was fitted from XY-only observations and has no identified Z interaction",
+  "valid_fraction": 1.0,
+  "note": "predicted distorted images, not corrected or restored images"
+}

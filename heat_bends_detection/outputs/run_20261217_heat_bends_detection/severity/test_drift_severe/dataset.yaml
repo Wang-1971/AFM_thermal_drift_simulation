@@ -1,0 +1,9 @@
+train: images/test
+val: images/test
+test: images/test
+nc: 4
+names:
+- rectangle
+- circle
+- triangle
+- hexagon

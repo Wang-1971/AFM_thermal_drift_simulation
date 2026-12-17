@@ -1,0 +1,303 @@
+{
+  "parameterization_dimension": 21,
+  "active_sensor_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "active_axes": [
+    "x",
+    "y",
+    "z"
+  ],
+  "reference_protocol": "P1",
+  "scores": [
+    {
+      "protocol_name": "P1",
+      "duration_s": 1860.0,
+      "peak_temperature_C": 45.0,
+      "identifiable_rank": 21,
+      "n_parameters": 21,
+      "singular_values": [
+        27266.560984719075,
+        7434.469419670518,
+        7279.102492525558,
+        6944.416561030022,
+        5014.05155132454,
+        4132.993492620674,
+        2948.3035750793397,
+        2809.971529371334,
+        1579.5601431306961,
+        1463.8626300220637,
+        1298.2189846986519,
+        876.4866073597057,
+        362.17906126777814,
+        290.96280844968555,
+        199.08420792888577,
+        75.2099796375372,
+        28.516776452099162,
+        11.13682405941158,
+        3.3298234050517843,
+        1.9597170049679864,
+        0.602706712290201
+      ],
+      "min_informative_singular_value": 0.602706712290201,
+      "log_determinant_information": 253.10064521699883,
+      "a_optimality_trace_inverse": 3.1129743833442296,
+      "expected_drift_prediction_std_nm": {
+        "x": 0.040843894906340675,
+        "y": 0.041308270328107265,
+        "z": 0.01119928086262614
+      },
+      "expected_drift_prediction_rms_std_nm": 0.0341566042440803,
+      "within_duration_constraint": true,
+      "within_temperature_constraint": true,
+      "metadata": {
+        "rank_tolerance": 0.03552014899479354,
+        "identifiable_rank_note": "D- and A-optimality use only singular values above the numerical rank tolerance; singular directions are not inverted.",
+        "expected_drift_note": "Local linear propagation from the retained FIM inverse into a fixed reference protocol; it is not a full nonlinear predictive distribution."
+      }
+    },
+    {
+      "protocol_name": "P2",
+      "duration_s": 2280.0,
+      "peak_temperature_C": 45.0,
+      "identifiable_rank": 21,
+      "n_parameters": 21,
+      "singular_values": [
+        31263.67769697337,
+        8470.673664422553,
+        8338.363800087001,
+        6673.70818227562,
+        4457.060557029727,
+        3629.468131943024,
+        2498.73839888721,
+        2403.2613141224983,
+        1614.0787309778443,
+        1358.3563715556818,
+        1238.9795556112551,
+        824.922948460476,
+        332.7880524156264,
+        219.67425343317564,
+        154.18390480912373,
+        56.36051147771593,
+        19.99275282341476,
+        8.251410169903155,
+        2.2475786514653233,
+        1.2940930202177026,
+        0.36517352959768123
+      ],
+      "min_informative_singular_value": 0.36517352959768123,
+      "log_determinant_information": 246.61965039103507,
+      "a_optimality_trace_inverse": 8.31163285897168,
+      "expected_drift_prediction_std_nm": {
+        "x": 0.05287392078179576,
+        "y": 0.0535683264189482,
+        "z": 0.01481145562428958
+      },
+      "expected_drift_prediction_rms_std_nm": 0.04428918721267038,
+      "within_duration_constraint": true,
+      "within_temperature_constraint": true,
+      "metadata": {
+        "rank_tolerance": 0.04991871417875738,
+        "identifiable_rank_note": "D- and A-optimality use only singular values above the numerical rank tolerance; singular directions are not inverted.",
+        "expected_drift_note": "Local linear propagation from the retained FIM inverse into a fixed reference protocol; it is not a full nonlinear predictive distribution."
+      }
+    },
+    {
+      "protocol_name": "P3",
+      "duration_s": 1890.0,
+      "peak_temperature_C": 40.0,
+      "identifiable_rank": 21,
+      "n_parameters": 21,
+      "singular_values": [
+        21926.042360204177,
+        5968.144050426144,
+        5851.950678706599,
+        5415.462943241429,
+        3900.168274059255,
+        3212.5816650111237,
+        2326.4548805937634,
+        2217.194822319209,
+        1254.3252050110182,
+        1154.379958495427,
+        1025.951876233801,
+        690.2838427699639,
+        286.05841266136093,
+        245.7275274707934,
+        162.7609366687144,
+        63.635071867727646,
+        25.505157037122945,
+        9.922784905866246,
+        3.0611421094374456,
+        1.8133561534617992,
+        0.5625926562543334
+      ],
+      "min_informative_singular_value": 0.5625926562543334,
+      "log_determinant_information": 244.99073849664393,
+      "a_optimality_trace_inverse": 3.5822939309872526,
+      "expected_drift_prediction_std_nm": {
+        "x": 0.04963487596973063,
+        "y": 0.050147534280975146,
+        "z": 0.013562559598435641
+      },
+      "expected_drift_prediction_rms_std_nm": 0.04148228187975054,
+      "within_duration_constraint": true,
+      "within_temperature_constraint": true,
+      "metadata": {
+        "rank_tolerance": 0.029023502272202274,
+        "identifiable_rank_note": "D- and A-optimality use only singular values above the numerical rank tolerance; singular directions are not inverted.",
+        "expected_drift_note": "Local linear propagation from the retained FIM inverse into a fixed reference protocol; it is not a full nonlinear predictive distribution."
+      }
+    },
+    {
+      "protocol_name": "P4",
+      "duration_s": 2400.0,
+      "peak_temperature_C": 50.0,
+      "identifiable_rank": 21,
+      "n_parameters": 21,
+      "singular_values": [
+        46928.11475840146,
+        12675.130104434887,
+        12515.465117749007,
+        9210.528751711176,
+        6121.084840664896,
+        4982.444677755902,
+        3472.549741504171,
+        3343.9119547367322,
+        2349.474637427381,
+        1920.244721766932,
+        1752.6831349471424,
+        1143.256339697165,
+        472.0690597955248,
+        358.9304240658768,
+        245.21066872674123,
+        92.29089336824217,
+        35.85228978274764,
+        14.160698975995773,
+        3.8276982949088647,
+        2.157368519701595,
+        0.5575853642373855
+      ],
+      "min_informative_singular_value": 0.5575853642373855,
+      "log_determinant_information": 263.8484118476347,
+      "a_optimality_trace_inverse": 3.505477752141238,
+      "expected_drift_prediction_std_nm": {
+        "x": 0.035756133391314324,
+        "y": 0.03635413566255701,
+        "z": 0.009859205377727652
+      },
+      "expected_drift_prediction_rms_std_nm": 0.029985152912451393,
+      "within_duration_constraint": true,
+      "within_temperature_constraint": true,
+      "metadata": {
+        "rank_tolerance": 0.07887208247444534,
+        "identifiable_rank_note": "D- and A-optimality use only singular values above the numerical rank tolerance; singular directions are not inverted.",
+        "expected_drift_note": "Local linear propagation from the retained FIM inverse into a fixed reference protocol; it is not a full nonlinear predictive distribution."
+      }
+    },
+    {
+      "protocol_name": "P5",
+      "duration_s": 2400.0,
+      "peak_temperature_C": 45.0,
+      "identifiable_rank": 21,
+      "n_parameters": 21,
+      "singular_values": [
+        29667.482016987928,
+        8031.753969480626,
+        7912.60099853975,
+        6252.7005853577575,
+        4187.199130598762,
+        3410.9456769452986,
+        2352.9307540567797,
+        2262.393328590014,
+        1524.3121469640764,
+        1284.726270917845,
+        1170.1305515481909,
+        773.5349252160482,
+        315.55670345341883,
+        213.2951051005755,
+        149.14565510448594,
+        54.73307859648483,
+        18.89405282416058,
+        7.636530866729325,
+        1.9981628480060858,
+        1.1642336614206545,
+        0.32518121233416647
+      ],
+      "min_informative_singular_value": 0.32518121233416647,
+      "log_determinant_information": 243.9772602436881,
+      "a_optimality_trace_inverse": 10.465498321480705,
+      "expected_drift_prediction_std_nm": {
+        "x": 0.056615036783432514,
+        "y": 0.057596969603105626,
+        "z": 0.015905553204973926
+      },
+      "expected_drift_prediction_rms_std_nm": 0.04752423914946542,
+      "within_duration_constraint": true,
+      "within_temperature_constraint": true,
+      "metadata": {
+        "rank_tolerance": 0.04986213702595161,
+        "identifiable_rank_note": "D- and A-optimality use only singular values above the numerical rank tolerance; singular directions are not inverted.",
+        "expected_drift_note": "Local linear propagation from the retained FIM inverse into a fixed reference protocol; it is not a full nonlinear predictive distribution."
+      }
+    },
+    {
+      "protocol_name": "P6",
+      "duration_s": 1800.0,
+      "peak_temperature_C": 48.0,
+      "identifiable_rank": 21,
+      "n_parameters": 21,
+      "singular_values": [
+        29137.873674041744,
+        7917.094781808147,
+        7773.025835017175,
+        6772.99832647675,
+        4691.07478697808,
+        3839.106371219289,
+        2680.890711524964,
+        2563.9179124203665,
+        1534.1749943493217,
+        1346.2202347652171,
+        1215.1669558842586,
+        752.3330704825614,
+        321.9227093180619,
+        206.09248590138654,
+        132.4460540947734,
+        53.6540125166582,
+        16.669642951392646,
+        6.6188268900654155,
+        1.8748363634487286,
+        1.1971189404891853,
+        0.3858357563831181
+      ],
+      "min_informative_singular_value": 0.3858357563831181,
+      "log_determinant_information": 244.5657741669063,
+      "a_optimality_trace_inverse": 7.726456550552547,
+      "expected_drift_prediction_std_nm": {
+        "x": 0.057102535691937906,
+        "y": 0.06112543450386485,
+        "z": 0.015541999693625136
+      },
+      "expected_drift_prediction_rms_std_nm": 0.04912084445600109,
+      "within_duration_constraint": true,
+      "within_temperature_constraint": true,
+      "metadata": {
+        "rank_tolerance": 0.03673411734086443,
+        "identifiable_rank_note": "D- and A-optimality use only singular values above the numerical rank tolerance; singular directions are not inverted.",
+        "expected_drift_note": "Local linear propagation from the retained FIM inverse into a fixed reference protocol; it is not a full nonlinear predictive distribution."
+      }
+    }
+  ],
+  "ranking_lowest_expected_drift_uncertainty": [
+    "P4",
+    "P1",
+    "P3",
+    "P2",
+    "P5",
+    "P6"
+  ],
+  "reference": "P1",
+  "note": "The expected drift-prediction uncertainty is local and conditional on the chosen parameterization and reference protocol. It is not a substitute for an experiment on a real instrument."
+}

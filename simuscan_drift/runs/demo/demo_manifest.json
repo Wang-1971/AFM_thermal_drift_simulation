@@ -1,0 +1,48 @@
+{
+  "package": "simuscan-drift",
+  "version": "0.1.0",
+  "generated_at": "2026-12-17T12:15:12.302630+00:00",
+  "seed": 2025,
+  "source": "runs\\demo\\source",
+  "dataset": "runs\\demo\\dataset",
+  "bank": "runs\\demo\\demo_bank.npz",
+  "counts": {
+    "train": {
+      "source_images": 2,
+      "clean": 2,
+      "drift_variants": 4,
+      "total": 6
+    },
+    "val": {
+      "source_images": 2,
+      "clean": 2,
+      "drift_variants": 2,
+      "total": 4
+    },
+    "test_clean": {
+      "source_images": 2,
+      "clean": 2,
+      "total": 2
+    },
+    "test_drift_mild": {
+      "source_images": 2,
+      "variants_per_image": 1,
+      "total": 2
+    },
+    "test_drift_medium": {
+      "source_images": 2,
+      "variants_per_image": 1,
+      "total": 2
+    },
+    "test_drift_severe": {
+      "source_images": 2,
+      "variants_per_image": 1,
+      "total": 2
+    }
+  },
+  "overlays": {
+    "clean": "runs\\demo\\overlay_clean.png",
+    "drift_medium": "runs\\demo\\overlay_drift_medium.png",
+    "comparison": "runs\\demo\\overlay_comparison.png"
+  }
+}

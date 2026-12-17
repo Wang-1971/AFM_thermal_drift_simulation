@@ -1,0 +1,4 @@
+safety_layer,category,level,candidate,baseline,n_groups,mean_degradation_nm,degradation_upper_95_nm,max_allowed_degradation_nm,safety_pass,i0_mean_improvement_nm,f1_vs_base_gap_nm,candidate_vs_base_gap_nm
+stable_matched,stable,matched,F3_prior_gate,F1_prior,30,0.16713282405833943,0.3408257066175096,0.05,False,0.0,-0.06470820699037022,0.10242461706796921
+stable_weak,stable,weak,F3_prior_gate,F1_prior,30,0.17498038652389566,0.3720331240966828,0.05,False,0.0,-0.5619927722409704,-0.3870123857170748
+stable_nominal,stable,nominal,F3_prior_gate,F1_prior,30,0.19434562064789845,0.39033882349142235,0.05,False,-0.09868976924121989,-1.248639843632718,-1.0542942229848198

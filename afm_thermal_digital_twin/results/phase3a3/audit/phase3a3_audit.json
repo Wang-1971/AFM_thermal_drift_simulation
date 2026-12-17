@@ -1,0 +1,184 @@
+{
+  "phase": "3A.3",
+  "status": "audit_completed",
+  "preservation": {
+    "phase": "3A.3",
+    "kind": "historical_preservation_after",
+    "n_historical_files": 639,
+    "n_missing": 0,
+    "n_changed": 0,
+    "historical_unchanged": true,
+    "missing": [],
+    "changed": [],
+    "n_new_files_in_allowlisted_paths": 10,
+    "new_files": [
+      "notebooks/06_phase3a3_prior_gate.ipynb",
+      "src/phase3a3_analysis.py",
+      "src/phase3a3_audit.py",
+      "src/phase3a3_config.py",
+      "src/phase3a3_gate.py",
+      "src/phase3a3_historical.py",
+      "src/phase3a3_pipeline.py",
+      "src/phase3a3_simulation.py",
+      "src/phase3a3_visualization.py",
+      "tests/test_phase3a3.py"
+    ],
+    "scope": "Only the before-manifest historical files are compared. New Phase 3A.3 source/config/test/notebook/result files are expected and are reported separately. The sealed protocol file is excluded."
+  },
+  "cache_audit": {
+    "phase": "3A.3",
+    "history_aware_temperature_cache": {
+      "different_histories_produce_distinct_contexts": true,
+      "different_history_theta_max_abs_difference": 0.036958734891235946,
+      "cached_vs_uncached_history1_max_abs_difference": 0.0,
+      "cached_vs_uncached_history2_max_abs_difference": 0.0,
+      "cached_vs_uncached_equivalent": true,
+      "repeat_same_history_identical": true,
+      "cache_hits": 1,
+      "cache_misses": 2
+    },
+    "note": "Phase 3A.3 uses the history-aware content-addressed caches or disables caching. This audit compares enabled and disabled caches for the new E1 program and two different temperature histories.",
+    "sealed_protocols_accessed": false
+  },
+  "historical_phase3a2": {
+    "n_comparisons_recomputed": 18,
+    "all_reported_means_reproduced": true,
+    "shared_random_factors": {
+      "n_groups": 30,
+      "n_instruments": 6,
+      "n_protocols": 5,
+      "protocols_per_instrument": {
+        "EVA_V1": 5,
+        "EVA_V2": 5,
+        "EVA_V3": 5,
+        "EVA_V4": 5,
+        "EVA_V5": 5,
+        "I0": 5
+      },
+      "instruments_per_protocol": {
+        "P1": 6,
+        "P2": 6,
+        "P3": 6,
+        "P4": 6,
+        "P6": 6
+      },
+      "crossed_instrument_protocol": true,
+      "unique_group_seed_counts": {
+        "temperature_seed": 30,
+        "sample_seed": 30,
+        "reference_seed": 30
+      },
+      "noise_seeds_unique_per_group": true,
+      "instrument_shared_within_instrument": true,
+      "protocol_shared_within_protocol": true,
+      "protocol_program_fixed": true,
+      "i0_groups": 5,
+      "shared_random_factors_note": "Groups are crossed by random instrument realization and fixed protocol program. Within an instrument, thermal/coupling realization is shared; within a protocol, the program implementation is shared. Noise and truth seeds are group-specific. The 30 groups are not independent replicates of both factors."
+    },
+    "f3_a1_acceptance": {
+      "scenario": "Phase 3A.2 stable category, primary frame, four strength levels",
+      "n_runs": 120,
+      "n_groups": 30,
+      "n_strength_levels": 4,
+      "n_accepted": 8,
+      "acceptance_rate": 0.06666666666666667,
+      "mean_error_accepted_nm": 1.2333295564400288,
+      "mean_error_fallback_nm": 0.5892695422728728,
+      "mean_error_all_nm": 0.6322068765506831,
+      "reported_summary": [
+        {
+          "strategy": "F2_online_nominal",
+          "baseline_strategy": "F0_nominal",
+          "n_runs": 120,
+          "acceptance_fraction": 0.36666666666666664,
+          "fallback_fraction": 0.6333333333333333,
+          "mean_error_accepted_nm": 0.7883287044392738,
+          "mean_error_fallback_nm": 0.8510295357256732,
+          "overall_mean_error_nm": 0.8280392309206602,
+          "mean_baseline_error_nm": 1.2351779470272795,
+          "matched_i0_nominal_mean_error_nm": 0.031154111796920424,
+          "matched_i0_nominal_degradation_nm": 0.0,
+          "weak_i0_mean_degradation_nm": 0.0,
+          "harmful_frequency": 0.03333333333333333,
+          "mean_harmful_magnitude_nm": 0.4794752268302683
+        },
+        {
+          "strategy": "F3_online_prior",
+          "baseline_strategy": "F1_prior",
+          "n_runs": 120,
+          "acceptance_fraction": 0.06666666666666667,
+          "fallback_fraction": 0.9333333333333333,
+          "mean_error_accepted_nm": 1.2333295564400288,
+          "mean_error_fallback_nm": 0.5892695422728728,
+          "overall_mean_error_nm": 0.6322068765506831,
+          "mean_baseline_error_nm": 0.6127671601450431,
+          "matched_i0_nominal_mean_error_nm": 0.031348216167607995,
+          "matched_i0_nominal_degradation_nm": 0.0,
+          "weak_i0_mean_degradation_nm": 0.0,
+          "harmful_frequency": 0.03333333333333333,
+          "mean_harmful_magnitude_nm": 0.9662977356060134
+        }
+      ],
+      "note": "Accepted/fallback errors are subset means over the 120 stable primary-frame runs, not over the stable nominal level alone. This is the denominator of the 6.7% A1/F3 acceptance figure."
+    },
+    "recompute_vs_rerun": "All numbers here are recomputed from stored Phase 3A.2 artifacts. No Phase 3A.2 simulation, evaluation, or sealed protocol was rerun."
+  },
+  "phase3a2_audit": {
+    "phase3a1_reproduction_pass": true,
+    "original_phase3a_outputs_preserved": true,
+    "sealed_protocols_accessed": false
+  },
+  "phase3a1_audit": {
+    "reproduction_pass": true,
+    "original_results_unchanged": true,
+    "sealed_protocols_accessed": false
+  },
+  "test_collection_safety": {
+    "command": "..\\.venv\\Scripts\\python.exe -m pytest tests -q -k \"not sealed\"",
+    "canonical_command": "pytest tests -q -k \"not sealed\"",
+    "collection_safe": true,
+    "sealed_protocol_file_opened": false,
+    "sealed_protocol_file_hashed": false,
+    "source_inspection": [
+      "tests/test_phase3a.py imports load_sealed_protocol_payload at module import, but the only call is inside test_phase3_config_and_sealed_design_are_readable; importing the module does not call the function.",
+      "The test name contains 'sealed' and is deselected by -k 'not sealed'; no keyword-only assumption is used: the source was inspected first.",
+      "tests/conftest.py contains no sealed-protocol reference.",
+      "src/phase3_pipeline.py imports the lazy loader but does not call it at module import.",
+      "src/phase3_simulation.py imports the lazy loader only inside a function body, not at module import.",
+      "No Phase 3A.3 module imports or calls load_sealed_protocol_payload."
+    ],
+    "sealed_readability_test": "test_phase3_config_and_sealed_design_are_readable",
+    "sealed_readability_test_executed": false,
+    "reason": "The sealed protocol must not be opened, executed, hashed, copied, summarized, or used.",
+    "note": "This record records source inspection, not a content inspection of the sealed protocol."
+  },
+  "test_result": {
+    "status": "executed",
+    "passed": 157,
+    "failed": 0,
+    "skipped": 0,
+    "deselected": 1,
+    "legacy_tests_preserved": 122,
+    "legacy_tests_executed": 121,
+    "legacy_tests_deselected": 1,
+    "legacy_deselect_reason": "The single pre-existing Phase 3A sealed-protocol readability test is deliberately not executed because the sealed protocol file must not be opened.",
+    "new_phase3a1_tests": 12,
+    "new_phase3a2_tests": 13,
+    "new_phase3a3_tests": 11,
+    "sealed_readability_tests_executed": 0,
+    "note": "The final non-sealed suite was actually executed; the count is not prefilled.",
+    "new_phase3a1_tests_passed": 12,
+    "new_phase3a2_tests_passed": 13,
+    "new_phase3a3_tests_passed": 11
+  },
+  "scope": {
+    "sealed_protocols_accessed": false,
+    "neural_network_trained": false,
+    "scan_correction": false,
+    "active_feedback": false,
+    "phase3b_started": false,
+    "phase3c_started": false,
+    "ridge_reopened": false,
+    "synthetic_only": true
+  }
+}

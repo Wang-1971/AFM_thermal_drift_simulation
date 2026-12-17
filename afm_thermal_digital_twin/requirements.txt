@@ -1,0 +1,14 @@
+# Core forward-simulation and plotting dependencies
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pandas>=2.0
+PyYAML>=6.0
+
+# Numerical verification
+pytest>=8.0
+
+# Reproducible notebook execution (the notebook itself imports from src)
+nbformat>=5.9
+nbclient>=0.9
+ipykernel>=6.0

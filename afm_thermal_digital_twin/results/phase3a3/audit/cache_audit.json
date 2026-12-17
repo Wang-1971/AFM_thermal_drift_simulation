@@ -1,0 +1,15 @@
+{
+  "phase": "3A.3",
+  "history_aware_temperature_cache": {
+    "different_histories_produce_distinct_contexts": true,
+    "different_history_theta_max_abs_difference": 0.036958734891235946,
+    "cached_vs_uncached_history1_max_abs_difference": 0.0,
+    "cached_vs_uncached_history2_max_abs_difference": 0.0,
+    "cached_vs_uncached_equivalent": true,
+    "repeat_same_history_identical": true,
+    "cache_hits": 1,
+    "cache_misses": 2
+  },
+  "note": "Phase 3A.3 uses the history-aware content-addressed caches or disables caching. This audit compares enabled and disabled caches for the new E1 program and two different temperature histories.",
+  "sealed_protocols_accessed": false
+}

@@ -1,0 +1,13 @@
+{
+  "phase": "3A",
+  "mode": "pilot",
+  "stage": "3a",
+  "status": "executed",
+  "results_directory": "results\\phase3\\3a",
+  "started_unix_s": 1797428461.7900946,
+  "runtime_s": 39.60687190000317,
+  "sealed_final_protocols_executed": false,
+  "legacy_results_modified": false,
+  "neural_networks_trained": false,
+  "notes": "Phase 3B/3C were not executed. The final confirmation protocols were hashed and left sealed."
+}

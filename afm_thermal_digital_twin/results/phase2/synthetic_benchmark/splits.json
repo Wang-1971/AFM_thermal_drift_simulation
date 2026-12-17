@@ -1,0 +1,15 @@
+{
+  "calibration_protocols": [
+    "P1",
+    "P2",
+    "P3",
+    "P6"
+  ],
+  "validation_protocols": [
+    "P4"
+  ],
+  "test_protocols": [
+    "P5"
+  ],
+  "split_unit": "complete protocol run"
+}

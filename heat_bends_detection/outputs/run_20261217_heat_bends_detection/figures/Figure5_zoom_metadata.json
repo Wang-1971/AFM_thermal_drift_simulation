@@ -1,0 +1,35 @@
+{
+  "origin": "newly_computed_zoom_crop_for_visualization_only",
+  "source_image_id": "000040",
+  "crop_xyxy_px": [
+    0,
+    40,
+    240,
+    340
+  ],
+  "crop_width_px": 240,
+  "crop_height_px": 300,
+  "n_fully_contained_clean_objects": 5,
+  "object_indices": [
+    "0",
+    "1",
+    "2",
+    "6",
+    "7"
+  ],
+  "object_class_ids": [
+    1,
+    1,
+    0,
+    3,
+    3
+  ],
+  "mean_drift_A_px": 16.229060851024816,
+  "mean_drift_B_px": 11.639626579232761,
+  "rule": "Candidate crops on a fixed grid; require fully contained clean reference objects with the configured margin; maximize object count and mean XY drift magnitude; break ties by top-left position. Model predictions are not used.",
+  "candidate_grid_px": 8,
+  "object_margin_px": 4.0,
+  "min_objects": 3,
+  "display_conf": 0.5,
+  "used_for_metrics": false
+}

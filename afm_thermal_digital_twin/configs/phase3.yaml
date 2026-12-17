@@ -1,0 +1,62 @@
+# Phase 3 development benchmark configuration.
+#
+# All values are synthetic design choices. They are not measured instrument
+# specifications or application-derived performance requirements. Phase 3A uses
+# the development protocols P1--P4 and P6. P5 is not used for the 3A decision
+# because it was already inspected in Phase 2. The final confirmation protocols
+# are defined separately in phase3_sealed_protocols.yaml and are not executed
+# by Stage 3A.
+
+phase3a:
+  random_seed: 202703
+  t0_s: 960.0
+  frame_time_s: 240.0
+  horizons_s: [10.0, 30.0, 60.0, 120.0, 240.0]
+  calibration_protocols: [P1, P2, P3, P6]
+  # Cycled across independent development groups. P4 is protocol-held-out from
+  # the Phase 3 temperature-coupling calibration.
+  development_protocol_cycle: [P1, P2, P3, P4, P6]
+  paired_protocol: P4
+  transfer_protocol: P4
+  transfer_instruments: [I1, I2]
+  temperature_coupling_groups_1_per_K:
+    low: 0.0025
+    nominal: 0.005
+    high: 0.01
+  matched_temperature_coupling_1_per_K: 0.0
+  temperature_calibration_group: nominal
+  paired_a_K: 0.1
+  paired_L_s: 120.0
+  paired_noise_scales: [0.5, 1.0, 1.5]
+  paired_secondary_instrument: I0
+  n_calibration_replicates: 2
+  temperature_noise_std_C: 0.035
+  xy_noise_std_nm: [0.75, 0.75]
+  dense_xy_latency_s: 0.5
+  sparse_frame_time_s: 240.0
+  sparse_xy_latency_s: 5.0
+  temperature_latency_s: 0.0
+  observer_window_s: 120.0
+  observer_prior_std_K: 0.25
+  observer_max_abs_prior_sd: 6.0
+  observer_prior_sensitivity_K: [0.1, 0.25, 1.0]
+  holder_kf_prior_std_C: 0.5
+  holder_kf_process_noise_C: 0.0
+  temperature_ridge_alphas: [1.0e-10, 1.0e-8, 1.0e-6, 1.0e-4, 1.0e-2, 0.1, 1.0, 10.0]
+  bootstrap_replicates: 2000
+  bootstrap_seed: 202704
+  bootstrap_confidence: 0.95
+  practical_improvement_threshold_nm: 0.1
+  research_precision_half_width_nm: 0.05
+  modes:
+    quick:
+      n_groups: 2
+      n_transfer_groups: 2
+    pilot:
+      n_groups: 10
+      n_transfer_groups: 10
+    research:
+      # Sized from the pilot paired-difference SD and the pre-specified
+      # 0.05 nm half-width target; see results/phase3/3a/replication_plan.json.
+      n_groups: 120
+      n_transfer_groups: 120

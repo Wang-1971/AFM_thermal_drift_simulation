@@ -1,0 +1,2 @@
+initialization,train_images,val_images,clean_exposures_per_source_per_epoch,epochs,batch,freeze,seed,device,amp,workers,mosaic,best_weights,best_weights_sha256,selection
+../../SimuScan-AFMtools/AppAutomatitation/models/geometric.pt,168,16,3,3,8,10,2025,cpu,False,0,0.0,outputs/run_20261217_heat_bends_detection/clean_control/train/quick/weights/best.pt,b9a37f546996c516dc35536819ebb2bab77eb0d9cde6a29f34447c713ade02d4,Ultralytics best.pt on the same validation set used by the drift arm

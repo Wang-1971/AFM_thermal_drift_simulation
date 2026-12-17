@@ -1,0 +1,244 @@
+{
+  "method": "varpro",
+  "tau_hat_s": [
+    64.5372914205154,
+    62.60129188827779,
+    90.80119003763876,
+    100.70059189711473
+  ],
+  "tau_frame_hat_s": 410.886634851332,
+  "tau_scanner_hat_s": 188.16742140773985,
+  "coupling_nm_per_K": [
+    [
+      9.224145533164533,
+      25.15424841182025,
+      1.2499554434307358,
+      -10.091203107940805,
+      -3.282123741551117
+    ],
+    [
+      -6.388586440477604,
+      -1.4547031194033018,
+      15.13168019930211,
+      11.086733274672506,
+      2.9743227777361585
+    ],
+    [
+      0.7962899834624587,
+      1.8126448656191783,
+      0.028067733072762256,
+      -0.5483230263435888,
+      -0.6603088284742545
+    ]
+  ],
+  "coupling_std_nm_per_K": null,
+  "active_sensor_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "active_tau_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "estimated_axes": [
+    "x",
+    "y",
+    "z"
+  ],
+  "convergence": {
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "cost": 27367.04946129312,
+    "nfev": 6,
+    "optimality": 0.0109228979247331
+  },
+  "per_start": [
+    {
+      "start_index": 0,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "cost": 27367.04946129312,
+      "nfev": 6,
+      "initial_guess_s": [
+        27.999999999999996,
+        56.00000000000002,
+        80.00000000000004,
+        119.99999999999997,
+        336.0,
+        167.99999999999997
+      ],
+      "estimated_s": [
+        64.5372914205154,
+        62.60129188827779,
+        90.80119003763876,
+        100.70059189711473
+      ],
+      "tau_frame_s": 410.886634851332,
+      "tau_scanner_s": 188.16742140773985,
+      "runtime_s": 4.968350099996314,
+      "error": null
+    },
+    {
+      "start_index": 1,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "cost": 27367.049461342165,
+      "nfev": 6,
+      "initial_guess_s": [
+        34.99999999999999,
+        70.00000000000003,
+        100.00000000000004,
+        149.99999999999997,
+        419.99999999999994,
+        209.99999999999994
+      ],
+      "estimated_s": [
+        64.53729139947598,
+        62.60129190159609,
+        90.8011900406953,
+        100.70059190072588
+      ],
+      "tau_frame_s": 410.88843030407895,
+      "tau_scanner_s": 188.17260623101322,
+      "runtime_s": 4.689577700002701,
+      "error": null
+    },
+    {
+      "start_index": 2,
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "cost": 27367.04946129493,
+      "nfev": 8,
+      "initial_guess_s": [
+        41.999999999999986,
+        84.00000000000006,
+        120.00000000000009,
+        180.0,
+        504.00000000000006,
+        252.00000000000003
+      ],
+      "estimated_s": [
+        64.53729141468119,
+        62.6012918923355,
+        90.80119002580548,
+        100.70059189795539
+      ],
+      "tau_frame_s": 410.88677926645437,
+      "tau_scanner_s": 188.1678678373681,
+      "runtime_s": 6.722470599997905,
+      "error": null
+    }
+  ],
+  "temperature_residual_statistics": {
+    "n": 31336,
+    "mean_C": 4.902866159529329e-05,
+    "std_C": 0.03486880463055555,
+    "rms_C": 0.03486828272624936,
+    "median_C": 8.515877108905556e-05,
+    "p05_C": -0.05713561758597674,
+    "p95_C": 0.05749781290222877,
+    "lag1_autocorrelation": -0.004368923629515275
+  },
+  "drift_residual_statistics": {
+    "x": {
+      "n": 7834,
+      "mean_C": 0.0003117693357809953,
+      "std_C": 0.7596832117052943,
+      "rms_C": 0.7596347878448103,
+      "median_C": 0.014932914146890575,
+      "p05_C": -1.251400407301441,
+      "p95_C": 1.2533627881382576,
+      "lag1_autocorrelation": 0.008166930095692384
+    },
+    "y": {
+      "n": 7834,
+      "mean_C": 0.002299168721230242,
+      "std_C": 0.7508051890437815,
+      "rms_C": 0.7507607884121998,
+      "median_C": 0.0029291482117299594,
+      "p05_C": -1.2197730238530076,
+      "p95_C": 1.2339894835257894,
+      "lag1_autocorrelation": -0.009446138099660113
+    },
+    "z": {
+      "n": 7834,
+      "mean_C": -0.0005648269660375374,
+      "std_C": 0.19889876638166665,
+      "rms_C": 0.1988868734301978,
+      "median_C": -0.0011629294207764485,
+      "p05_C": -0.32890892886378753,
+      "p95_C": 0.3234380375681972,
+      "lag1_autocorrelation": -0.02334747564640976
+    }
+  },
+  "runtime_s": 16.380441899993457,
+  "success": true,
+  "regularization": {
+    "lambda_d": 1.0,
+    "lambda_r": 1e-06,
+    "scale_nm_per_K": 1.0
+  },
+  "metadata": {
+    "method": "varpro",
+    "active_sensor_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "active_tau_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "estimated_axes": [
+      "x",
+      "y",
+      "z"
+    ],
+    "parameterization": {
+      "thermal": "four holder time constants plus frame and scanner time constants",
+      "hidden_tau_frame_s": 410.886634851332,
+      "hidden_tau_scanner_s": 188.16742140773985,
+      "hidden_gains": {
+        "frame": 0.45,
+        "scanner": 0.75
+      },
+      "coupling": "rows for observed drift axes only; unobserved rows are NaN"
+    },
+    "identifiability_decision": "Hidden gains are fixed to nominal to remove the gain-coupling scaling degeneracy. Hidden time constants are estimated jointly when drift observations are available and the local FIM supports them. This is a chosen identifiable parameterization, not a claim that hidden parameters are known for a real instrument.",
+    "regularization_note": "Weak Gaussian prior on coupling coefficients toward the nominal B. The regularization residual is included in the variable-projection objective.",
+    "b_prior": [
+      [
+        9.0,
+        18.0,
+        2.0,
+        -13.0,
+        -4.0
+      ],
+      [
+        -5.0,
+        -2.0,
+        14.0,
+        8.0,
+        3.0
+      ],
+      [
+        0.75,
+        0.08,
+        0.1,
+        -0.45,
+        -0.8
+      ]
+    ]
+  }
+}

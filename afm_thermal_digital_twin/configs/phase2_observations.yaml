@@ -1,0 +1,38 @@
+# Phase 2 observation-model and data-interface settings.
+# Measurement noise values are illustrative simulation settings, not measured
+# HS-AFM specifications.
+
+sampling_interval_s: 1.0
+
+sensors:
+  indices: [0, 1, 2, 3]
+  noise_std_C: 0.035
+  biases_C: [0.0, 0.0, 0.0, 0.0]
+
+drift:
+  axes: [x, y, z]
+  noise_std_nm: [0.75, 0.75, 0.20]
+  sign_convention: sampling_coordinate
+  registration_to_sampling_signs: [-1.0, -1.0, 1.0]
+  observation_mode: instantaneous
+  drift_reference_time_s: 0.0
+
+coordinate_transform:
+  rotation_deg: 0.0
+  axis_permutation: [0, 1, 2]
+  axis_signs: [1.0, 1.0, 1.0]
+  scale: [1.0, 1.0, 1.0]
+  offset_nm: [0.0, 0.0, 0.0]
+
+data_availability:
+  mode_A:
+    status: complete
+    description: Synthetic calibration benchmark with known ground truth.
+  mode_B:
+    status: pending
+    experimental_path: null
+    description: Real synchronized temperature and HS-AFM drift data are required.
+  mode_C:
+    status: pending
+    experimental_path: null
+    description: Real drift-only trajectories are required for descriptive analysis.

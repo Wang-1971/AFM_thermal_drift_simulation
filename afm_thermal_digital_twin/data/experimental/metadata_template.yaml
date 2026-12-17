@@ -1,0 +1,32 @@
+# Optional metadata for a real experimental HS-AFM thermal-drift run.
+# The values below are placeholders: replace them with measured metadata.
+#
+# experiment_id: unique identifier
+# protocol_name: human-readable temperature program name
+# temperature_unit: C or K
+# displacement_unit: nm or um
+# time_unit: s or ms
+# ambient_temperature_C: measured ambient temperature
+# drift_reference_time_s: time to which drift values are referenced
+# frame_rate_Hz: acquisition frame rate
+# pixel_size_nm: nominal pixel size
+# scan_direction: trace/retrace direction label
+# sensor_positions: documented sensor mounting positions on the holder
+# drift_sign_convention: sampling_coordinate or image_registration
+# registration_to_sampling_signs: [sign_x, sign_y, sign_z]
+# notes: calibration, sample, probe, and instrument conditions
+
+experiment_id: null
+protocol_name: null
+temperature_unit: C
+displacement_unit: nm
+time_unit: s
+ambient_temperature_C: null
+drift_reference_time_s: null
+frame_rate_Hz: null
+pixel_size_nm: null
+scan_direction: null
+sensor_positions: []
+drift_sign_convention: sampling_coordinate
+registration_to_sampling_signs: [-1.0, -1.0, 1.0]
+notes: ""

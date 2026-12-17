@@ -1,0 +1,48 @@
+{
+  "phase": "3A.3",
+  "synthetic_only": true,
+  "sealed_protocols_accessed": false,
+  "figures": [
+    {
+      "file": "figP3A3_01_development_risk_coverage.png",
+      "svg": "figP3A3_01_development_risk_coverage.svg"
+    },
+    {
+      "file": "figP3A3_02_group_paired_benefit.png",
+      "svg": "figP3A3_02_group_paired_benefit.svg"
+    },
+    {
+      "file": "figP3A3_03_change_type_measurement_mode.png",
+      "svg": "figP3A3_03_change_type_measurement_mode.svg"
+    },
+    {
+      "file": "figP3A3_04_safety_controls.png",
+      "svg": "figP3A3_04_safety_controls.svg"
+    },
+    {
+      "file": "figP3A3_05_instrument_protocol_sensitivity.png",
+      "svg": "figP3A3_05_instrument_protocol_sensitivity.svg"
+    },
+    {
+      "file": "figP3A3_06_accepted_subset.png",
+      "svg": "figP3A3_06_accepted_subset.svg"
+    },
+    {
+      "file": "figP3A3_07_gate_diagnostics.png",
+      "svg": "figP3A3_07_gate_diagnostics.svg"
+    },
+    {
+      "file": "figP3A3_08_decision_evidence.png",
+      "svg": "figP3A3_08_decision_evidence.svg"
+    },
+    {
+      "file": "figP3A3_09_f1_default_evidence.png",
+      "svg": "figP3A3_09_f1_default_evidence.svg"
+    },
+    {
+      "file": "figP3A3_10_pixel_equivalent.png",
+      "svg": "figP3A3_10_pixel_equivalent.svg"
+    }
+  ],
+  "note": "Development risk-coverage curves use the pilot; the independent evaluation is shown only at the frozen operating point. Pixel-equivalent conversion is not an image-registration accuracy claim."
+}

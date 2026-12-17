@@ -1,0 +1,225 @@
+{
+  "method": "sequential",
+  "tau_hat_s": [
+    64.53729474964376,
+    62.601318004793036,
+    90.80118971540347,
+    100.70058896966837
+  ],
+  "tau_frame_hat_s": 420.0,
+  "tau_scanner_hat_s": 210.0,
+  "coupling_nm_per_K": [
+    [
+      8.962613504262713,
+      20.44950364121155,
+      1.613786259047046,
+      -9.386209689934034,
+      -3.358886282418294
+    ],
+    [
+      -6.1857670301804095,
+      1.800217651265499,
+      14.821600778946179,
+      10.352993042109729,
+      3.1474030001101125
+    ],
+    [
+      0.7190792677825709,
+      0.1638183918116768,
+      0.11730709673144728,
+      -0.4775681785906637,
+      -0.5994957348557113
+    ]
+  ],
+  "coupling_std_nm_per_K": [
+    [
+      0.0458401667007387,
+      2.2191375332150494,
+      0.07747051015721558,
+      0.041145763316580285,
+      0.08350033693006421
+    ],
+    [
+      0.045302708889609265,
+      2.1931190239678364,
+      0.07656219908827903,
+      0.040663345527095614,
+      0.08252132852880813
+    ],
+    [
+      0.012064828472115112,
+      0.5840623108781066,
+      0.02038972551726365,
+      0.010829292572375523,
+      0.021976736014112517
+    ]
+  ],
+  "active_sensor_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "active_tau_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "estimated_axes": [
+    "x",
+    "y",
+    "z"
+  ],
+  "convergence": {
+    "thermal": {
+      "success": true,
+      "status": 2,
+      "message": "`ftol` termination condition is satisfied.",
+      "cost": 15550.293544116057,
+      "nfev": 5,
+      "optimality": 0.016411652320355734,
+      "n_starts": 3,
+      "successful_starts": 3,
+      "jacobian_rank": 4,
+      "jacobian_singular_values": [
+        6493.461949506691,
+        6051.377991256226,
+        4722.803231825044,
+        4615.117858767384
+      ]
+    },
+    "coupling_success": true,
+    "coupling_warnings": []
+  },
+  "per_start": [
+    {
+      "start_index": 0,
+      "success": true,
+      "estimated_s": null,
+      "cost": 15550.293544116057,
+      "runtime_s": 1.2203538000030676,
+      "message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "start_index": 1,
+      "success": true,
+      "estimated_s": null,
+      "cost": 15550.29354411616,
+      "runtime_s": 1.2921327000076417,
+      "message": "`xtol` termination condition is satisfied."
+    },
+    {
+      "start_index": 2,
+      "success": true,
+      "estimated_s": null,
+      "cost": 15550.293544116283,
+      "runtime_s": 1.7401459999964572,
+      "message": "`ftol` termination condition is satisfied."
+    }
+  ],
+  "temperature_residual_statistics": {
+    "n": 31336,
+    "mean_C": 4.902865186819362e-05,
+    "std_C": 0.034868804628438506,
+    "rms_C": 0.03486828272411868,
+    "median_C": 8.517325198198478e-05,
+    "p05_C": -0.05713567354577709,
+    "p95_C": 0.057498073511997205,
+    "lag1_autocorrelation": -0.00436893980459764
+  },
+  "drift_residual_statistics": {
+    "x": {
+      "n": 7834,
+      "mean_C": 0.0005022583284166908,
+      "std_C": 0.7597033132283653,
+      "rms_C": 0.7596549901448549,
+      "median_C": 0.014181562883635479,
+      "p05_C": -1.25058323979836,
+      "p95_C": 1.253064908851591,
+      "lag1_autocorrelation": 0.008217183266656635
+    },
+    "y": {
+      "n": 7834,
+      "mean_C": 0.0021621570619457004,
+      "std_C": 0.7507931429575405,
+      "rms_C": 0.7507483360551735,
+      "median_C": 0.00265129519013918,
+      "p05_C": -1.219940311168507,
+      "p95_C": 1.231827250115866,
+      "lag1_autocorrelation": -0.009473163031926331
+    },
+    "z": {
+      "n": 7834,
+      "mean_C": -0.0005496093797569457,
+      "std_C": 0.1989075991891213,
+      "rms_C": 0.1988956630052911,
+      "median_C": -0.0008614224832546036,
+      "p05_C": -0.3291140231676916,
+      "p95_C": 0.3230300321665368,
+      "lag1_autocorrelation": -0.02326299980117734
+    }
+  },
+  "runtime_s": 4.420258799989824,
+  "success": true,
+  "regularization": {
+    "lambda_d": 1.0,
+    "lambda_r": 1e-06,
+    "scale_nm_per_K": 1.0
+  },
+  "metadata": {
+    "method": "sequential",
+    "active_sensor_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "active_tau_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "estimated_axes": [
+      "x",
+      "y",
+      "z"
+    ],
+    "parameterization": {
+      "thermal": "four holder time constants; hidden time constants fixed at nominal",
+      "hidden_tau_frame_s": 420.0,
+      "hidden_tau_scanner_s": 210.0,
+      "hidden_gains": {
+        "frame": 0.45,
+        "scanner": 0.75
+      },
+      "coupling": "rows for observed drift axes only; unobserved rows are NaN"
+    },
+    "identifiability_decision": "Hidden gains are fixed to nominal to remove the gain-coupling scaling degeneracy. Hidden time constants are estimated jointly when drift observations are available and the local FIM supports them. This is a chosen identifiable parameterization, not a claim that hidden parameters are known for a real instrument.",
+    "regularization_note": "Weak Gaussian prior on coupling coefficients toward the nominal B. The regularization residual is included in the variable-projection objective.",
+    "b_prior": [
+      [
+        9.0,
+        18.0,
+        2.0,
+        -13.0,
+        -4.0
+      ],
+      [
+        -5.0,
+        -2.0,
+        14.0,
+        8.0,
+        3.0
+      ],
+      [
+        0.75,
+        0.08,
+        0.1,
+        -0.45,
+        -0.8
+      ]
+    ]
+  }
+}

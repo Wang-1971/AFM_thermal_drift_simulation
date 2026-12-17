@@ -1,0 +1,31 @@
+{
+  "candidate_selected": "PG_innovation",
+  "candidate_is_f1": false,
+  "primary_mean_improvement_nm": -0.04621725361049411,
+  "primary_ci_low_nm": -0.16892703860908995,
+  "primary_ci_high_nm": 0.05293846347624543,
+  "target_mean_nm": 0.1,
+  "statistical_support_and_target": false,
+  "claim_at_least_0p10_nm": false,
+  "safety_pass": false,
+  "tail_pass": false,
+  "influence_pass": false,
+  "sample_pass": true,
+  "candidate_pass": false,
+  "f1_default_supported": true,
+  "minimum_groups": 24,
+  "minimum_instruments": 5,
+  "leave_one_min_instrument_nm": -0.0775337550442198,
+  "leave_one_min_protocol_nm": -0.07736627575995192,
+  "primary_n_groups": 30,
+  "decision_categories": {
+    "q1_f1_suitable_default": "SUPPORTED",
+    "q2_when_update_worthwhile": "NOT SUPPORTED",
+    "q3_matched_weak_protected": "NOT SUPPORTED",
+    "q4_measurement_information_sufficient": "CONDITIONAL",
+    "q5_generalize_instruments_programs": "CONDITIONAL",
+    "q6_further_machine_learning": "NOT SUPPORTED",
+    "q7_ready_for_independent_validation": "NOT SUPPORTED"
+  },
+  "note": "The primary frame has 1 independent contrast per axis and 2 axes; the F1 innovation dof is 2 and the noise/residual variance is not independently estimated. The gate is a causal decision, not an independent validation. The true matched base uses the true a=0 strength and is a reference upper bound."
+}

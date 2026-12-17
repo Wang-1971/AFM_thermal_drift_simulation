@@ -1,0 +1,265 @@
+{
+  "B_y_east_west_difference": {
+    "parameter_name": "B_y_east_west_difference",
+    "kind": "coupling",
+    "grid_values": [
+      -15.402817664873837,
+      -10.753446149716991,
+      -6.104074634560146,
+      -1.4547031194033018,
+      3.1946683957535447,
+      7.844039910910391,
+      12.493411426067233
+    ],
+    "records": [
+      {
+        "value": -15.402817664873837,
+        "chi2": 54738.45121644274,
+        "success": true,
+        "nfev": 5,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167239103041893,
+          4.136788563821218,
+          4.50867207825838,
+          4.6121507749129105,
+          5.999421577282124,
+          5.048342790259788
+        ],
+        "delta_chi2": 4.352293859410565
+      },
+      {
+        "value": -10.753446149716991,
+        "chi2": 54736.33051002372,
+        "success": true,
+        "nfev": 5,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167240531753765,
+          4.136787177683765,
+          4.508672021130699,
+          4.612150971311507,
+          6.005102451416911,
+          5.106977118192561
+        ],
+        "delta_chi2": 2.2315874403866474
+      },
+      {
+        "value": -6.104074634560146,
+        "chi2": 54734.74360708099,
+        "success": true,
+        "nfev": 5,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167241958963784,
+          4.136786169851165,
+          4.508672085781517,
+          4.612151278876186,
+          6.011551291995384,
+          5.170844534461095
+        ],
+        "delta_chi2": 0.6446844976599095
+      },
+      {
+        "value": -1.4547031194033018,
+        "chi2": 54734.09892258333,
+        "success": true,
+        "nfev": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.16724321820049,
+          4.136785915055957,
+          4.508672391673536,
+          4.612151677550099,
+          6.018315880489834,
+          5.237325690224756
+        ],
+        "delta_chi2": 0.0
+      },
+      {
+        "value": 3.1946683957535447,
+        "chi2": 54734.952737490006,
+        "success": true,
+        "nfev": 5,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167244038732582,
+          4.136786928988442,
+          4.508673104783019,
+          4.612152091548867,
+          6.024144375830931,
+          5.3014309005312485
+        ],
+        "delta_chi2": 0.8538149066735059
+      },
+      {
+        "value": 7.844039910910391,
+        "chi2": 54737.973827658345,
+        "success": true,
+        "nfev": 5,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167244056912876,
+          4.136789788509484,
+          4.508674403956185,
+          4.6121523717847275,
+          6.026429118890419,
+          5.355034326631372
+        ],
+        "delta_chi2": 3.874905075012066
+      },
+      {
+        "value": 12.493411426067233,
+        "chi2": 54743.817697870865,
+        "success": true,
+        "nfev": 6,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167242904701712,
+          4.136794923064468,
+          4.5086764003147275,
+          4.612152315134879,
+          6.021228628696575,
+          5.386189467982377
+        ],
+        "delta_chi2": 9.71877528753248
+      }
+    ],
+    "minimum_chi2": 54734.09892258333,
+    "delta_chi2_threshold_95_one_dof": 3.841458820694124,
+    "approximate_95_interval_on_grid": [
+      -10.753446149716991,
+      3.1946683957535447
+    ],
+    "interval_note": "Interval is obtained from the grid points inside the Delta-chi2 <= 3.84 set; it is a local profile on the tested grid, not a global confidence set.",
+    "objective_note": "Profiles include the configured measurement weights and the weak coupling prior; coupling nuisance coefficients are solved conditionally."
+  },
+  "log_tau_holder_3": {
+    "parameter_name": "log_tau_holder_3",
+    "kind": "log_tau_holder",
+    "grid_values": [
+      90.74118969412108,
+      90.76118540205366,
+      90.78118551623591,
+      90.80119003763876,
+      90.8211989672334,
+      90.84121230599122,
+      90.86123005488383
+    ],
+    "records": [
+      {
+        "value": 90.74118969412108,
+        "chi2": 54750.09336925905,
+        "success": true,
+        "nfev": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167243216596972,
+          4.136785916653557,
+          4.6121516780052225,
+          6.018314403815917,
+          5.2373113023866
+        ],
+        "delta_chi2": 15.994446679396788
+      },
+      {
+        "value": 90.76118540205366,
+        "chi2": 54741.20865125218,
+        "success": true,
+        "nfev": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167243217096647,
+          4.136785916113659,
+          4.612151677838548,
+          6.018314594499069,
+          5.23731348153842
+        ],
+        "delta_chi2": 7.109728672527126
+      },
+      {
+        "value": 90.78118551623591,
+        "chi2": 54735.87662604197,
+        "success": true,
+        "nfev": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167243217606775,
+          4.136785915549866,
+          4.612151677673806,
+          6.018315387039051,
+          5.2373191062088305
+        ],
+        "delta_chi2": 1.7777034623213694
+      },
+      {
+        "value": 90.80119003763876,
+        "chi2": 54734.09892257965,
+        "success": true,
+        "nfev": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.1672432181048,
+          4.1367859150239745,
+          4.612151677510853,
+          6.018315199431757,
+          5.237319176933414
+        ],
+        "delta_chi2": 0.0
+      },
+      {
+        "value": 90.8211989672334,
+        "chi2": 54735.87717014938,
+        "success": true,
+        "nfev": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167243218610213,
+          4.136785914477545,
+          4.612151677345103,
+          6.01831602195818,
+          5.237324917193103
+        ],
+        "delta_chi2": 1.7782475697313203
+      },
+      {
+        "value": 90.84121230599122,
+        "chi2": 54741.21299837907,
+        "success": true,
+        "nfev": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.16724321911013,
+          4.1367859139394065,
+          4.612151677178231,
+          6.018316479696153,
+          5.237328490133871
+        ],
+        "delta_chi2": 7.114075799421698
+      },
+      {
+        "value": 90.86123005488383,
+        "chi2": 54750.10803723654,
+        "success": true,
+        "nfev": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "nuisance_thermal_logs": [
+          4.167243219620879,
+          4.136785913401621,
+          4.612151677019648,
+          6.018317441543915,
+          5.237334921100276
+        ],
+        "delta_chi2": 16.009114656888414
+      }
+    ],
+    "minimum_chi2": 54734.09892257965,
+    "delta_chi2_threshold_95_one_dof": 3.841458820694124,
+    "approximate_95_interval_on_grid": [
+      90.78118551623591,
+      90.8211989672334
+    ],
+    "interval_note": "Interval is obtained from the grid points inside the Delta-chi2 <= 3.84 set; it is a local profile on the tested grid, not a global confidence set.",
+    "objective_note": "Profiles include the configured measurement weights and the weak coupling prior; coupling nuisance coefficients are solved conditionally."
+  }
+}

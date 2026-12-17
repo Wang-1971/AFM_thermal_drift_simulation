@@ -1,0 +1,7 @@
+rule_name,safety_comparison,safety_improvement_nm,max_matched_degradation_nm,safety_pass,coverage,min_coverage,coverage_pass,objective_improvement_nm,objective_values,selected
+A1_frozen,safety_F2_vs_F0_nominal_frame,-0.20317289029296867,0.05,False,0.6607142857142857,0.25,True,0.210613224499732,"[0.7669881378272828, 0.0781586268451675, -0.21330709117325436]",True
+two_contrast,safety_F2_vs_F0_nominal_frame,0.0,0.05,True,0.0,0.25,False,0.0,"[0.0, 0.0, 0.0]",False
+se_025,safety_F2_vs_F0_nominal_frame,-0.20317289029296867,0.05,False,0.39285714285714285,0.25,True,0.1771450297902871,"[0.45327646252569376, 0.0781586268451675, 0.0]",False
+age_240,safety_F2_vs_F0_nominal_frame,-0.20317289029296867,0.05,False,0.6607142857142857,0.25,True,0.210613224499732,"[0.7669881378272828, 0.0781586268451675, -0.21330709117325436]",False
+consistency_1p5,safety_F2_vs_F0_nominal_frame,-0.20317289029296867,0.05,False,0.6607142857142857,0.25,True,0.210613224499732,"[0.7669881378272828, 0.0781586268451675, -0.21330709117325436]",False
+two_contrast_se_025,safety_F2_vs_F0_nominal_frame,0.0,0.05,True,0.0,0.25,False,0.0,"[0.0, 0.0, 0.0]",False

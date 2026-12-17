@@ -1,0 +1,441 @@
+{
+  "origin": "newly_computed_public_segmentation_check",
+  "run_id": "run_20261217_heat_bends_detection",
+  "generated_at": "2026-12-17T13:55:19.087428+00:00",
+  "selected_source_id": "000040",
+  "segmentation_model": {
+    "logical_path": "../../SimuScan-AFMtools/AppAutomatitation/models/geometric_bacillus_cocos_DNA.pt",
+    "sha256": "46a7592aa70e3921d0309f173e67c3549e848724251fea19995d0babe3c050d0",
+    "task": "segment",
+    "names": {
+      "0": "rectangle",
+      "1": "circle",
+      "2": "triangle",
+      "3": "hexagon",
+      "4": "bacillus",
+      "5": "cocos",
+      "6": "linearDNA",
+      "7": "circularDNA"
+    }
+  },
+  "biological_model": {
+    "logical_path": "../../SimuScan-AFMtools/AppAutomatitation/models/Bacillus_cocos.pt",
+    "sha256": "c1134177fbabb49d4e291c60a3c5e24f783e77c8ca063359900c73b34b794183",
+    "task": "segment",
+    "names": {
+      "0": "bacillus",
+      "1": "cocos"
+    }
+  },
+  "settings": {
+    "conf": 0.25,
+    "iou": 0.7,
+    "imgsz": 256,
+    "device": "cpu"
+  },
+  "conditions": {
+    "clean": {
+      "image": "000040.png",
+      "n_predictions": 10,
+      "n_geometry_predictions": 10,
+      "n_non_geometry_predictions": 0,
+      "class_counts": {
+        "hexagon": 4,
+        "circle": 2,
+        "triangle": 4
+      },
+      "missing_expected_classes": [
+        "rectangle"
+      ],
+      "predictions": [
+        {
+          "class_id": 3,
+          "class_name": "hexagon",
+          "confidence": 0.907799243927002,
+          "xyxy": [
+            89.52188110351562,
+            168.62945556640625,
+            133.7012481689453,
+            216.09173583984375
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "circle",
+          "confidence": 0.8812730312347412,
+          "xyxy": [
+            107.67555236816406,
+            51.32298278808594,
+            154.3420867919922,
+            98.41607666015625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "circle",
+          "confidence": 0.7621171474456787,
+          "xyxy": [
+            44.382423400878906,
+            125.70783233642578,
+            80.64756774902344,
+            162.85186767578125
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "triangle",
+          "confidence": 0.5954539775848389,
+          "xyxy": [
+            338.55706787109375,
+            417.1956787109375,
+            363.71697998046875,
+            442.21160888671875
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "triangle",
+          "confidence": 0.5420191884040833,
+          "xyxy": [
+            49.00544738769531,
+            408.3776550292969,
+            71.7528076171875,
+            432.8690490722656
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "hexagon",
+          "confidence": 0.4984271824359894,
+          "xyxy": [
+            168.34629821777344,
+            274.2529296875,
+            200.33433532714844,
+            309.25115966796875
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "triangle",
+          "confidence": 0.4612524211406708,
+          "xyxy": [
+            158.73916625976562,
+            107.68142700195312,
+            195.8675537109375,
+            143.31948852539062
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "hexagon",
+          "confidence": 0.4011078476905823,
+          "xyxy": [
+            207.99154663085938,
+            428.67095947265625,
+            242.57843017578125,
+            461.24810791015625
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "hexagon",
+          "confidence": 0.38453853130340576,
+          "xyxy": [
+            159.3783721923828,
+            107.60176086425781,
+            195.4501190185547,
+            143.24449157714844
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "triangle",
+          "confidence": 0.36541488766670227,
+          "xyxy": [
+            207.42625427246094,
+            429.2049560546875,
+            242.7720489501953,
+            461.556884765625
+          ]
+        }
+      ],
+      "mask_shape": [
+        10,
+        512,
+        512
+      ]
+    },
+    "program_A": {
+      "image": "000040.png",
+      "n_predictions": 9,
+      "n_geometry_predictions": 8,
+      "n_non_geometry_predictions": 1,
+      "class_counts": {
+        "hexagon": 4,
+        "circle": 2,
+        "triangle": 2,
+        "circularDNA": 1
+      },
+      "missing_expected_classes": [
+        "rectangle"
+      ],
+      "predictions": [
+        {
+          "class_id": 3,
+          "class_name": "hexagon",
+          "confidence": 0.9051836133003235,
+          "xyxy": [
+            75.0967788696289,
+            177.89157104492188,
+            119.5564956665039,
+            228.1026611328125
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "circle",
+          "confidence": 0.8933638334274292,
+          "xyxy": [
+            100.94650268554688,
+            53.21867370605469,
+            147.5559844970703,
+            104.00811767578125
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "triangle",
+          "confidence": 0.8035349249839783,
+          "xyxy": [
+            34.541526794433594,
+            428.37835693359375,
+            58.481971740722656,
+            452.38714599609375
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "circle",
+          "confidence": 0.6641473174095154,
+          "xyxy": [
+            31.47779083251953,
+            133.20106506347656,
+            67.16706085205078,
+            172.20249938964844
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "hexagon",
+          "confidence": 0.6544294953346252,
+          "xyxy": [
+            194.63185119628906,
+            448.6285400390625,
+            227.79920959472656,
+            482.5751953125
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "hexagon",
+          "confidence": 0.6078348159790039,
+          "xyxy": [
+            152.65487670898438,
+            290.4879150390625,
+            185.11920166015625,
+            326.24322509765625
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "hexagon",
+          "confidence": 0.5846660733222961,
+          "xyxy": [
+            147.39907836914062,
+            112.11280822753906,
+            184.09732055664062,
+            152.0671844482422
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "triangle",
+          "confidence": 0.5704425573348999,
+          "xyxy": [
+            147.3858184814453,
+            111.86341094970703,
+            183.75502014160156,
+            152.5401611328125
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "circularDNA",
+          "confidence": 0.5431065559387207,
+          "xyxy": [
+            324.59320068359375,
+            437.99798583984375,
+            349.61419677734375,
+            462.30145263671875
+          ]
+        }
+      ],
+      "mask_shape": [
+        9,
+        512,
+        512
+      ]
+    },
+    "program_B": {
+      "image": "000040.png",
+      "n_predictions": 9,
+      "n_geometry_predictions": 8,
+      "n_non_geometry_predictions": 1,
+      "class_counts": {
+        "circle": 2,
+        "hexagon": 2,
+        "triangle": 4,
+        "circularDNA": 1
+      },
+      "missing_expected_classes": [
+        "rectangle"
+      ],
+      "predictions": [
+        {
+          "class_id": 1,
+          "class_name": "circle",
+          "confidence": 0.8853865265846252,
+          "xyxy": [
+            102.40876770019531,
+            53.66938781738281,
+            149.1737060546875,
+            103.73719787597656
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "hexagon",
+          "confidence": 0.8850637674331665,
+          "xyxy": [
+            80.45135498046875,
+            177.43963623046875,
+            124.1436767578125,
+            226.18218994140625
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "triangle",
+          "confidence": 0.7863605618476868,
+          "xyxy": [
+            201.69631958007812,
+            443.9313659667969,
+            235.43112182617188,
+            476.9361267089844
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "triangle",
+          "confidence": 0.6749016642570496,
+          "xyxy": [
+            41.42669677734375,
+            423.46331787109375,
+            65.45913696289062,
+            447.38775634765625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "circle",
+          "confidence": 0.5843077898025513,
+          "xyxy": [
+            36.03143310546875,
+            131.07101440429688,
+            71.26115417480469,
+            170.971435546875
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "hexagon",
+          "confidence": 0.46092578768730164,
+          "xyxy": [
+            151.31027221679688,
+            112.02693176269531,
+            188.1343994140625,
+            150.46559143066406
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "triangle",
+          "confidence": 0.44311124086380005,
+          "xyxy": [
+            151.21493530273438,
+            112.05984497070312,
+            187.9228515625,
+            150.97671508789062
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "triangle",
+          "confidence": 0.41954249143600464,
+          "xyxy": [
+            331.4894104003906,
+            433.5589599609375,
+            356.2017517089844,
+            457.419921875
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "circularDNA",
+          "confidence": 0.28355175256729126,
+          "xyxy": [
+            159.41888427734375,
+            287.5733642578125,
+            191.72955322265625,
+            322.5450439453125
+          ]
+        }
+      ],
+      "mask_shape": [
+        9,
+        512,
+        512
+      ]
+    }
+  },
+  "figure": "outputs/run_20261217_heat_bends_detection/figures/Segmentation_model_check.png",
+  "used_for_detection_metrics": false,
+  "training_overlap": "unknown",
+  "local_public_data": {
+    "only_local_dataset": "datasets/20250922_174657_YOLO (geometric; 80 images)",
+    "biological_public_data_present": false,
+    "zenodo_status": "HTTP/API requests to Zenodo timed out or failed in this environment"
+  },
+  "notes": [
+    "The local SimuScan-AFMtools repository has no module named sys; the public models are segmentation (seg) checkpoints.",
+    "The combined geometric_bacillus_cocos_DNA checkpoint reports more than the eight geometric objects in the selected image, including duplicates/false positives and no rectangle class; it is not used for the main Figure 5 or the detection metrics.",
+    "The Bacillus_cocos checkpoint has only bacillus/cocos classes and is not applicable to the local geometric dataset.",
+    "The main Figure 5 uses the ground-truth SimuScan hybrid-label polygons, not this model's predictions."
+  ],
+  "environment": {
+    "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+    "python_version": "3.9.25",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "packages": {
+      "numpy": "2.0.2",
+      "scipy": "1.13.1",
+      "matplotlib": "3.9.4",
+      "pandas": "2.3.3",
+      "yaml": "6.0.3",
+      "PIL": "11.3.0",
+      "ultralytics": "8.4.244",
+      "torch": "2.8.0+cu126",
+      "cv2": "5.1.0"
+    }
+  }
+}

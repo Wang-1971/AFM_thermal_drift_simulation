@@ -1,0 +1,3049 @@
+{
+  "nominal_control": {
+    "available": true,
+    "B_x_frame_nm_per_K": -13.0,
+    "tau_frame_s": 420.0,
+    "a_K": 0.1,
+    "L_s": 120.0,
+    "frame_time_s": 240.0,
+    "theoretical_endpoint_separation_nm": 1.1317328827798259,
+    "theoretical_half_separation_nm": 0.5658664413899129,
+    "reported_reference_value_nm": 1.1317328827798259,
+    "groups": [
+      {
+        "group_id": "paired_hidden_nominal|G000",
+        "observed_true_endpoint_x_separation_nm": 1.131732882779822,
+        "observed_true_endpoint_xy_separation_nm": 1.3288579006179564,
+        "theoretical_endpoint_x_separation_nm": 1.1317328827798259,
+        "absolute_x_separation_error_nm": 3.774758283725532e-15,
+        "half_separation_nm": 0.5658664413899129,
+        "shared_prediction_checks": [
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8604363328303712,
+            "max_endpoint_xy_error_nm": 4.497068536147306,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8613345316667527,
+            "max_endpoint_xy_error_nm": 4.499342812918125,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.5658664413899253,
+            "max_endpoint_xy_error_nm": 0.6644289503089831,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 46.79476916699332,
+            "max_endpoint_xy_error_nm": 51.661650414415654,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 46.79476916699332,
+            "max_endpoint_xy_error_nm": 51.661650414415654,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_nominal|G001",
+        "observed_true_endpoint_x_separation_nm": 1.131732882779822,
+        "observed_true_endpoint_xy_separation_nm": 1.3288579006179564,
+        "theoretical_endpoint_x_separation_nm": 1.1317328827798259,
+        "absolute_x_separation_error_nm": 3.774758283725532e-15,
+        "half_separation_nm": 0.5658664413899129,
+        "shared_prediction_checks": [
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8604363328303712,
+            "max_endpoint_xy_error_nm": 4.497068536147306,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8613345316667527,
+            "max_endpoint_xy_error_nm": 4.499342812918125,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.5658664413899253,
+            "max_endpoint_xy_error_nm": 0.6644289503089831,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 46.74462908723004,
+            "max_endpoint_xy_error_nm": 51.26487087942477,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 46.74462908723004,
+            "max_endpoint_xy_error_nm": 51.26487087942477,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_nominal|G002",
+        "observed_true_endpoint_x_separation_nm": 1.131732882779822,
+        "observed_true_endpoint_xy_separation_nm": 1.3288579006179564,
+        "theoretical_endpoint_x_separation_nm": 1.1317328827798259,
+        "absolute_x_separation_error_nm": 3.774758283725532e-15,
+        "half_separation_nm": 0.5658664413899129,
+        "shared_prediction_checks": [
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8604363328303712,
+            "max_endpoint_xy_error_nm": 4.497068536147306,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8613345316667527,
+            "max_endpoint_xy_error_nm": 4.499342812918125,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.5658664413899253,
+            "max_endpoint_xy_error_nm": 0.6644289503089831,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 46.16111811262911,
+            "max_endpoint_xy_error_nm": 51.329105590175274,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 46.16111811262911,
+            "max_endpoint_xy_error_nm": 51.329105590175274,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_nominal|G003",
+        "observed_true_endpoint_x_separation_nm": 1.131732882779822,
+        "observed_true_endpoint_xy_separation_nm": 1.3288579006179564,
+        "theoretical_endpoint_x_separation_nm": 1.1317328827798259,
+        "absolute_x_separation_error_nm": 3.774758283725532e-15,
+        "half_separation_nm": 0.5658664413899129,
+        "shared_prediction_checks": [
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8604363328303712,
+            "max_endpoint_xy_error_nm": 4.497068536147306,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8613345316667527,
+            "max_endpoint_xy_error_nm": 4.499342812918125,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.5658664413899253,
+            "max_endpoint_xy_error_nm": 0.6644289503089831,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 46.77364318254341,
+            "max_endpoint_xy_error_nm": 51.625610710453316,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 46.77364318254341,
+            "max_endpoint_xy_error_nm": 51.625610710453316,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_nominal|G004",
+        "observed_true_endpoint_x_separation_nm": 1.131732882779822,
+        "observed_true_endpoint_xy_separation_nm": 1.3288579006179564,
+        "theoretical_endpoint_x_separation_nm": 1.1317328827798259,
+        "absolute_x_separation_error_nm": 3.774758283725532e-15,
+        "half_separation_nm": 0.5658664413899129,
+        "shared_prediction_checks": [
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8604363328303712,
+            "max_endpoint_xy_error_nm": 4.497068536147306,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8613345316667527,
+            "max_endpoint_xy_error_nm": 4.499342812918125,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.5658664413899253,
+            "max_endpoint_xy_error_nm": 0.6644289503089831,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 46.48553731500806,
+            "max_endpoint_xy_error_nm": 51.34362510147969,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 46.48553731500806,
+            "max_endpoint_xy_error_nm": 51.34362510147969,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_nominal|G005",
+        "observed_true_endpoint_x_separation_nm": 1.131732882779822,
+        "observed_true_endpoint_xy_separation_nm": 1.3288579006179564,
+        "theoretical_endpoint_x_separation_nm": 1.1317328827798259,
+        "absolute_x_separation_error_nm": 3.774758283725532e-15,
+        "half_separation_nm": 0.5658664413899129,
+        "shared_prediction_checks": [
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8604363328303712,
+            "max_endpoint_xy_error_nm": 4.497068536147306,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8613345316667527,
+            "max_endpoint_xy_error_nm": 4.499342812918125,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.5658664413899253,
+            "max_endpoint_xy_error_nm": 0.6644289503089831,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 46.809020098816944,
+            "max_endpoint_xy_error_nm": 51.44962552383683,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 46.809020098816944,
+            "max_endpoint_xy_error_nm": 51.44962552383683,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_nominal|G006",
+        "observed_true_endpoint_x_separation_nm": 1.131732882779822,
+        "observed_true_endpoint_xy_separation_nm": 1.3288579006179564,
+        "theoretical_endpoint_x_separation_nm": 1.1317328827798259,
+        "absolute_x_separation_error_nm": 3.774758283725532e-15,
+        "half_separation_nm": 0.5658664413899129,
+        "shared_prediction_checks": [
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8604363328303712,
+            "max_endpoint_xy_error_nm": 4.497068536147306,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8613345316667527,
+            "max_endpoint_xy_error_nm": 4.499342812918125,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.5658664413899253,
+            "max_endpoint_xy_error_nm": 0.6644289503089831,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 46.80482157671818,
+            "max_endpoint_xy_error_nm": 51.60689366978677,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 46.80482157671818,
+            "max_endpoint_xy_error_nm": 51.60689366978677,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_nominal|G007",
+        "observed_true_endpoint_x_separation_nm": 1.131732882779822,
+        "observed_true_endpoint_xy_separation_nm": 1.3288579006179564,
+        "theoretical_endpoint_x_separation_nm": 1.1317328827798259,
+        "absolute_x_separation_error_nm": 3.774758283725532e-15,
+        "half_separation_nm": 0.5658664413899129,
+        "shared_prediction_checks": [
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8604363328303712,
+            "max_endpoint_xy_error_nm": 4.497068536147306,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8613345316667527,
+            "max_endpoint_xy_error_nm": 4.499342812918125,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.5658664413899253,
+            "max_endpoint_xy_error_nm": 0.6644289503089831,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 46.238064524683296,
+            "max_endpoint_xy_error_nm": 50.9506002344774,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 46.238064524683296,
+            "max_endpoint_xy_error_nm": 50.9506002344774,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_nominal|G008",
+        "observed_true_endpoint_x_separation_nm": 1.131732882779822,
+        "observed_true_endpoint_xy_separation_nm": 1.3288579006179564,
+        "theoretical_endpoint_x_separation_nm": 1.1317328827798259,
+        "absolute_x_separation_error_nm": 3.774758283725532e-15,
+        "half_separation_nm": 0.5658664413899129,
+        "shared_prediction_checks": [
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8604363328303712,
+            "max_endpoint_xy_error_nm": 4.497068536147306,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8613345316667527,
+            "max_endpoint_xy_error_nm": 4.499342812918125,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.5658664413899253,
+            "max_endpoint_xy_error_nm": 0.6644289503089831,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 46.33985514354477,
+            "max_endpoint_xy_error_nm": 51.01586825271891,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 46.33985514354477,
+            "max_endpoint_xy_error_nm": 51.01586825271891,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_nominal|G009",
+        "observed_true_endpoint_x_separation_nm": 1.131732882779822,
+        "observed_true_endpoint_xy_separation_nm": 1.3288579006179564,
+        "theoretical_endpoint_x_separation_nm": 1.1317328827798259,
+        "absolute_x_separation_error_nm": 3.774758283725532e-15,
+        "half_separation_nm": 0.5658664413899129,
+        "shared_prediction_checks": [
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8604414837668024,
+            "max_endpoint_xy_error_nm": 4.497071930437403,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8604363328303712,
+            "max_endpoint_xy_error_nm": 4.497068536147306,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 3.8613408437136307,
+            "max_endpoint_xy_error_nm": 4.499346784531415,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 3.8613345316667527,
+            "max_endpoint_xy_error_nm": 4.499342812918125,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.5943125722578166,
+            "max_endpoint_xy_error_nm": 0.702319387308226,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "NominalControl",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.5658664413899253,
+            "max_endpoint_xy_error_nm": 0.6644289503089831,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 46.74401026322322,
+            "max_endpoint_xy_error_nm": 51.49798780527471,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 46.74401026322322,
+            "max_endpoint_xy_error_nm": 51.49798780527471,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 13.823266312808965,
+            "max_endpoint_xy_error_nm": 16.162594319012722,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      }
+    ]
+  },
+  "secondary_i0_control": {
+    "available": true,
+    "B_x_frame_nm_per_K": -9.411442207628346,
+    "tau_frame_s": 420.0,
+    "a_K": 0.1,
+    "L_s": 120.0,
+    "frame_time_s": 240.0,
+    "theoretical_endpoint_separation_nm": 0.8193260477503813,
+    "theoretical_half_separation_nm": 0.40966302387519066,
+    "reported_reference_value_nm": null,
+    "groups": [
+      {
+        "group_id": "paired_hidden_i0|G000",
+        "observed_true_endpoint_x_separation_nm": 0.8193260477503941,
+        "observed_true_endpoint_xy_separation_nm": 1.214872757772391,
+        "theoretical_endpoint_x_separation_nm": 0.8193260477503813,
+        "absolute_x_separation_error_nm": 1.27675647831893e-14,
+        "half_separation_nm": 0.40966302387519066,
+        "shared_prediction_checks": [
+          {
+            "model_name": "I0Control",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.40966302387533915,
+            "max_endpoint_xy_error_nm": 0.607436378886338,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4113458855900518,
+            "max_endpoint_xy_error_nm": 0.6074593623589919,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4104476867536704,
+            "max_endpoint_xy_error_nm": 0.6090127382515762,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 55.563260058238825,
+            "max_endpoint_xy_error_nm": 62.36774527246241,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 55.563260058238825,
+            "max_endpoint_xy_error_nm": 62.36774527246241,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_i0|G001",
+        "observed_true_endpoint_x_separation_nm": 0.8193260477503941,
+        "observed_true_endpoint_xy_separation_nm": 1.214872757772391,
+        "theoretical_endpoint_x_separation_nm": 0.8193260477503813,
+        "absolute_x_separation_error_nm": 1.27675647831893e-14,
+        "half_separation_nm": 0.40966302387519066,
+        "shared_prediction_checks": [
+          {
+            "model_name": "I0Control",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.40966302387533915,
+            "max_endpoint_xy_error_nm": 0.607436378886338,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4113458855900518,
+            "max_endpoint_xy_error_nm": 0.6074593623589919,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4104476867536704,
+            "max_endpoint_xy_error_nm": 0.6090127382515762,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 55.20392753033319,
+            "max_endpoint_xy_error_nm": 61.74365846915084,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 55.20392753033319,
+            "max_endpoint_xy_error_nm": 61.74365846915084,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_i0|G002",
+        "observed_true_endpoint_x_separation_nm": 0.8193260477503941,
+        "observed_true_endpoint_xy_separation_nm": 1.214872757772391,
+        "theoretical_endpoint_x_separation_nm": 0.8193260477503813,
+        "absolute_x_separation_error_nm": 1.27675647831893e-14,
+        "half_separation_nm": 0.40966302387519066,
+        "shared_prediction_checks": [
+          {
+            "model_name": "I0Control",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.40966302387533915,
+            "max_endpoint_xy_error_nm": 0.607436378886338,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4113458855900518,
+            "max_endpoint_xy_error_nm": 0.6074593623589919,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4104476867536704,
+            "max_endpoint_xy_error_nm": 0.6090127382515762,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 54.490907138450936,
+            "max_endpoint_xy_error_nm": 61.4479463224998,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 54.490907138450936,
+            "max_endpoint_xy_error_nm": 61.4479463224998,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_i0|G003",
+        "observed_true_endpoint_x_separation_nm": 0.8193260477503941,
+        "observed_true_endpoint_xy_separation_nm": 1.214872757772391,
+        "theoretical_endpoint_x_separation_nm": 0.8193260477503813,
+        "absolute_x_separation_error_nm": 1.27675647831893e-14,
+        "half_separation_nm": 0.40966302387519066,
+        "shared_prediction_checks": [
+          {
+            "model_name": "I0Control",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.40966302387533915,
+            "max_endpoint_xy_error_nm": 0.607436378886338,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4113458855900518,
+            "max_endpoint_xy_error_nm": 0.6074593623589919,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4104476867536704,
+            "max_endpoint_xy_error_nm": 0.6090127382515762,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 55.663181755622645,
+            "max_endpoint_xy_error_nm": 62.49970053590418,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 55.663181755622645,
+            "max_endpoint_xy_error_nm": 62.49970053590418,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_i0|G004",
+        "observed_true_endpoint_x_separation_nm": 0.8193260477503941,
+        "observed_true_endpoint_xy_separation_nm": 1.214872757772391,
+        "theoretical_endpoint_x_separation_nm": 0.8193260477503813,
+        "absolute_x_separation_error_nm": 1.27675647831893e-14,
+        "half_separation_nm": 0.40966302387519066,
+        "shared_prediction_checks": [
+          {
+            "model_name": "I0Control",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.40966302387533915,
+            "max_endpoint_xy_error_nm": 0.607436378886338,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4113458855900518,
+            "max_endpoint_xy_error_nm": 0.6074593623589919,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4104476867536704,
+            "max_endpoint_xy_error_nm": 0.6090127382515762,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 55.45854524128361,
+            "max_endpoint_xy_error_nm": 62.54780752332258,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 55.45854524128361,
+            "max_endpoint_xy_error_nm": 62.54780752332258,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_i0|G005",
+        "observed_true_endpoint_x_separation_nm": 0.8193260477503941,
+        "observed_true_endpoint_xy_separation_nm": 1.214872757772391,
+        "theoretical_endpoint_x_separation_nm": 0.8193260477503813,
+        "absolute_x_separation_error_nm": 1.27675647831893e-14,
+        "half_separation_nm": 0.40966302387519066,
+        "shared_prediction_checks": [
+          {
+            "model_name": "I0Control",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.40966302387533915,
+            "max_endpoint_xy_error_nm": 0.607436378886338,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4113458855900518,
+            "max_endpoint_xy_error_nm": 0.6074593623589919,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4104476867536704,
+            "max_endpoint_xy_error_nm": 0.6090127382515762,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 55.61860824512179,
+            "max_endpoint_xy_error_nm": 62.594555437669634,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 55.61860824512179,
+            "max_endpoint_xy_error_nm": 62.594555437669634,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_i0|G006",
+        "observed_true_endpoint_x_separation_nm": 0.8193260477503941,
+        "observed_true_endpoint_xy_separation_nm": 1.214872757772391,
+        "theoretical_endpoint_x_separation_nm": 0.8193260477503813,
+        "absolute_x_separation_error_nm": 1.27675647831893e-14,
+        "half_separation_nm": 0.40966302387519066,
+        "shared_prediction_checks": [
+          {
+            "model_name": "I0Control",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.40966302387533915,
+            "max_endpoint_xy_error_nm": 0.607436378886338,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4113458855900518,
+            "max_endpoint_xy_error_nm": 0.6074593623589919,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4104476867536704,
+            "max_endpoint_xy_error_nm": 0.6090127382515762,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 55.69307909996229,
+            "max_endpoint_xy_error_nm": 62.474796593455785,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 55.69307909996229,
+            "max_endpoint_xy_error_nm": 62.474796593455785,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_i0|G007",
+        "observed_true_endpoint_x_separation_nm": 0.8193260477503941,
+        "observed_true_endpoint_xy_separation_nm": 1.214872757772391,
+        "theoretical_endpoint_x_separation_nm": 0.8193260477503813,
+        "absolute_x_separation_error_nm": 1.27675647831893e-14,
+        "half_separation_nm": 0.40966302387519066,
+        "shared_prediction_checks": [
+          {
+            "model_name": "I0Control",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.40966302387533915,
+            "max_endpoint_xy_error_nm": 0.607436378886338,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4113458855900518,
+            "max_endpoint_xy_error_nm": 0.6074593623589919,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4104476867536704,
+            "max_endpoint_xy_error_nm": 0.6090127382515762,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 55.41124045594372,
+            "max_endpoint_xy_error_nm": 62.02851048241319,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 55.41124045594372,
+            "max_endpoint_xy_error_nm": 62.02851048241319,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_i0|G008",
+        "observed_true_endpoint_x_separation_nm": 0.8193260477503941,
+        "observed_true_endpoint_xy_separation_nm": 1.214872757772391,
+        "theoretical_endpoint_x_separation_nm": 0.8193260477503813,
+        "absolute_x_separation_error_nm": 1.27675647831893e-14,
+        "half_separation_nm": 0.40966302387519066,
+        "shared_prediction_checks": [
+          {
+            "model_name": "I0Control",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.40966302387533915,
+            "max_endpoint_xy_error_nm": 0.607436378886338,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4113458855900518,
+            "max_endpoint_xy_error_nm": 0.6074593623589919,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4104476867536704,
+            "max_endpoint_xy_error_nm": 0.6090127382515762,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 55.395130089197586,
+            "max_endpoint_xy_error_nm": 62.209183192179665,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 55.395130089197586,
+            "max_endpoint_xy_error_nm": 62.209183192179665,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      },
+      {
+        "group_id": "paired_hidden_i0|G009",
+        "observed_true_endpoint_x_separation_nm": 0.8193260477503941,
+        "observed_true_endpoint_xy_separation_nm": 1.214872757772391,
+        "theoretical_endpoint_x_separation_nm": 0.8193260477503813,
+        "absolute_x_separation_error_nm": 1.27675647831893e-14,
+        "half_separation_nm": 0.40966302387519066,
+        "shared_prediction_checks": [
+          {
+            "model_name": "I0Control",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4096644969317822,
+            "max_endpoint_xy_error_nm": 0.6074383306368439,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "I0Control",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.40966302387533915,
+            "max_endpoint_xy_error_nm": 0.607436378886338,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.41134073465362064,
+            "max_endpoint_xy_error_nm": 0.6074544003922204,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M2",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4113458855900518,
+            "max_endpoint_xy_error_nm": 0.6074593623589919,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 0.4104413747067923,
+            "max_endpoint_xy_error_nm": 0.6090064039959155,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "M3",
+            "track": "U",
+            "max_endpoint_x_error_nm": 0.4104476867536704,
+            "max_endpoint_xy_error_nm": 0.6090127382515762,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 55.673332391321516,
+            "max_endpoint_xy_error_nm": 62.42288019901582,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "constant_velocity",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 55.673332391321516,
+            "max_endpoint_xy_error_nm": 62.42288019901582,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "D_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_dense",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "T+XY_sparse",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          },
+          {
+            "model_name": "persistence",
+            "track": "U",
+            "max_endpoint_x_error_nm": 10.370810142138936,
+            "max_endpoint_xy_error_nm": 15.214333217295419,
+            "passes_half_separation_bound": true
+          }
+        ],
+        "all_shared_predictions_pass": true
+      }
+    ]
+  },
+  "note": "The paired bound is pair-specific. It is not an experimental noise floor and does not apply to arbitrary protocols. For a shared point prediction, at least one member of a pair must have endpoint error at least half the true pair separation."
+}

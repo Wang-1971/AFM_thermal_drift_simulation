@@ -1,0 +1,9 @@
+{
+  "candidate": "F3_prior_gate",
+  "coverage": 0.22777777777777777,
+  "n_accepted": 82,
+  "n_total": 360,
+  "accepted_error_nm": 1.198678031794665,
+  "accepted_improvement_vs_f1_nm": -0.20290501585094978,
+  "note": "Evaluation is shown only as the frozen operating point; no evaluation risk curve is used for selection."
+}

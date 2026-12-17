@@ -1,0 +1,65 @@
+# Phase 3A.1 development configuration.
+#
+# This stage studies causal interaction-strength identification from pre-scan
+# XY history. It does not open, hash, run, or select on the sealed Phase 3
+# confirmation protocols. No neural network is trained.
+
+phase3a1:
+  random_seed: 202811
+  exploratory_seed: 202703
+  t0_s: 960.0
+  frame_time_s: 240.0
+  horizons_s: [10.0, 30.0, 60.0, 120.0, 240.0]
+  development_protocol_cycle: [P1, P2, P3, P4, P6]
+  strength_groups_1_per_K:
+    zero: 0.0
+    low: 0.0025
+    nominal: 0.005
+    high: 0.01
+  combined_strength_group: high
+  paired_L_s: 120.0
+  paired_a_K: 0.1
+  temperature_noise_std_C: 0.035
+  xy_noise_std_nm: [0.75, 0.75]
+  dense_xy_latency_s: 0.5
+  sparse_frame_time_s: 240.0
+  sparse_xy_latency_s: 5.0
+  temperature_latency_s: 0.0
+  original_sparse_window_s: 120.0
+  dense_reference_noise_std_nm: 0.0
+  original_sparse_reference_noise_std_nm: 0.0
+  released_sparse_reference_noise_std_nm: 0.5
+  mode_window_s: 120.0
+  a_prior_mean: 1.0
+  a_prior_std: 0.5
+  mode_prior_std_K: 0.1
+  min_abs_a_update: 0.4
+  min_independent_contrasts: 1
+  max_conditional_se_a: 0.5
+  max_abs_a_deviation: 3.0
+  max_abs_mode_K: 1.5
+  max_mode_condition_number: 100.0
+  hard_rejection_sd_a: 3.0
+  hard_rejection_sd_mode: 6.0
+  primary_decomposition: nominal_base
+  deployable_mode_policy: scalar_only
+  primary_cadence: sparse_released
+  primary_budget: nominal
+  primary_track: T+XY_sparse_released
+  provisional_matched_degradation_nm: 0.05
+  provisional_min_useful_improvement_nm: 0.1
+  primary_metric: pixel_rmse_xy_nm
+  prior_calibration_replicates: 2
+  calibration_protocols: [P1, P2, P3, P6]
+  bootstrap_replicates: 2000
+  bootstrap_seed: 202812
+  bootstrap_confidence: 0.95
+  modes:
+    quick:
+      n_groups: 2
+    exploratory:
+      n_groups: 10
+    pilot:
+      n_groups: 10
+    research:
+      n_groups: 30

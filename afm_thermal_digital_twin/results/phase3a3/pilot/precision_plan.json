@@ -1,0 +1,24 @@
+{
+  "selected_rule_used_for_planning": "PG_innovation",
+  "selected_gate": "PG_innovation",
+  "pilot_group_mean_improvement_nm": 0.1430948493800791,
+  "pilot_group_sd_nm": 0.1321316658180823,
+  "pilot_n_groups": 6,
+  "planning_sd_nm": 0.1651645822726029,
+  "inflation_factor": 1.25,
+  "target_ci_halfwidth_nm": 0.1,
+  "n_required": 24,
+  "evaluation_n_groups": 30,
+  "evaluation_n_instruments": 6,
+  "evaluation_protocols": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5"
+  ],
+  "augmented": false,
+  "precision_target_met_at_plan": true,
+  "minimum_groups": 24,
+  "minimum_instruments": 5
+}

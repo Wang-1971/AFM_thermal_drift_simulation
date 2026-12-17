@@ -1,0 +1,70 @@
+{
+  "phase": "3A.1",
+  "mode": "quick",
+  "seed_namespace": "replication",
+  "random_seed": 202811,
+  "n_groups": 2,
+  "protocol_cycle": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P6"
+  ],
+  "strength_groups_1_per_K": [
+    [
+      "zero",
+      0.0
+    ],
+    [
+      "low",
+      0.0025
+    ],
+    [
+      "nominal",
+      0.005
+    ],
+    [
+      "high",
+      0.01
+    ]
+  ],
+  "combined_strength_group": "high",
+  "primary_cadence": "sparse_released",
+  "primary_budget": "nominal",
+  "primary_track": "T+XY_sparse_released",
+  "primary_decomposition": "nominal_base",
+  "deployable_mode_policy": "scalar_only",
+  "primary_metric": "pixel_rmse_xy_nm",
+  "provisional_matched_degradation_nm": 0.05,
+  "provisional_min_useful_improvement_nm": 0.1,
+  "tolerance_basis": "Provisional pilot-scale tolerances from the Phase 3A error scale; no application-derived requirement was available. Practical acceptance is therefore reported as effect sizes and left undecided.",
+  "gating": {
+    "min_independent_contrasts": 1,
+    "max_conditional_se_a": 0.5,
+    "min_abs_a_update": 0.4,
+    "max_abs_a_deviation": 3.0,
+    "max_abs_mode_K": 1.5,
+    "max_mode_condition_number": 100.0,
+    "hard_rejection_sd_a": 3.0,
+    "hard_rejection_sd_mode": 6.0
+  },
+  "calibration_budgets": {
+    "zero": {
+      "fallback": "M3",
+      "description": "no interaction calibration"
+    },
+    "nominal": {
+      "fallback": "TCpl_nominal",
+      "a_prior_mean": 1.0,
+      "description": "Phase 3A nominal-strength calibration runs only"
+    },
+    "prior": {
+      "fallback": "TCpl_prior",
+      "description": "offline recalibration on prior runs from the same fixed-strength instrument; declared budget is the prior-run calibration set"
+    }
+  },
+  "sealed_protocols_accessed": false,
+  "frozen_before_test_groups": true,
+  "note": "Settings were fixed before the fresh replication groups were generated. The original 3A groups were exploratory; no fresh-group outcome was used to choose thresholds."
+}

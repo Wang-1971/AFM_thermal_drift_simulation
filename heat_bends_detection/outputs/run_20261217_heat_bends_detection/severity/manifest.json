@@ -1,0 +1,44 @@
+{
+  "origin": "copy_of_existing_randomized_severity_test_benchmark",
+  "run_id": "run_20261217_heat_bends_detection",
+  "generated_at": "2026-12-17T13:51:38.529838+00:00",
+  "source_dataset": "../simuscan_drift/runs/simuscan_geometric/dataset",
+  "source_manifest_sha256": "f95018b2c84595b803a3046c2caaed5c4ae0b22b2788f148b2eeb751dd5d7cb8",
+  "source_bank": {
+    "path": "../simuscan_drift/data/drift_bank.npz",
+    "sha256": "866befa489b27252e92dca0f9378235864755bb2cbd8e66533e067d742f70ce8"
+  },
+  "conditions": {
+    "clean": {
+      "directory": "outputs/run_20261217_heat_bends_detection/severity/test_clean",
+      "source_condition": "test_clean",
+      "images": 16,
+      "objects": 128
+    },
+    "mild": {
+      "directory": "outputs/run_20261217_heat_bends_detection/severity/test_drift_mild",
+      "source_condition": "test_drift_mild",
+      "images": 16,
+      "objects": 128
+    },
+    "medium": {
+      "directory": "outputs/run_20261217_heat_bends_detection/severity/test_drift_medium",
+      "source_condition": "test_drift_medium",
+      "images": 16,
+      "objects": 128
+    },
+    "severe": {
+      "directory": "outputs/run_20261217_heat_bends_detection/severity/test_drift_severe",
+      "source_condition": "test_drift_severe",
+      "images": 16,
+      "objects": 128
+    }
+  },
+  "clean_consistency": {
+    "paired_clean_compared_to_severity_clean": true,
+    "missing_files": [],
+    "mismatched_files": [],
+    "consistent": true
+  },
+  "note": "This is the separate randomized severity benchmark. It is not the controlled A/B program replay."
+}

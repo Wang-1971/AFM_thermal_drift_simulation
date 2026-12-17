@@ -1,0 +1,43 @@
+{
+  "stage": "3a1",
+  "mode": "quick",
+  "seed_namespace": "replication",
+  "n_groups": 2,
+  "n_runs": 16,
+  "groups": [
+    "a1_replication|G000",
+    "a1_replication|G001"
+  ],
+  "run_ids": [
+    "a1_replication|G000|strength|zero",
+    "a1_replication|G000|strength|low",
+    "a1_replication|G000|strength|nominal",
+    "a1_replication|G000|strength|high",
+    "a1_replication|G000|hidden_nominal|plus",
+    "a1_replication|G000|hidden_nominal|minus",
+    "a1_replication|G000|combined|plus",
+    "a1_replication|G000|combined|minus",
+    "a1_replication|G001|strength|zero",
+    "a1_replication|G001|strength|low",
+    "a1_replication|G001|strength|nominal",
+    "a1_replication|G001|strength|high",
+    "a1_replication|G001|hidden_nominal|plus",
+    "a1_replication|G001|hidden_nominal|minus",
+    "a1_replication|G001|combined|plus",
+    "a1_replication|G001|combined|minus"
+  ],
+  "grouping": {
+    "each_group": "four strength levels (zero, low, nominal, high), a hidden-frame pair at the zero strength, and a combined hidden-frame plus high-strength pair; all share protocol, thermal states and noise streams"
+  },
+  "prior_calibration_groups": [
+    "high",
+    "low",
+    "nominal",
+    "zero"
+  ],
+  "sealed_protocols_accessed": false,
+  "primary_cadence": "sparse_released",
+  "primary_budget": "nominal",
+  "primary_track": "T+XY_sparse_released",
+  "primary_decomposition": "nominal_base"
+}

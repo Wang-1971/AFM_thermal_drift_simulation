@@ -1,0 +1,99 @@
+{
+  "phase2_p5_baseline": {
+    "M2_calibrated_coupling": {
+      "reproduced_image_rmse_vs_stored_ground_truth_nm": 0.0008333227462000003,
+      "stored_image_rmse_nm": 0.0008333227462000003,
+      "image_rmse_abs_difference_nm": 0.0,
+      "max_abs_drift_difference_vs_stored_nm": 0.0,
+      "scan_start_time_s": 900.0,
+      "scan_end_time_s": 1140.0
+    },
+    "M3_joint_identifiable": {
+      "reproduced_image_rmse_vs_stored_ground_truth_nm": 0.0008818686468306051,
+      "stored_image_rmse_nm": 0.0008818686468306051,
+      "image_rmse_abs_difference_nm": 0.0,
+      "max_abs_drift_difference_vs_stored_nm": 0.0,
+      "scan_start_time_s": 900.0,
+      "scan_end_time_s": 1140.0
+    },
+    "m2_minus_m3_image_rmse_nm": -4.8545900630604807e-05
+  },
+  "starting_point": {
+    "reported_legacy_tests": 106,
+    "reported_p5_advantage": "sequential M2 slightly better than joint M3 on P5 image RMSE"
+  },
+  "audit_checks": {
+    "fit_tolerance_phase2_thermal_identification": {
+      "start_factors": [
+        0.8,
+        1.0,
+        1.2
+      ],
+      "tau_bounds_factor": [
+        0.1,
+        10.0
+      ],
+      "max_nfev": 200,
+      "ftol": 1e-10,
+      "xtol": 1e-10,
+      "gtol": 1e-10
+    },
+    "fit_tolerance_phase2_joint_calibration": {
+      "lambda_d": 1.0,
+      "lambda_r": 1e-06,
+      "regularization_scale_nm_per_K": 1.0,
+      "estimate_hidden_time_constants": true,
+      "start_factors": [
+        0.8,
+        1.0,
+        1.2
+      ],
+      "tau_bounds_factor": [
+        0.1,
+        10.0
+      ],
+      "b_parameter_scale_nm_per_K": 10.0,
+      "b_bounds_nm_per_K": [
+        -100.0,
+        100.0
+      ],
+      "max_nfev_varpro": 100,
+      "max_nfev_joint": 60,
+      "ftol": 1e-09,
+      "xtol": 1e-09,
+      "gtol": 1e-09
+    },
+    "generator_vs_state_space_solver": {
+      "n_samples": 1861,
+      "max_abs_temperature_difference_C": 8.048473532085154e-08,
+      "max_abs_feature_difference_K": 4.194301972404446e-08,
+      "max_abs_rate_difference_C_per_s": 2.299563834490259e-09,
+      "baseline_solver": "solve_ivp",
+      "state_space_solver": "exact_piecewise_linear",
+      "absolute_tolerance_C": 1e-08,
+      "rtol": 1e-08,
+      "atol": 1e-10
+    },
+    "time_alignment_p5_prediction_vs_truth": {
+      "exact_match": true,
+      "max_abs_difference_s": 0.0
+    },
+    "reference_handling": {
+      "phase2_observation_reference": "reference_time_s=0, instantaneous in the preserved benchmark",
+      "phase2_uncertainty_intervals": "computed on the stored P5 1 s grid with exact time alignment",
+      "phase3_dense_reference": "d(t)-d(0); t=0 is the known synthetic start",
+      "phase3_sparse_reference": "frame mean relative to reference frame 0"
+    },
+    "sensor_bias": {
+      "phase1_phase2_generator": "zero bias in the nominal synthetic benchmark",
+      "phase3_generator": "zero bias; paired members share the same realized sensor noise",
+      "phase3_conditioning": "known/declared bias is subtracted; no bias is estimated from test data"
+    },
+    "observation_release": {
+      "phase2_benchmark": "instantaneous 1 s observations in the preserved benchmark",
+      "phase3_dense": "1 s synthetic diagnostic with 0.5 s processing latency",
+      "phase3_sparse": "240 s frame means with 5 s release latency"
+    }
+  },
+  "note": "The Phase 2 results are read-only inputs; Phase 3A writes only below results/phase3/3a."
+}

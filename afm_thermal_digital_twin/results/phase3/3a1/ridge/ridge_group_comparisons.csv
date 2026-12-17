@@ -1,0 +1,3 @@
+comparison,baseline_method,candidate_method,track,kind,strength_name,n_groups,mean_baseline_nm,mean_candidate_nm,mean_improvement_nm,median_improvement_nm,win_count,ci_low_nm,ci_high_nm,screen_label
+ridge_minus_classical,baseline,ridge,T+XY_sparse_released,,,10,0.5365859041847896,0.5410828090086232,-0.004496904823833614,-0.005230430967447408,4,-0.019510787969328824,0.009779336332568883,ridge
+ridge_shuffled_minus_classical,baseline,ridge,T+XY_sparse_released,,,10,0.5365859041847896,0.54336610757916,-0.006780203394370571,-0.008011045320587301,5,-0.01704812901080026,0.004961360340468517,ridge_shuffled

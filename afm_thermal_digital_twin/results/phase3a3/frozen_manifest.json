@@ -1,0 +1,33 @@
+{
+  "phase": "3A.3",
+  "design_sha256": "62e059318b7127f08f3ffd541654f8956af1687850acf6fe34c12e73bdf2d697",
+  "frozen_files": {
+    "src/phase3a3_gate.py": "04541ccab4125449bb332b25b7627280fd9f16fc766fd2e5067e2b1fbe94f640",
+    "src/phase3a3_pipeline.py": "af7b44c37bd22cf6f860c1884377800e727bf5ac0eea684db94311b78d8ece5f",
+    "src/phase3a3_analysis.py": "a6abe8333f4fa9300ffbe6958b6f6a3ab60d532c888e4f4d2c9f207937876406",
+    "src/phase3a3_config.py": "7fa769dccf41fb50284d8979828c9ff677709523da556f551f69b5cc9e51d552",
+    "src/phase3a3_simulation.py": "ae552ca1d782e6253749b8e11f811a1eaa0ccd519fa60a32d25613fdd05ad350",
+    "src/phase3a3_preservation.py": "bbc872c36b3881d8c6c5fe20a21f9b78d4397fff604d10460acd923a6c264219",
+    "configs/phase3a3.yaml": "117ce35d3d3daffcbae7ef91d5d715a6171901aaa8d8c2d7bb0306a305b1802c",
+    "configs/phase3a3_protocols.yaml": "31d42ef81c592f73fba11bb5e8b852c068dec233f7920bb96fd969450cf01892",
+    "PHASE3A3_PROTOCOL.md": "5cdd06f73dc907a69c3b98d3b623f504191aeebc8b8a0db2ecc73ea4eeebcb31",
+    "results/phase3a3/group_assignments/evaluation.csv": "36eb2b6fe42967b1d81d9348829ec1e7013dad808309ba0b800a761d7e9bb9d6",
+    "results/phase3a3/pilot/acceptance_gate_selection.csv": "b64e293d9304b882f00c87a9d713beb94a2a76090915e48f57e3fa2b9ecd5f55",
+    "results/phase3a3/pilot/precision_plan.json": "481ac17e014185d88caff910199ba77185b80e1554c615d1531ecb4a846afb92"
+  },
+  "selected_gate_rule": "PG_innovation",
+  "evaluation_design": {
+    "n_groups": 30,
+    "n_instruments": 6,
+    "protocols": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "augmented": false,
+    "n_required": 24
+  },
+  "note": "Hash manifest frozen before the one-time evaluation. The sealed protocol file is excluded."
+}

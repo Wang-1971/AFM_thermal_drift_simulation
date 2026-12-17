@@ -1,0 +1,99 @@
+{
+  "available": true,
+  "origin": "newly_computed_values_compared_to_imported_and_user_reported_records",
+  "historical_source": "../simuscan_drift/runs/simuscan_geometric/eval/metrics.json",
+  "historical_source_sha256": "1fd4c719389b64d205b9dfbb623867b3b2b20eb03f5abc17ef787194cff8544c",
+  "historical_arm_mapping": {
+    "base": "base",
+    "drift_ft": "tuned"
+  },
+  "historical_condition_mapping": {
+    "clean": "test_clean",
+    "mild": "test_drift_mild",
+    "medium": "test_drift_medium",
+    "severe": "test_drift_severe"
+  },
+  "rows": [
+    {
+      "arm": "base",
+      "condition": "clean",
+      "new_value": 0.750770918820965,
+      "historical_value": 0.750770918820965,
+      "absolute_difference": 0.0,
+      "user_reported_rounded": 0.7508,
+      "historical_arm_label": "base",
+      "historical_subset": "test_clean"
+    },
+    {
+      "arm": "base",
+      "condition": "mild",
+      "new_value": 0.7681339010682995,
+      "historical_value": 0.7681339010682995,
+      "absolute_difference": 0.0,
+      "user_reported_rounded": 0.7681,
+      "historical_arm_label": "base",
+      "historical_subset": "test_drift_mild"
+    },
+    {
+      "arm": "base",
+      "condition": "medium",
+      "new_value": 0.7432599041164425,
+      "historical_value": 0.7432599041164425,
+      "absolute_difference": 0.0,
+      "user_reported_rounded": 0.7433,
+      "historical_arm_label": "base",
+      "historical_subset": "test_drift_medium"
+    },
+    {
+      "arm": "base",
+      "condition": "severe",
+      "new_value": 0.7467652845290027,
+      "historical_value": 0.7467652845290027,
+      "absolute_difference": 0.0,
+      "user_reported_rounded": 0.7468,
+      "historical_arm_label": "base",
+      "historical_subset": "test_drift_severe"
+    },
+    {
+      "arm": "drift_ft",
+      "condition": "clean",
+      "new_value": 0.8582271701088718,
+      "historical_value": 0.8582271701088718,
+      "absolute_difference": 0.0,
+      "user_reported_rounded": 0.8582,
+      "historical_arm_label": "tuned",
+      "historical_subset": "test_clean"
+    },
+    {
+      "arm": "drift_ft",
+      "condition": "mild",
+      "new_value": 0.8656634274261371,
+      "historical_value": 0.8656634274261371,
+      "absolute_difference": 0.0,
+      "user_reported_rounded": 0.8657,
+      "historical_arm_label": "tuned",
+      "historical_subset": "test_drift_mild"
+    },
+    {
+      "arm": "drift_ft",
+      "condition": "medium",
+      "new_value": 0.8193652437916528,
+      "historical_value": 0.8193652437916528,
+      "absolute_difference": 0.0,
+      "user_reported_rounded": 0.8194,
+      "historical_arm_label": "tuned",
+      "historical_subset": "test_drift_medium"
+    },
+    {
+      "arm": "drift_ft",
+      "condition": "severe",
+      "new_value": 0.8285317890102946,
+      "historical_value": 0.8285317890102946,
+      "absolute_difference": 0.0,
+      "user_reported_rounded": 0.8285,
+      "historical_arm_label": "tuned",
+      "historical_subset": "test_drift_severe"
+    }
+  ],
+  "note": "The user_reported_rounded column is the rounded value quoted in the task prompt. It is a cross-check only and is not used as a computed result."
+}

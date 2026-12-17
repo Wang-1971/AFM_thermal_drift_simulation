@@ -1,0 +1,30 @@
+{
+  "stage": "3a_reproduction",
+  "mode": "pilot",
+  "random_seed": 202703,
+  "development_protocol_cycle": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P6"
+  ],
+  "calibration_protocols": [
+    "P1",
+    "P2",
+    "P3",
+    "P6"
+  ],
+  "excluded_inspected_protocol": "P5",
+  "paired_protocol": "P4",
+  "transfer_protocol": "P4",
+  "transfer_instruments": [
+    "I1",
+    "I2"
+  ],
+  "transfer_calibration_budget": "none (zero-shot)",
+  "n_groups": 50,
+  "split_unit": "whole latent run; paired members and shared noise draws remain grouped",
+  "sealed_protocols_accessed": false,
+  "note": "Isolated Phase 3A reproduction; sealed Phase 3 protocols were not opened."
+}

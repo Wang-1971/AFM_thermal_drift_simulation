@@ -1,0 +1,13 @@
+# Phase 2 uncertainty-propagation settings.
+# The default is a lightweight research benchmark.  Larger ensembles can be
+# selected by editing these counts; they do not change the physical model.
+
+n_parameter_realizations: 12
+n_initial_state_realizations: 6
+n_bootstrap: 6
+n_coverage_replicates: 100
+confidence_level: 0.95
+block_length_samples: 20
+random_seed: 202602
+initial_state_std_C: [0.20, 0.20, 0.20, 0.20, 0.20, 0.20]
+image_metrics_for_initial_state: true

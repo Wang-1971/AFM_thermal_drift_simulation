@@ -1,0 +1,824 @@
+{
+  "origin": "newly_computed_in_this_run",
+  "run_id": "run_20261217_heat_bends_detection",
+  "generated_at": "2026-12-17T13:51:58.611093+00:00",
+  "settings": {
+    "imgsz": 256,
+    "batch": 8,
+    "device": "cpu",
+    "workers": 0,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "half": false,
+    "rect": true,
+    "plots": false,
+    "verbose": false,
+    "split": "test",
+    "metric_definitions": {
+      "mAP50_95_box": "Dataset-level box mAP at IoU 0.50:0.95 on the 0-1 scale.",
+      "mAP50_box": "Dataset-level box AP at IoU 0.50 averaged over classes on the 0-1 scale."
+    },
+    "ultralytics": "8.4.244",
+    "torch": "2.8.0+cu126",
+    "explanation": "Ultralytics 8.4.244 YOLO.val method defaults are rect=True; the historical evaluator omitted rect and therefore used that default. We pass rect=True explicitly. The historical evaluator also used the validation defaults conf=0.001, iou=0.7, max_det=300; we pass those explicitly as well. No confidence threshold was selected on the test sets. Rectangular validation batching is an evaluator setting, not a test-set-tuned inference threshold."
+  },
+  "datasets": {
+    "paired": {
+      "root": "outputs/run_20261217_heat_bends_detection/paired_ab",
+      "manifest_sha256": "030a30dc53f43ae7e1bcf02d1e1a584a77d44bdb91a4fa68c24400a2428f0da4",
+      "conditions": [
+        "clean",
+        "program_A",
+        "program_B"
+      ]
+    },
+    "severity": {
+      "root": "outputs/run_20261217_heat_bends_detection/severity",
+      "manifest_sha256": "803ecd9c4a23cb754cf36a7b5a62c8dc9ac1fe6605e678b82d131ec5207a5b24",
+      "conditions": [
+        "clean",
+        "mild",
+        "medium",
+        "severe"
+      ],
+      "note": "Historical randomized severity benchmark; not the controlled A/B replay."
+    }
+  },
+  "arms": {
+    "generated_at": "2026-12-17T13:51:36.972333+00:00",
+    "run_id": "run_20261217_heat_bends_detection",
+    "available_arms": [
+      "base",
+      "drift_ft",
+      "clean_ft"
+    ],
+    "arms": {
+      "base": {
+        "sha256": "d8a40f7f42857cf1bd005ba88f3c615f699256b2169894d370fee5dea9f3f5cd",
+        "size_bytes": 22502371,
+        "task": "detect",
+        "names": [
+          "rectangle",
+          "circle",
+          "triangle",
+          "hexagon"
+        ],
+        "checkpoint_date": "2025-03-20T08:49:07.490712",
+        "checkpoint_ultralytics_version": "8.3.93",
+        "checkpoint_license_field": "AGPL-3.0 (https://ultralytics.com/license)",
+        "train_args": {
+          "epochs": 64,
+          "imgsz": 512,
+          "batch": 64,
+          "freeze": null,
+          "device": 0,
+          "seed": 0,
+          "mosaic": 0.1,
+          "amp": true,
+          "workers": 8,
+          "deterministic": true,
+          "task": "detect",
+          "plots": true,
+          "cache": false,
+          "model_name": "yolov8s.pt",
+          "data_identifier": "./synthetic/dataset.yaml",
+          "project": "./results_yolo_trainig",
+          "name": "Mi_model_n"
+        },
+        "label": "base",
+        "logical_path": "../../SimuScan-AFMtools/AppAutomatitation/models/geometric.pt",
+        "origin": "upstream_original_checkpoint",
+        "origin_note": "Original SimuScan-AFMtools geometric.pt. The checkpoint records training data './synthetic/dataset.yaml'; that training set is not present locally and no itemized image list is available, so overlap with the evaluation test split is unknown.",
+        "test_split_overlap": "unknown; not documented in the local upstream repository"
+      },
+      "drift_ft": {
+        "sha256": "6d95460deace8e5cc7c4aadcfdd1ce1beee731878307124b602a044b723c0db7",
+        "size_bytes": 22469930,
+        "task": "detect",
+        "names": [
+          "rectangle",
+          "circle",
+          "triangle",
+          "hexagon"
+        ],
+        "checkpoint_date": "2026-12-17T12:35:10.366878+00:00",
+        "checkpoint_ultralytics_version": "8.4.244",
+        "checkpoint_license_field": "AGPL-3.0 (https://ultralytics.com/license)",
+        "train_args": {
+          "epochs": 3,
+          "imgsz": 256,
+          "batch": 8,
+          "freeze": 10,
+          "device": "cpu",
+          "seed": 2025,
+          "mosaic": 0.0,
+          "amp": false,
+          "workers": 0,
+          "deterministic": true,
+          "task": "detect",
+          "plots": true,
+          "cache": false,
+          "model_name": "geometric.pt",
+          "data_identifier": "<absolute training path omitted>",
+          "name": "quick"
+        },
+        "label": "drift_ft",
+        "logical_path": "../simuscan_drift/runs/simuscan_geometric/finetune/quick/weights/best.pt",
+        "origin": "historical_simuscan_drift_quick_checkpoint",
+        "origin_note": "Existing quick fine-tuned checkpoint from the SimuScan-Drift run. Training data was the 56-image train split with two random drift variants per image; the 16 test images were not used for training.",
+        "test_split_overlap": "none by source split (train-only source IDs)"
+      },
+      "clean_ft": {
+        "sha256": "b9a37f546996c516dc35536819ebb2bab77eb0d9cde6a29f34447c713ade02d4",
+        "size_bytes": 22469866,
+        "task": "detect",
+        "names": [
+          "rectangle",
+          "circle",
+          "triangle",
+          "hexagon"
+        ],
+        "checkpoint_date": "2026-12-17T13:30:09.723252+00:00",
+        "checkpoint_ultralytics_version": "8.4.244",
+        "checkpoint_license_field": "AGPL-3.0 (https://ultralytics.com/license)",
+        "train_args": {
+          "epochs": 3,
+          "imgsz": 256,
+          "batch": 8,
+          "freeze": 10,
+          "device": "cpu",
+          "seed": 2025,
+          "mosaic": 0.0,
+          "amp": false,
+          "workers": 0,
+          "deterministic": true,
+          "task": "detect",
+          "plots": true,
+          "cache": false,
+          "model_name": "geometric.pt",
+          "data_identifier": "outputs\\run_20261217_heat_bends_detection\\clean_control\\dataset\\dataset.yaml",
+          "project": "../../outputs/run_20261217_heat_bends_detection/clean_control/train",
+          "name": "quick"
+        },
+        "label": "clean_ft",
+        "logical_path": "outputs/run_20261217_heat_bends_detection/clean_control/train/quick/weights/best.pt",
+        "origin": "new_clean_control_checkpoint_in_this_run",
+        "origin_note": "Clean-only control trained in this run from geometric.pt with the same quick budget as the historical drift arm. The 16 test images were not used for training.",
+        "test_split_overlap": "none by source split (train-only source IDs)"
+      }
+    },
+    "class_mapping": {
+      "source_dataset_yaml": "../../SimuScan-AFMtools/datasets/20250922_174657_YOLO/dataset.yaml",
+      "source_dataset_yaml_sha256": "ec9dc0212d3f80f72f117d7dd15d8e868ff9072b6990f39355ba141ff3a5166f",
+      "source_names_from_yaml": [
+        "ellipse",
+        "hexagon",
+        "square",
+        "triangle"
+      ],
+      "source_names_expected": [
+        "ellipse",
+        "hexagon",
+        "square",
+        "triangle"
+      ],
+      "source_names_match": true,
+      "target_names_configured": [
+        "rectangle",
+        "circle",
+        "triangle",
+        "hexagon"
+      ],
+      "target_names_match_base_checkpoint": true,
+      "base_checkpoint_names": [
+        "rectangle",
+        "circle",
+        "triangle",
+        "hexagon"
+      ],
+      "class_map": {
+        "0": 1,
+        "1": 3,
+        "2": 0,
+        "3": 2
+      },
+      "class_map_is_bijection": true,
+      "semantic_pairs": {
+        "ellipse": "circle",
+        "hexagon": "hexagon",
+        "square": "rectangle",
+        "triangle": "triangle"
+      },
+      "class_map_matches_semantic_pairs": true,
+      "verified": true
+    },
+    "source_dataset": {
+      "dataset_dir": "../../SimuScan-AFMtools/datasets/20250922_174657_YOLO",
+      "split_image_counts": {
+        "train": 56,
+        "val": 8,
+        "test": 16
+      },
+      "expected_split_image_counts": {
+        "train": 56,
+        "val": 8,
+        "test": 16
+      },
+      "test_label_objects": 128,
+      "expected_test_label_objects": 128,
+      "split_counts_match": true,
+      "test_object_count_matches": true
+    },
+    "upstream_repository": {
+      "name": "SimuScan-AFMtools",
+      "local_commit": "dc74a54a29060b03a125b9b0a1ce9e93a5dd6af3",
+      "license_file": "../../SimuScan-AFMtools/LICENSE",
+      "license_note": "The upstream repository is distributed under CC BY 4.0. Ultralytics checkpoint metadata internally reports AGPL-3.0. Check upstream terms before redistributing any checkpoint or derived data."
+    },
+    "notes": {
+      "unknown_overlap": "The original geometric.pt training overlap with the 20250922_174657_YOLO test split is not documented locally and remains unknown.",
+      "preprocessing": "Input images are read as 8-bit grayscale, resized by the evaluator to the configured inference size, and no extra color conversion is applied."
+    },
+    "environment": {
+      "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+      "python_version": "3.9.25",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "packages": {
+        "numpy": "2.0.2",
+        "scipy": "1.13.1",
+        "matplotlib": "3.9.4",
+        "pandas": "2.3.3",
+        "yaml": "6.0.3",
+        "PIL": "11.3.0",
+        "ultralytics": "8.4.244",
+        "torch": "2.8.0+cu126",
+        "cv2": "5.1.0"
+      }
+    }
+  },
+  "results": {
+    "paired": {
+      "base": {
+        "clean": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.750770918820965,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9913223775650234,
+          "recall_box": 1.0,
+          "fitness": 0.750770918820965,
+          "per_class_mAP50_95_box": [
+            0.7226443894389438,
+            0.7900417401379646,
+            0.7215768243491015,
+            0.7688207213578501
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "program_A": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8144284482516543,
+          "mAP50_box": 1.0,
+          "precision_box": 0.989376547150612,
+          "recall_box": 0.9933327124193264,
+          "fitness": 0.8144284482516543,
+          "per_class_mAP50_95_box": [
+            0.8006747569166853,
+            0.8688998810595345,
+            0.7908604539460031,
+            0.7972787010843941
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "program_B": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.7446101581966642,
+          "mAP50_box": 0.9381188118811881,
+          "precision_box": 0.9927173195671914,
+          "recall_box": 0.930315384258119,
+          "fitness": 0.7446101581966642,
+          "per_class_mAP50_95_box": [
+            0.5863215669393027,
+            0.8523530451784674,
+            0.7558613176985901,
+            0.783904702970297
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        }
+      },
+      "drift_ft": {
+        "clean": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8582271701088718,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9867542831483824,
+          "recall_box": 1.0,
+          "fitness": 0.8582271701088718,
+          "per_class_mAP50_95_box": [
+            0.8276296424343939,
+            0.8828274107583173,
+            0.8689816866302016,
+            0.8534699406125746
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "program_A": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8827432764710608,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9909095432437678,
+          "recall_box": 0.9982376827030132,
+          "fitness": 0.8827432764710608,
+          "per_class_mAP50_95_box": [
+            0.8770670321507854,
+            0.8830931753889676,
+            0.8872586633663365,
+            0.8835542349781538
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "program_B": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8147157208392111,
+          "mAP50_box": 0.9381188118811881,
+          "precision_box": 0.9912960323732157,
+          "recall_box": 0.9375,
+          "fitness": 0.8147157208392111,
+          "per_class_mAP50_95_box": [
+            0.6235711071107111,
+            0.9008359334692775,
+            0.8608819637724141,
+            0.8735738790044417
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        }
+      },
+      "clean_ft": {
+        "clean": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8531718710496825,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9936129420839541,
+          "recall_box": 1.0,
+          "fitness": 0.8531718710496825,
+          "per_class_mAP50_95_box": [
+            0.838694575979337,
+            0.880398102310231,
+            0.826370226308345,
+            0.8672245796008171
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "program_A": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8682472990469228,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9942979199632459,
+          "recall_box": 1.0,
+          "fitness": 0.8682472990469228,
+          "per_class_mAP50_95_box": [
+            0.8465629420084866,
+            0.8995397076463993,
+            0.8721864686468648,
+            0.8547000778859399
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "program_B": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.830390453479044,
+          "mAP50_box": 0.9381188118811881,
+          "precision_box": 0.9943132491657581,
+          "recall_box": 0.9375,
+          "fitness": 0.830390453479044,
+          "per_class_mAP50_95_box": [
+            0.6600997599759976,
+            0.9157301980198019,
+            0.8648742984897568,
+            0.8808575574306199
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        }
+      }
+    },
+    "severity": {
+      "base": {
+        "clean": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.750770918820965,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9913223775650234,
+          "recall_box": 1.0,
+          "fitness": 0.750770918820965,
+          "per_class_mAP50_95_box": [
+            0.7226443894389438,
+            0.7900417401379646,
+            0.7215768243491015,
+            0.7688207213578501
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "mild": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.7681339010682995,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9869380127371032,
+          "recall_box": 0.9846079246185443,
+          "fitness": 0.7681339010682995,
+          "per_class_mAP50_95_box": [
+            0.7283452298530969,
+            0.8212895087585682,
+            0.7315298535603229,
+            0.7913710121012102
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "medium": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.7432599041164425,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9826538151993149,
+          "recall_box": 0.9849830541383724,
+          "fitness": 0.7432599041164425,
+          "per_class_mAP50_95_box": [
+            0.6294984544403712,
+            0.819578703279524,
+            0.7369884488448845,
+            0.78697400990099
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "severe": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.7467652845290027,
+          "mAP50_box": 0.9632258592238534,
+          "precision_box": 0.9738417784627964,
+          "recall_box": 0.9585799070375456,
+          "fitness": 0.7467652845290027,
+          "per_class_mAP50_95_box": [
+            0.6193851171272128,
+            0.8140291054967564,
+            0.7603300330033003,
+            0.7933168824887414
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        }
+      },
+      "drift_ft": {
+        "clean": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8582271701088718,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9867542831483824,
+          "recall_box": 1.0,
+          "fitness": 0.8582271701088718,
+          "per_class_mAP50_95_box": [
+            0.8276296424343939,
+            0.8828274107583173,
+            0.8689816866302016,
+            0.8534699406125746
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "mild": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8656634274261371,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9894427504134006,
+          "recall_box": 1.0,
+          "fitness": 0.8656634274261371,
+          "per_class_mAP50_95_box": [
+            0.79992747960447,
+            0.9022442605372077,
+            0.8601561584729902,
+            0.9003258110898809
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "medium": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8193652437916528,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9942013822016591,
+          "recall_box": 1.0,
+          "fitness": 0.8193652437916528,
+          "per_class_mAP50_95_box": [
+            0.6758633432428569,
+            0.9075046822962793,
+            0.8321585865483099,
+            0.8619343630791649
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "severe": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8285317890102946,
+          "mAP50_box": 0.9900990099009901,
+          "precision_box": 0.9877603894191488,
+          "recall_box": 0.9866741872040644,
+          "fitness": 0.8285317890102946,
+          "per_class_mAP50_95_box": [
+            0.6893850134539071,
+            0.9104290429042905,
+            0.8580933599458482,
+            0.8562197397371316
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        }
+      },
+      "clean_ft": {
+        "clean": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8531718710496825,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9936129420839541,
+          "recall_box": 1.0,
+          "fitness": 0.8531718710496825,
+          "per_class_mAP50_95_box": [
+            0.838694575979337,
+            0.880398102310231,
+            0.826370226308345,
+            0.8672245796008171
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "mild": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8687112781541731,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9957669129020164,
+          "recall_box": 1.0,
+          "fitness": 0.8687112781541731,
+          "per_class_mAP50_95_box": [
+            0.8109033663912297,
+            0.9178360778266074,
+            0.8620766163154776,
+            0.8840290520833782
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "medium": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8351829569841838,
+          "mAP50_box": 1.0,
+          "precision_box": 0.9971445712649298,
+          "recall_box": 0.9981383698309563,
+          "fitness": 0.8351829569841838,
+          "per_class_mAP50_95_box": [
+            0.6828136058947509,
+            0.917644294649245,
+            0.8599595709570957,
+            0.8803143564356436
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        },
+        "severe": {
+          "images": 16,
+          "instances": 128,
+          "mAP50_95_box": 0.8295355554870522,
+          "mAP50_box": 0.9900990099009901,
+          "precision_box": 0.9952993740759992,
+          "recall_box": 0.9886215050851614,
+          "fitness": 0.8295355554870522,
+          "per_class_mAP50_95_box": [
+            0.6684508289538631,
+            0.9012204640694692,
+            0.8791232412714954,
+            0.8693476876533808
+          ],
+          "class_names": [
+            "rectangle",
+            "circle",
+            "triangle",
+            "hexagon"
+          ]
+        }
+      }
+    }
+  },
+  "predictions_file": "outputs/run_20261217_heat_bends_detection/evaluation/predictions.json",
+  "notes": {
+    "test_set_used_for_selection": false,
+    "test_set_used_for_threshold_tuning": false,
+    "baseline_test_overlap": "The original geometric.pt training overlap with the 20250922_174657_YOLO test split is unknown and is disclosed as such in assets.json."
+  },
+  "historical_crosscheck": {
+    "available": true,
+    "origin": "newly_computed_values_compared_to_imported_and_user_reported_records",
+    "historical_source": "../simuscan_drift/runs/simuscan_geometric/eval/metrics.json",
+    "historical_source_sha256": "1fd4c719389b64d205b9dfbb623867b3b2b20eb03f5abc17ef787194cff8544c",
+    "historical_arm_mapping": {
+      "base": "base",
+      "drift_ft": "tuned"
+    },
+    "historical_condition_mapping": {
+      "clean": "test_clean",
+      "mild": "test_drift_mild",
+      "medium": "test_drift_medium",
+      "severe": "test_drift_severe"
+    },
+    "rows": [
+      {
+        "arm": "base",
+        "condition": "clean",
+        "new_value": 0.750770918820965,
+        "historical_value": 0.750770918820965,
+        "absolute_difference": 0.0,
+        "user_reported_rounded": 0.7508,
+        "historical_arm_label": "base",
+        "historical_subset": "test_clean"
+      },
+      {
+        "arm": "base",
+        "condition": "mild",
+        "new_value": 0.7681339010682995,
+        "historical_value": 0.7681339010682995,
+        "absolute_difference": 0.0,
+        "user_reported_rounded": 0.7681,
+        "historical_arm_label": "base",
+        "historical_subset": "test_drift_mild"
+      },
+      {
+        "arm": "base",
+        "condition": "medium",
+        "new_value": 0.7432599041164425,
+        "historical_value": 0.7432599041164425,
+        "absolute_difference": 0.0,
+        "user_reported_rounded": 0.7433,
+        "historical_arm_label": "base",
+        "historical_subset": "test_drift_medium"
+      },
+      {
+        "arm": "base",
+        "condition": "severe",
+        "new_value": 0.7467652845290027,
+        "historical_value": 0.7467652845290027,
+        "absolute_difference": 0.0,
+        "user_reported_rounded": 0.7468,
+        "historical_arm_label": "base",
+        "historical_subset": "test_drift_severe"
+      },
+      {
+        "arm": "drift_ft",
+        "condition": "clean",
+        "new_value": 0.8582271701088718,
+        "historical_value": 0.8582271701088718,
+        "absolute_difference": 0.0,
+        "user_reported_rounded": 0.8582,
+        "historical_arm_label": "tuned",
+        "historical_subset": "test_clean"
+      },
+      {
+        "arm": "drift_ft",
+        "condition": "mild",
+        "new_value": 0.8656634274261371,
+        "historical_value": 0.8656634274261371,
+        "absolute_difference": 0.0,
+        "user_reported_rounded": 0.8657,
+        "historical_arm_label": "tuned",
+        "historical_subset": "test_drift_mild"
+      },
+      {
+        "arm": "drift_ft",
+        "condition": "medium",
+        "new_value": 0.8193652437916528,
+        "historical_value": 0.8193652437916528,
+        "absolute_difference": 0.0,
+        "user_reported_rounded": 0.8194,
+        "historical_arm_label": "tuned",
+        "historical_subset": "test_drift_medium"
+      },
+      {
+        "arm": "drift_ft",
+        "condition": "severe",
+        "new_value": 0.8285317890102946,
+        "historical_value": 0.8285317890102946,
+        "absolute_difference": 0.0,
+        "user_reported_rounded": 0.8285,
+        "historical_arm_label": "tuned",
+        "historical_subset": "test_drift_severe"
+      }
+    ],
+    "note": "The user_reported_rounded column is the rounded value quoted in the task prompt. It is a cross-check only and is not used as a computed result."
+  }
+}

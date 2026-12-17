@@ -1,0 +1,34 @@
+{
+  "prior_calibration_runs": 32,
+  "strengths": {
+    "high": {
+      "strength_name": "high",
+      "strength_value": 0.01,
+      "a_mean": 2.027552913725096,
+      "a_std": 0.0990732461062966,
+      "n_runs": 8
+    },
+    "low": {
+      "strength_name": "low",
+      "strength_value": 0.0025,
+      "a_mean": 0.5143375383750691,
+      "a_std": 0.11004912345904162,
+      "n_runs": 8
+    },
+    "nominal": {
+      "strength_name": "nominal",
+      "strength_value": 0.005,
+      "a_mean": 0.9591355466459459,
+      "a_std": 0.10328053307184011,
+      "n_runs": 8
+    },
+    "zero": {
+      "strength_name": "zero",
+      "strength_value": 0.0,
+      "a_mean": -0.012015163633894961,
+      "a_std": 0.08319922317761075,
+      "n_runs": 8
+    }
+  },
+  "note": "Prior runs are independent of the evaluation groups and are a separate declared calibration budget. The online estimator uses the prior mean only as a training prior; test truth and strength labels are not inputs."
+}

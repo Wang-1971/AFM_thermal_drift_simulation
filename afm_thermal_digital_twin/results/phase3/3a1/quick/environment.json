@@ -1,0 +1,15 @@
+{
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "pandas": "3.1.2",
+  "matplotlib": "3.11.2",
+  "pyyaml": "6.0.4",
+  "mode": "quick",
+  "stage": "3a1",
+  "seed_namespace": "replication",
+  "synthetic_only": true,
+  "neural_networks_trained": false,
+  "sealed_protocols_accessed": false
+}

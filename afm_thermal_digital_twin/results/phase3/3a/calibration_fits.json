@@ -1,0 +1,399 @@
+{
+  "calibration_protocols": [
+    "P1",
+    "P2",
+    "P3",
+    "P6"
+  ],
+  "calibration_runs": [
+    {
+      "label": "matched",
+      "group": "matched",
+      "protocol": "P1",
+      "replicate": 0,
+      "calibration_strength_1_per_K": 0.0,
+      "random_seed": 1619736940350566136,
+      "n_observations": 1860,
+      "duration_s": 1860.0
+    },
+    {
+      "label": "matched",
+      "group": "matched",
+      "protocol": "P1",
+      "replicate": 1,
+      "calibration_strength_1_per_K": 0.0,
+      "random_seed": 5003800492301994781,
+      "n_observations": 1860,
+      "duration_s": 1860.0
+    },
+    {
+      "label": "matched",
+      "group": "matched",
+      "protocol": "P2",
+      "replicate": 0,
+      "calibration_strength_1_per_K": 0.0,
+      "random_seed": 1007785255349533611,
+      "n_observations": 2280,
+      "duration_s": 2280.0
+    },
+    {
+      "label": "matched",
+      "group": "matched",
+      "protocol": "P2",
+      "replicate": 1,
+      "calibration_strength_1_per_K": 0.0,
+      "random_seed": 4062137523593512504,
+      "n_observations": 2280,
+      "duration_s": 2280.0
+    },
+    {
+      "label": "matched",
+      "group": "matched",
+      "protocol": "P3",
+      "replicate": 0,
+      "calibration_strength_1_per_K": 0.0,
+      "random_seed": 5041490399535447136,
+      "n_observations": 1890,
+      "duration_s": 1890.0
+    },
+    {
+      "label": "matched",
+      "group": "matched",
+      "protocol": "P3",
+      "replicate": 1,
+      "calibration_strength_1_per_K": 0.0,
+      "random_seed": 3689400769648471401,
+      "n_observations": 1890,
+      "duration_s": 1890.0
+    },
+    {
+      "label": "matched",
+      "group": "matched",
+      "protocol": "P6",
+      "replicate": 0,
+      "calibration_strength_1_per_K": 0.0,
+      "random_seed": 8612622407045867933,
+      "n_observations": 1800,
+      "duration_s": 1800.0
+    },
+    {
+      "label": "matched",
+      "group": "matched",
+      "protocol": "P6",
+      "replicate": 1,
+      "calibration_strength_1_per_K": 0.0,
+      "random_seed": 7611636561556891995,
+      "n_observations": 1800,
+      "duration_s": 1800.0
+    },
+    {
+      "label": "nominal",
+      "group": "nominal",
+      "protocol": "P1",
+      "replicate": 0,
+      "calibration_strength_1_per_K": 0.005,
+      "random_seed": 3747497378901074910,
+      "n_observations": 1860,
+      "duration_s": 1860.0
+    },
+    {
+      "label": "nominal",
+      "group": "nominal",
+      "protocol": "P1",
+      "replicate": 1,
+      "calibration_strength_1_per_K": 0.005,
+      "random_seed": 4631320267684369561,
+      "n_observations": 1860,
+      "duration_s": 1860.0
+    },
+    {
+      "label": "nominal",
+      "group": "nominal",
+      "protocol": "P2",
+      "replicate": 0,
+      "calibration_strength_1_per_K": 0.005,
+      "random_seed": 3840660229645768833,
+      "n_observations": 2280,
+      "duration_s": 2280.0
+    },
+    {
+      "label": "nominal",
+      "group": "nominal",
+      "protocol": "P2",
+      "replicate": 1,
+      "calibration_strength_1_per_K": 0.005,
+      "random_seed": 9125247698384579669,
+      "n_observations": 2280,
+      "duration_s": 2280.0
+    },
+    {
+      "label": "nominal",
+      "group": "nominal",
+      "protocol": "P3",
+      "replicate": 0,
+      "calibration_strength_1_per_K": 0.005,
+      "random_seed": 7795947056695593097,
+      "n_observations": 1890,
+      "duration_s": 1890.0
+    },
+    {
+      "label": "nominal",
+      "group": "nominal",
+      "protocol": "P3",
+      "replicate": 1,
+      "calibration_strength_1_per_K": 0.005,
+      "random_seed": 9154556404771098194,
+      "n_observations": 1890,
+      "duration_s": 1890.0
+    },
+    {
+      "label": "nominal",
+      "group": "nominal",
+      "protocol": "P6",
+      "replicate": 0,
+      "calibration_strength_1_per_K": 0.005,
+      "random_seed": 9078520682444986872,
+      "n_observations": 1800,
+      "duration_s": 1800.0
+    },
+    {
+      "label": "nominal",
+      "group": "nominal",
+      "protocol": "P6",
+      "replicate": 1,
+      "calibration_strength_1_per_K": 0.005,
+      "random_seed": 8736740140266896802,
+      "n_observations": 1800,
+      "duration_s": 1800.0
+    }
+  ],
+  "fits": {
+    "matched": {
+      "model_name": "TCpl_matched",
+      "base_coupling_nm_per_K": [
+        [
+          9.112997697258798,
+          20.48577524838976,
+          1.1940617697446392,
+          -10.135375678214237,
+          -3.113525333386572
+        ],
+        [
+          -6.431657993774939,
+          -2.380510307969102,
+          15.188416461758582,
+          11.057861285052896,
+          3.044726182111625
+        ]
+      ],
+      "interaction_coupling_nm_per_K": [
+        [
+          -0.00021728684822160802,
+          -0.027809841887376063,
+          -0.0012439164713965419,
+          -0.0002505937649308714,
+          0.0007603804600327089
+        ],
+        [
+          -0.004618978491167664,
+          -0.20229768329908754,
+          -0.006688690398876445,
+          -0.007809501927395909,
+          0.010279838098187197
+        ]
+      ],
+      "z_defined": false,
+      "fit_metadata": {
+        "model": "TCpl_matched",
+        "axis_fits": {
+          "x": {
+            "alpha": 0.0001,
+            "cv_rmse_nm": 0.7523116933758633,
+            "cv_by_alpha": {
+              "1e-10": 0.752311933457592,
+              "1e-08": 0.7523119334331037,
+              "1e-06": 0.7523119309845864,
+              "0.0001": 0.7523116933758633,
+              "0.01": 0.7523526540977203,
+              "0.1": 0.7561705654727681,
+              "1": 0.8173625707582364,
+              "10": 0.9684683337597796
+            },
+            "singular_values": [
+              301.55234654272425,
+              240.5260094213276,
+              75.29228079788432,
+              38.33145720850065,
+              20.344524301542958,
+              14.142095812504973,
+              6.820326816244988,
+              3.7525933482347225,
+              0.797282100631327,
+              0.2447661368665251
+            ],
+            "condition_number": 1232.001903544221,
+            "n_observations": 15660
+          },
+          "y": {
+            "alpha": 0.0001,
+            "cv_rmse_nm": 0.7509554575010837,
+            "cv_by_alpha": {
+              "1e-10": 0.7509555198519405,
+              "1e-08": 0.7509555198454468,
+              "1e-06": 0.7509555191957868,
+              "0.0001": 0.7509554575010837,
+              "0.01": 0.7509795352590601,
+              "0.1": 0.7529995707400635,
+              "1": 0.7868648656015027,
+              "10": 0.8839093852732319
+            },
+            "singular_values": [
+              301.55234654272425,
+              240.5260094213276,
+              75.29228079788432,
+              38.33145720850065,
+              20.344524301542958,
+              14.142095812504973,
+              6.820326816244988,
+              3.7525933482347225,
+              0.797282100631327,
+              0.2447661368665251
+            ],
+            "condition_number": 1232.001903544221,
+            "n_observations": 15660
+          }
+        },
+        "feature_names": [
+          "holder_mean",
+          "east_west_difference",
+          "north_south_difference",
+          "frame",
+          "scanner",
+          "holder_mean_x_holder_mean",
+          "holder_mean_x_east_west_difference",
+          "holder_mean_x_north_south_difference",
+          "holder_mean_x_frame",
+          "holder_mean_x_scanner"
+        ],
+        "n_observation_rows": 15660,
+        "n_calibration_histories": 8,
+        "reference_temperature_C": 25.0,
+        "functional_form": "d = B0 theta + B1 (T_holder_mean - T_ambient) theta; the Phase 2 temperature-dependent generator has the same form with B1 = f B0 when the features are exact. The competitor uses estimated features and free coefficients, so it is correctly specified but not a literal copy of generator coefficients."
+      }
+    },
+    "nominal": {
+      "model_name": "TCpl_nominal",
+      "base_coupling_nm_per_K": [
+        [
+          9.163666904350235,
+          23.32170280456456,
+          1.315828699115684,
+          -10.13076755951016,
+          -3.1808100886900057
+        ],
+        [
+          -6.463335347696686,
+          -4.826329100527176,
+          15.039003019840669,
+          11.054046849525385,
+          3.0961848854019705
+        ]
+      ],
+      "interaction_coupling_nm_per_K": [
+        [
+          0.04709348857262034,
+          0.049969887292353486,
+          -0.005512165977576144,
+          -0.04563711125787388,
+          -0.020056325664318544
+        ],
+        [
+          -0.026728330590601628,
+          0.10818104412459616,
+          0.06998814153634828,
+          0.06267412227853099,
+          0.003892509957258213
+        ]
+      ],
+      "z_defined": false,
+      "fit_metadata": {
+        "model": "TCpl_nominal",
+        "axis_fits": {
+          "x": {
+            "alpha": 1e-06,
+            "cv_rmse_nm": 0.7449466461001862,
+            "cv_by_alpha": {
+              "1e-10": 0.7449466461562185,
+              "1e-08": 0.7449466461556652,
+              "1e-06": 0.7449466461001862,
+              "0.0001": 0.7449466464243278,
+              "0.01": 0.7450023093648357,
+              "0.1": 0.7489679452082746,
+              "1": 0.8124916400218521,
+              "10": 0.981748464307818
+            },
+            "singular_values": [
+              301.55234654272425,
+              240.5260094213276,
+              75.29228079788432,
+              38.33145720850065,
+              20.344524301542958,
+              14.142095812504973,
+              6.820326816244988,
+              3.7525933482347225,
+              0.797282100631327,
+              0.2447661368665251
+            ],
+            "condition_number": 1232.001903544221,
+            "n_observations": 15660
+          },
+          "y": {
+            "alpha": 0.0001,
+            "cv_rmse_nm": 0.7450788514402982,
+            "cv_by_alpha": {
+              "1e-10": 0.7450789118788236,
+              "1e-08": 0.7450789118725102,
+              "1e-06": 0.7450789112405255,
+              "0.0001": 0.7450788514402982,
+              "0.01": 0.7451043077606208,
+              "0.1": 0.7471839264121157,
+              "1": 0.7816038757624817,
+              "10": 0.8899266984677172
+            },
+            "singular_values": [
+              301.55234654272425,
+              240.5260094213276,
+              75.29228079788432,
+              38.33145720850065,
+              20.344524301542958,
+              14.142095812504973,
+              6.820326816244988,
+              3.7525933482347225,
+              0.797282100631327,
+              0.2447661368665251
+            ],
+            "condition_number": 1232.001903544221,
+            "n_observations": 15660
+          }
+        },
+        "feature_names": [
+          "holder_mean",
+          "east_west_difference",
+          "north_south_difference",
+          "frame",
+          "scanner",
+          "holder_mean_x_holder_mean",
+          "holder_mean_x_east_west_difference",
+          "holder_mean_x_north_south_difference",
+          "holder_mean_x_frame",
+          "holder_mean_x_scanner"
+        ],
+        "n_observation_rows": 15660,
+        "n_calibration_histories": 8,
+        "reference_temperature_C": 25.0,
+        "functional_form": "d = B0 theta + B1 (T_holder_mean - T_ambient) theta; the Phase 2 temperature-dependent generator has the same form with B1 = f B0 when the features are exact. The competitor uses estimated features and free coefficients, so it is correctly specified but not a literal copy of generator coefficients."
+      }
+    }
+  },
+  "design_note": "The temperature-interaction extension is calibrated once at the declared nominal Phase 2 coupling strength and once at the matched control strength. Evaluation strength labels are used only for stratification; they are not passed to any inference or feature-construction function."
+}

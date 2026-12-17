@@ -1,0 +1,28 @@
+{
+  "data_origin": "synthetic forward simulation (Phase 1)",
+  "protocols": [
+    "fast_heating",
+    "slow_heating"
+  ],
+  "fast_heating_scan_start_s": 180.0,
+  "slow_heating_scan_start_s": 600.0,
+  "common_instrument": true,
+  "common_reference_surface": true,
+  "figures": {
+    "figure_01": "figures\\fig01_digital_twin_architecture.png",
+    "figure_02": "figures\\fig02_temperature_programs.png",
+    "figure_03": "figures\\fig03_six_state_thermal_response.png",
+    "figure_04": "figures\\fig04_virtual_temperature_sensors.png",
+    "figure_05": "figures\\fig05_thermal_modes.png",
+    "figure_06": "figures\\fig06_xyz_drift.png",
+    "figure_07": "figures\\fig07_thermo_mechanical_decomposition.png",
+    "figure_08": "figures\\fig08_raster_scan_distortion.png",
+    "figure_09": "figures\\fig09_afm_height_maps.png",
+    "figure_10": "figures\\fig10_protocol_comparison.png"
+  },
+  "note": "All observations and images are synthetic. The repository is a digital-twin prototype, not an experimentally calibrated replica.",
+  "sensitivity_figures": {
+    "figure_S1": "figures\\figS1_thermal_time_constant_sensitivity.png",
+    "figure_S2": "figures\\figS2_coupling_coefficient_sensitivity.png"
+  }
+}

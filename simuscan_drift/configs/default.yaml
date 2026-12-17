@@ -1,0 +1,14 @@
+frame_time_s: 240.0
+fov_nm: 1000.0
+rotate_multiples_of_90: true
+train_severity: [0.5, 1.5]
+severity_levels:
+  mild: 0.5
+  medium: 1.0
+  severe: 1.5
+max_edge_step_px: 2.0
+min_polygon_area_px2: 1.0
+variants_train: 2
+variants_val: 1
+variants_test: 1
+seed: 2025

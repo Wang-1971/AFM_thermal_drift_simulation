@@ -1,0 +1,145 @@
+{
+  "phase": "3A.2",
+  "status": "executed_and_verified",
+  "test_command": "..\\.venv\\Scripts\\python.exe -m pytest tests -q -k \"not sealed\"",
+  "canonical_test_command": "pytest tests -q -k \"not sealed\"",
+  "test_result": {
+    "passed": 146,
+    "deselected": 1,
+    "legacy_tests_preserved": 122,
+    "legacy_tests_executed": 121,
+    "legacy_tests_deselected": 1,
+    "legacy_deselect_reason": "The single pre-existing Phase 3A sealed-protocol readability test was deliberately not executed because this task forbids opening the sealed protocol file. The test was not modified.",
+    "new_phase3a1_tests": 12,
+    "new_phase3a1_tests_passed": 12,
+    "new_phase3a2_tests": 13,
+    "new_phase3a2_tests_passed": 13,
+    "sealed_readability_tests_executed": 0
+  },
+  "phase3a2_tests": {
+    "command": "..\\.venv\\Scripts\\python.exe -m pytest tests\\test_phase3a2.py -q",
+    "passed": 13,
+    "coverage": [
+      "measurement release causality",
+      "frame acquisition consistency",
+      "no-history fallback equivalence",
+      "history-aware cache correctness",
+      "cached vs uncached equivalence",
+      "prior calibration isolation",
+      "no future information leakage",
+      "development/evaluation group separation",
+      "stable strength recovery",
+      "time-varying benchmark correctness",
+      "shared-reference covariance",
+      "group-level statistical aggregation",
+      "pixel-equivalent conversion",
+      "primary/safety/heterogeneity artifacts",
+      "preservation and A1 reproduction",
+      "protocol-access and scope guards"
+    ]
+  },
+  "a1_preservation": {
+    "reproduction_pass": true,
+    "primary_mean_difference_nm": 0.0,
+    "dense_mean_difference_nm": 0.0,
+    "low_mean_difference_nm": 0.0,
+    "matched_nominal_mean_difference_nm": 0.0,
+    "original_phase3a_outputs_preserved": true,
+    "original_phase3a1_outputs_preserved": true,
+    "sealed_protocols_accessed": false,
+    "latent_runs": 100,
+    "observer_rows": 620,
+    "sparse_fallbacks": 310,
+    "dense_rejections": 150,
+    "dense_acceptances": 160
+  },
+  "cache_audit": {
+    "preserved_phase3a_discrepancy": {
+      "protocol_repeated": true,
+      "protocol": "P1",
+      "same_noise_seeds": false,
+      "max_abs_theta_difference_cached_vs_fresh": 0.05137879708356566,
+      "cache_key_includes_observation_history": false,
+      "note": "The original Phase 3A results are preserved. Phase 3A.1 clears the cache per run."
+    },
+    "phase3a2_history_aware_temperature_cache": {
+      "different_histories_produce_distinct_contexts": true,
+      "different_history_theta_max_abs_difference": 0.11741976851760176,
+      "cached_vs_uncached_history1_max_abs_difference": 0.0,
+      "cached_vs_uncached_history2_max_abs_difference": 0.0,
+      "cached_vs_uncached_equivalent": true
+    },
+    "phase3a2_history_aware_measurement_cache": {
+      "same_key_cached_vs_fresh_max_abs_difference": 0.0,
+      "different_seed_measurements_differ": true
+    }
+  },
+  "notebook": {
+    "path": "notebooks/05_phase3a2_measurement_adaptive.ipynb",
+    "executed": true,
+    "execution_note": "Executed in the local Python kernel. A small execution helper patched Jupyter's Windows ACL call to a no-op because the sandbox denies SetFileSecurity; the notebook code itself ran normally."
+  },
+  "entry_points": {
+    "main": "main_phase3a2.py --mode {audit,pilot,evaluation,analysis,all}",
+    "analysis_command_verified": "..\\.venv\\Scripts\\python.exe main_phase3a2.py --mode analysis",
+    "analysis_status": "completed",
+    "analysis_runtime_s": 119.4,
+    "analysis_comparisons": 18,
+    "analysis_application_image_rows": 384,
+    "analysis_figures": 12,
+    "pilot_executed_via": "Phase3A2Runner(mode='pilot')",
+    "evaluation_executed_via": "Phase3A2Runner(mode='evaluation')",
+    "note": "The main entry point exposes the same runner branches. The analysis branch was executed through main_phase3a2.py."
+  },
+  "pilot": {
+    "n_instruments": 6,
+    "n_groups": 6,
+    "n_latent_runs": 168,
+    "n_timing_runs": 4872,
+    "n_stability_rows": 2352,
+    "prior_calibration_runs": 96,
+    "selected_rule": "A1_frozen",
+    "runtime_s": 715.5
+  },
+  "evaluation": {
+    "n_instruments": 6,
+    "n_groups": 30,
+    "n_latent_runs": 840,
+    "n_metric_rows": 11760,
+    "n_prediction_rows": 58800,
+    "n_prior_runs": 96,
+    "selected_rule": "A1_frozen",
+    "development_groups_not_used_for_selection": true,
+    "runtime_s": 643.6
+  },
+  "scope": {
+    "sealed_protocols_accessed": false,
+    "neural_network_trained": false,
+    "scan_correction": false,
+    "active_feedback": false,
+    "phase3b_started": false,
+    "phase3c_started": false,
+    "ridge_reopened": false,
+    "synthetic_only": true
+  },
+  "artifacts": {
+    "decision_report": "PHASE3A2_DECISION.md",
+    "scientific_summary": "PHASE3A2_SCIENTIFIC_SUMMARY.md",
+    "config": "configs/phase3a2.yaml",
+    "frozen_design": "results/phase3a2/design_frozen.json",
+    "audit": "results/phase3a2/audit/phase3a2_audit.json",
+    "figures_manifest": "results/phase3a2/figures/figure_manifest.json",
+    "application_summary": "results/phase3a2/application/application_summary.json",
+    "statistics_summary": "results/phase3a2/statistics/statistics_summary.json"
+  },
+  "decision_categories": {
+    "offline_calibration_sufficient_for_stable_instruments": "SUPPORTED",
+    "online_adaptation_under_observed_parameter_change": "CONDITIONAL",
+    "measurement_availability_required": "CONDITIONAL",
+    "protection_under_matched_weak_mismatch": "CONDITIONAL",
+    "meaningful_at_afm_imaging_scales": "INSUFFICIENT EVIDENCE",
+    "further_machine_learning_justified": "NOT SUPPORTED",
+    "proceed_to_separately_authorized_validation_or_scan_correction": "CONDITIONAL"
+  },
+  "stop_after_phase": "3A.2"
+}

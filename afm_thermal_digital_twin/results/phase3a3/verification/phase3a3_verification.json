@@ -1,0 +1,148 @@
+{
+  "phase": "3A.3",
+  "status": "executed_and_verified",
+  "test_command": "..\\.venv\\Scripts\\python.exe -m pytest tests -q -k \"not sealed\"",
+  "canonical_test_command": "pytest tests -q -k \"not sealed\"",
+  "test_result": {
+    "status": "executed",
+    "passed": 157,
+    "failed": 0,
+    "skipped": 0,
+    "deselected": 1,
+    "legacy_tests_preserved": 122,
+    "legacy_tests_executed": 121,
+    "legacy_tests_deselected": 1,
+    "legacy_deselect_reason": "The single pre-existing Phase 3A sealed-protocol readability test is deliberately not executed because the sealed protocol file must not be opened.",
+    "new_phase3a1_tests": 12,
+    "new_phase3a2_tests": 13,
+    "new_phase3a3_tests": 11,
+    "sealed_readability_tests_executed": 0,
+    "note": "The final non-sealed suite was actually executed; the count is not prefilled.",
+    "new_phase3a1_tests_passed": 12,
+    "new_phase3a2_tests_passed": 13,
+    "new_phase3a3_tests_passed": 11
+  },
+  "scope": {
+    "sealed_protocols_accessed": false,
+    "sealed_protocol_file_hashed": false,
+    "neural_network_trained": false,
+    "scan_correction": false,
+    "active_feedback": false,
+    "ridge_reopened": false,
+    "phase3b_executed": false,
+    "phase3c_executed": false,
+    "synthetic_only": true,
+    "stop_after_phase": "3A.3"
+  },
+  "preservation": {
+    "historical_unchanged": true,
+    "n_missing": 0,
+    "n_changed": 0,
+    "phase3a1_reproduction_pass": true,
+    "phase3a2_reproduction_pass": true,
+    "phase3a2_original_outputs_preserved": true
+  },
+  "historical_phase3a2_recheck": {
+    "n_comparisons_recomputed": 18,
+    "all_reported_means_reproduced": true,
+    "a1_f3_acceptance": {
+      "n_accepted": 8,
+      "n_runs": 120,
+      "acceptance_rate": 0.06666666666666667,
+      "accepted_error_nm": 1.2333295564400288,
+      "fallback_error_nm": 0.5892695422728728
+    },
+    "crossed_group_design": {
+      "n_groups": 30,
+      "n_instruments": 6,
+      "n_protocols": 5
+    },
+    "recompute_vs_rerun": "recomputed from stored Phase 3A.2 artifacts; Phase 3A.2 simulation not rerun"
+  },
+  "cache_audit": {
+    "history_aware_temperature_cache_cached_vs_uncached_max_abs_difference": 0.0,
+    "history_aware_temperature_cache_cached_vs_uncached_equivalent": true,
+    "different_history_theta_max_abs_difference": 0.11741976851760176,
+    "different_histories_produce_distinct_contexts": true,
+    "preserved_phase3a_discrepancy_max_abs_theta": 0.05137879708356566
+  },
+  "pilot": {
+    "n_groups": 6,
+    "n_runs": 168,
+    "n_metric_rows": 4032,
+    "n_prediction_rows": 20160,
+    "n_prior_runs": 96,
+    "selected_gate_rule": "PG_innovation",
+    "selected_candidate": "F3_prior_gate",
+    "evaluation_design": {
+      "n_groups": 30,
+      "n_instruments": 6,
+      "protocols": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "augmented": false,
+      "n_required": 24
+    }
+  },
+  "evaluation": {
+    "n_groups": 30,
+    "n_instruments": 6,
+    "n_protocols": 5,
+    "n_runs": 840,
+    "n_metric_rows": 13440,
+    "n_prediction_rows": 67200,
+    "n_prior_runs": 96,
+    "selected_gate_rule": "PG_innovation",
+    "selected_candidate": "F3_prior_gate",
+    "one_time": true,
+    "evaluation_used_for_selection": false,
+    "development_used_for_selection": true
+  },
+  "key_result": {
+    "primary_mean_improvement_nm": -0.04621725361049411,
+    "primary_group_ci_low_nm": -0.16892703860908995,
+    "primary_group_ci_high_nm": 0.05293846347624543,
+    "primary_worst_group_improvement_nm": -1.154619406709263,
+    "primary_fraction_degradation_gt_0p05": 0.2,
+    "candidate_acceptance_rate": 0.22777777777777777,
+    "candidate_acceptance_n": 82,
+    "candidate_acceptance_denominator": 360,
+    "accepted_harmful_frequency": 0.5609756097560976,
+    "accepted_mean_improvement_vs_f1_nm": -0.20290501585094978,
+    "safety_layers_pass": false,
+    "candidate_pass": false,
+    "final_disposition": "F1 retained; F3_prior_gate rejected; Phase 3C paused"
+  },
+  "decision_categories": {
+    "q1_f1_suitable_default": "SUPPORTED",
+    "q2_when_update_worthwhile": "NOT SUPPORTED",
+    "q3_matched_weak_protected": "NOT SUPPORTED",
+    "q4_measurement_information_sufficient": "CONDITIONAL",
+    "q5_generalize_instruments_programs": "CONDITIONAL",
+    "q6_further_machine_learning": "NOT SUPPORTED",
+    "q7_ready_for_independent_validation": "NOT SUPPORTED"
+  },
+  "notebook": {
+    "path": "notebooks/06_phase3a3_prior_gate.ipynb",
+    "executed": true,
+    "execution_note": "Executed in the local Python kernel; a small helper patched Jupyter's Windows ACL call to a no-op for this execution only."
+  },
+  "figures": {
+    "n_png": 10,
+    "n_svg": 10,
+    "manifest": "results/phase3a3/figures/figure_manifest.json",
+    "note": "Independent evaluation shown only at the frozen operating point; development risk curves use the pilot."
+  },
+  "protocols": {
+    "PHASE3A3_PROTOCOL.md": "PHASE3A3_PROTOCOL.md",
+    "PHASE3A3_DECISION.md": "PHASE3A3_DECISION.md",
+    "PHASE3A3_SCIENTIFIC_SUMMARY.md": "PHASE3A3_SCIENTIFIC_SUMMARY.md",
+    "PHASE3C_VALIDATION_PLAN.md": "PHASE3C_VALIDATION_PLAN.md"
+  },
+  "test_collection_safety": "recorded in results/phase3a3/audit/test_collection_safety.json",
+  "final_test_record": "157 passed, 1 deselected; sealed readability test not executed"
+}

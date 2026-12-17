@@ -1,0 +1,525 @@
+{
+  "audit_kind": "phase3a_reconciliation_and_isolated_reproduction",
+  "original_results_hashed_before": {
+    "audit\\phase2_baseline_audit.json": "a9949be27fb93d8a526702bccb725359adcf7a327528b190c0c2ba19e845014b",
+    "audit\\phase2_coverage_audit.json": "64cb0f3ac0c91b2897b2cac5a9481e8d33e82a49785f2f555be61c7b4db05a78",
+    "calibration_fits.json": "bd07e3ee24612d599229607fcb18c14665923c7f9ac109066f0c01c77b9d856a",
+    "config_snapshots\\phase3.yaml": "77682727bf35558260361440c61e20d295035dbe55b216956d9f485bc41bd5ae",
+    "config_snapshots\\phase3_sealed_protocols.yaml": "f3d433742885bb6a6d06f419e2915e047e53b0bf4778934d40a273e6c4921afe",
+    "environment.json": "8967cb9eebcf04b19a72da317e92b9a144ff083ba9841931689df65d1b150840",
+    "figure_manifest.json": "d6b30f0261be3ded071cf5c75af8a6c8f355ff3b86f56ea2f4092281b44cf596",
+    "figures\\figP3A_01_paired_hidden_frame.png": "1913ba7f5c3977c0e75007f1fa3cd1c213d67696df4b7f7b30996f666e5153d4",
+    "figures\\figP3A_01_paired_hidden_frame.svg": "6240617b8dbaf258ad1313cfaf756306a5f2d3f68a5ab19622a11782e24a6250",
+    "figures\\figP3A_02_horizon_errors.png": "535f9f45a07ed21e7c64d8011ebe9e8f028b341c1a41d3581888f80e5c5deeff",
+    "figures\\figP3A_02_horizon_errors.svg": "b54197ec3f529c7675ab6dc5f3dd727b5fe9da6876f020f5d48c4cb09f09ec32",
+    "figures\\figP3A_03_temperature_coupling_strength.png": "9ad3ee5862301b9e50632660d7ef1c2b31855fbce5c6b66f7705f13433346cf8",
+    "figures\\figP3A_03_temperature_coupling_strength.svg": "b7ad028cea2e366ff98ea5133c8f02ae46757220082fde4c9bdbdbc47e015e42",
+    "figures\\figP3A_04_delayed_measurements.png": "267eb609f75abbec25b90cdb6c42d6627b503539943905662ffce403349aae2e",
+    "figures\\figP3A_04_delayed_measurements.svg": "8d8c5b25cb24ed21468caae9ddc07c559f76d799abe87ccd8e1ca6fa91da2993",
+    "figures\\figP3A_05_phase2_coverage_audit.png": "726c1e35bf603448965dcc0c27a5c4133ca5d9c04d01ccdb1410425d985ca00c",
+    "figures\\figP3A_05_phase2_coverage_audit.svg": "a7532c7a1e53f30ac016f05ca808e5b66bb3fe63f06f6ae3f852c6c546fd6b66",
+    "figures\\figP3A_06_predicted_image_residual.png": "505fd3460f36c3b762be721ce9f90758f241d5fb8cd9853b3256af8d17ffd65a",
+    "figures\\figP3A_06_predicted_image_residual.svg": "de922ff89eccf58b75b930f358f35a43479ae342b311981bbabf32bf9d9b0b6b",
+    "frozen_models.json": "40d3d0c3ff89cc9a11217862a8f3d98c21e8a8a968e5b65f0856dbe28d088e1a",
+    "image_diagnostic.json": "5ddc7e871da49efc8e0816411cece792898f77af7a21b93a3d913b77c9fb79e6",
+    "image_diagnostic.npz": "a58c568f999bb08c4cb312f0418fc09464a2c0eb9f2504b6f486c5c7c67581ba",
+    "model_comparisons.csv": "13ad5b6cba063c997dcca785cbf0741b44832187db14545b722687dfc2c47856",
+    "observer_prior_sensitivity.csv": "de95a3f3b3410204f10ae7f555fa4cdcacf469614dc5a91fb087f7340516ee45",
+    "paired_analysis.json": "c90c59f2ffc0f9eb06a3f606af7370467930d7b0e14239d081d3da238b2c2fc3",
+    "phase3a_config.json": "5095ccd3466b9f7c31581c0b16063407a1a254c1f8aa6c494f79804dd8719b45",
+    "phase3a_run_manifest.json": "a047fbeed2e964dc8de2f8d45627fd50615cb2f7f99df486f4784e30d6815bed",
+    "replication_plan.json": "6491806dd9ab3dfe10491a4b9ebf51512ebff5cce62c18a26a3a6f7311a771b3",
+    "run_cases.csv": "a7fb5d4c09153997863c9d901302d83d94a8b23b9370fec577b49424d857b5cd",
+    "run_metrics.csv": "8b0c3ce3f6ccd5e81bdc6966229e00beca64a4f2b9744629942560eb81984a66",
+    "run_predictions.csv": "6d1a152a685cd79a0399621e9338b61ad8effafbbcf994e4ad376893dc2716dc",
+    "split_manifest.json": "2b103a8f4255a464c0d16b7c18b8857cea3e2e549f5cc9d32a79ea9d1bf371fd",
+    "summary_by_scenario.csv": "0fdb75b2b334493beb41012c435becf30b6d5a38a5a8fb59fc19ce4f1e17ad2e",
+    "variability_by_instrument.csv": "6270fdf8641086982b073f37e042e2afc04e585bd472c649f2525855c9b2d29a",
+    "variability_within_instrument.csv": "8f9507daf5910727e8ada412af6283e6dd9832802843d5ad704d5a55e861ee3a",
+    "verification\\legacy_pytest.txt": "455e70aac61ddadfe74a9e453c090eb4ad9f216218ad6e9bb4c6f56d4d3fc7bf",
+    "verification\\phase3a_pytest.txt": "099d04e9cf2835dabcd1069276393772f75baafd414aaaae2a42b386bed2f780"
+  },
+  "reconciliation": {
+    "latent_runs": 100,
+    "metric_rows": 2860,
+    "prediction_rows": 14300,
+    "scenario_run_counts": {
+      "matched": 10,
+      "paired_hidden_i0": 20,
+      "paired_hidden_nominal": 20,
+      "temperature_coupling": 30,
+      "transfer": 20
+    },
+    "observer_rows": 620,
+    "observer_dense_rows": 310,
+    "observer_sparse_rows": 310,
+    "sparse_fallbacks": 310,
+    "dense_rejections": 150,
+    "dense_acceptances": 160,
+    "observer_fallback_by_reason": {
+      "estimated hidden-mode amplitude exceeds the pre-specified prior trust region; physical forecast retained": 150,
+      "fewer than two released XY observations in the causal window": 310
+    },
+    "observer_rows_by_scenario_cadence": [
+      {
+        "scenario": "matched",
+        "xy_cadence": "dense",
+        "fallback": false,
+        "n": 30
+      },
+      {
+        "scenario": "matched",
+        "xy_cadence": "dense",
+        "fallback": true,
+        "n": 10
+      },
+      {
+        "scenario": "matched",
+        "xy_cadence": "sparse",
+        "fallback": true,
+        "n": 40
+      },
+      {
+        "scenario": "paired_hidden_i0",
+        "xy_cadence": "dense",
+        "fallback": false,
+        "n": 60
+      },
+      {
+        "scenario": "paired_hidden_i0",
+        "xy_cadence": "sparse",
+        "fallback": true,
+        "n": 60
+      },
+      {
+        "scenario": "paired_hidden_nominal",
+        "xy_cadence": "dense",
+        "fallback": false,
+        "n": 20
+      },
+      {
+        "scenario": "paired_hidden_nominal",
+        "xy_cadence": "dense",
+        "fallback": true,
+        "n": 40
+      },
+      {
+        "scenario": "paired_hidden_nominal",
+        "xy_cadence": "sparse",
+        "fallback": true,
+        "n": 60
+      },
+      {
+        "scenario": "temperature_coupling",
+        "xy_cadence": "dense",
+        "fallback": false,
+        "n": 50
+      },
+      {
+        "scenario": "temperature_coupling",
+        "xy_cadence": "dense",
+        "fallback": true,
+        "n": 40
+      },
+      {
+        "scenario": "temperature_coupling",
+        "xy_cadence": "sparse",
+        "fallback": true,
+        "n": 90
+      },
+      {
+        "scenario": "transfer",
+        "xy_cadence": "dense",
+        "fallback": true,
+        "n": 60
+      },
+      {
+        "scenario": "transfer",
+        "xy_cadence": "sparse",
+        "fallback": true,
+        "n": 60
+      }
+    ]
+  },
+  "low_strength_errors": {
+    "M2": {
+      "mean_pixel_rmse_xy_nm": 0.7197552342974904,
+      "n_runs": 10,
+      "values_nm": [
+        0.48631212679978014,
+        1.129488635741239,
+        0.29164051646662714,
+        0.5685910790144457,
+        1.12274381346536,
+        0.48631212679978014,
+        1.129488635741239,
+        0.29164051646662714,
+        0.5685910790144457,
+        1.12274381346536
+      ]
+    },
+    "M3": {
+      "mean_pixel_rmse_xy_nm": 0.7206225816764324,
+      "n_runs": 10,
+      "values_nm": [
+        0.4873544612768132,
+        1.1294264969970969,
+        0.2940747622092524,
+        0.5687833837466473,
+        1.1234738041523522,
+        0.4873544612768132,
+        1.1294264969970969,
+        0.2940747622092524,
+        0.5687833837466473,
+        1.1234738041523522
+      ]
+    },
+    "TCpl_nominal": {
+      "mean_pixel_rmse_xy_nm": 0.7183198170473114,
+      "n_runs": 10,
+      "values_nm": [
+        0.48669259953500726,
+        1.1124017602402176,
+        0.2860813226965787,
+        0.5759299130134305,
+        1.1304934897513228,
+        0.48669259953500726,
+        1.1124017602402176,
+        0.2860813226965787,
+        0.5759299130134305,
+        1.1304934897513228
+      ]
+    },
+    "persistence": {
+      "mean_pixel_rmse_xy_nm": 21.926678901407097,
+      "n_runs": 10,
+      "values_nm": [
+        13.490987212351286,
+        21.654828511546324,
+        17.91661641811911,
+        9.664413777665176,
+        46.9065485873536,
+        13.490987212351286,
+        21.654828511546324,
+        17.91661641811911,
+        9.664413777665176,
+        46.9065485873536
+      ]
+    }
+  },
+  "strength_audit": {
+    "generator_equation": "d = B theta + f B (T_holder_mean - T_ambient) theta; f has units 1/K and is constant within each synthetic run.",
+    "strength_constant_within_run": true,
+    "strength_constant_across_3a_runs": false,
+    "strength_variation_kind": "phase-2 mismatch parameter varying by run/group in the synthetic benchmark; it is not a within-run time-varying coefficient",
+    "fixed_interaction_calibration": {
+      "nominal_strength_1_per_K": 0.005,
+      "calibration_protocols": [
+        "P1",
+        "P2",
+        "P3",
+        "P6"
+      ],
+      "calibration_runs": 16,
+      "calibration_strengths": [
+        0.0,
+        0.005
+      ],
+      "learned_base_B0_nm_per_K": [
+        [
+          9.163666904350235,
+          23.32170280456456,
+          1.315828699115684,
+          -10.13076755951016,
+          -3.1808100886900057
+        ],
+        [
+          -6.463335347696686,
+          -4.826329100527176,
+          15.039003019840669,
+          11.054046849525385,
+          3.0961848854019705
+        ]
+      ],
+      "learned_interaction_B1_nm_per_K": [
+        [
+          0.04709348857262034,
+          0.049969887292353486,
+          -0.005512165977576144,
+          -0.04563711125787388,
+          -0.020056325664318544
+        ],
+        [
+          -0.026728330590601628,
+          0.10818104412459616,
+          0.06998814153634828,
+          0.06267412227853099,
+          0.003892509957258213
+        ]
+      ],
+      "m3_base_B_nm_per_K": [
+        [
+          9.224145533164533,
+          25.15424841182025,
+          1.2499554434307358,
+          -10.091203107940805,
+          -3.282123741551117
+        ],
+        [
+          -6.388586440477604,
+          -1.4547031194033018,
+          15.13168019930211,
+          11.086733274672506,
+          2.9743227777361585
+        ],
+        [
+          0.7962899834624587,
+          1.8126448656191783,
+          0.028067733072762256,
+          -0.5483230263435888,
+          -0.6603088284742545
+        ]
+      ],
+      "base_shift_B0_minus_M3_nm_per_K": [
+        [
+          -0.06047862881429822,
+          -1.8325456072556925,
+          0.06587325568494817,
+          -0.03956445156935473,
+          0.10131365286111116
+        ],
+        [
+          -0.07474890721908256,
+          -3.3716259811238745,
+          -0.09267717946144138,
+          -0.032686425147121057,
+          0.12186210766581196
+        ]
+      ],
+      "note": "The extension was fit with free B0 and B1 at nominal strength. Its nested base B0 is not identically the frozen M3 base; the forecast difference is reported by the A1 estimator and the decision report."
+    },
+    "scalar_multiplier_check_matrix_space": {
+      "true_nominal_interaction_matrix_nm_per_K": [
+        [
+          0.0446330202368997,
+          0.09134670399150081,
+          0.007621167223870784,
+          -0.04705721103814173,
+          -0.01648398168502403
+        ],
+        [
+          -0.03125460056222505,
+          -0.008646916718324916,
+          0.07340614314503617,
+          0.051518713300572054,
+          0.01631176125048835
+        ]
+      ],
+      "learned_interaction_matrix_nm_per_K": [
+        [
+          0.04709348857262034,
+          0.049969887292353486,
+          -0.005512165977576144,
+          -0.04563711125787388,
+          -0.020056325664318544
+        ],
+        [
+          -0.026728330590601628,
+          0.10818104412459616,
+          0.06998814153634828,
+          0.06267412227853099,
+          0.003892509957258213
+        ]
+      ],
+      "best_scalar_a": 0.6118994534722713,
+      "fraction_of_true_interaction_energy_explained": 0.4796118470196298,
+      "note": "This is a preliminary matrix-space check. The feature-weighted measurement-space check is computed on calibration runs by A1."
+    },
+    "offline_recalibration_stability_condition": "A single per-instrument coefficient is stable across an instrument's runs only if those runs share the same f. In the original 3A I0 temperature benchmark f varies by run, so cross-run recalibration on I0's mixed-strength prior runs is not justified. Phase 3A.1 separately constructs fixed-strength prior-run calibration budgets."
+  },
+  "i0_definition": {
+    "meaning": "I0 is the primary synthetic instrument from the preserved Phase 2 benchmark seed. It is not the Phase 1 nominal instrument.",
+    "hidden_perturbed": false,
+    "tau_holder_s": [
+      64.53830659844552,
+      62.57419517161811,
+      90.80095313560842,
+      100.7070068900354
+    ],
+    "tau_frame_s": 420.0,
+    "tau_scanner_s": 210.0,
+    "frame_gain": 0.45,
+    "scanner_gain": 0.75,
+    "coupling_matrix_nm_per_K": [
+      [
+        8.92660404737994,
+        18.269340798300163,
+        1.5242334447741568,
+        -9.411442207628346,
+        -3.2967963370048055
+      ],
+      [
+        -6.2509201124450104,
+        -1.729383343664983,
+        14.681228629007235,
+        10.30374266011441,
+        3.2623522500976696
+      ],
+      [
+        0.7202515424470839,
+        0.056204114561871216,
+        0.0999360415051434,
+        -0.475475295316404,
+        -0.6025546146155727
+      ]
+    ],
+    "nominal_phase1_tau_holder_s": [
+      35.0,
+      70.0,
+      100.0,
+      150.0
+    ],
+    "nominal_phase1_B_x_frame_nm_per_K": -13.0,
+    "i0_B_x_frame_nm_per_K": -9.411442207628346
+  },
+  "repeated_trajectory_use": {
+    "rows_per_latent_run_min": 28,
+    "rows_per_latent_run_max": 34,
+    "rows_per_latent_run_mean": 28.6,
+    "unique_run_ids": 100,
+    "unique_group_member_pairs": 100,
+    "tracks": [
+      "D_dense",
+      "D_sparse",
+      "T",
+      "T+XY_dense",
+      "T+XY_sparse",
+      "U"
+    ],
+    "note": "Each latent run is reused across tracks, models, observers, and the dense/sparse observation operators. Dense and sparse histories share the same latent truth; members of a pair share thermal/noise streams; temperature-strength members share a group and noise streams.",
+    "unique_model_names_per_run_min": 5,
+    "unique_model_names_per_run_max": 6,
+    "n_groups": 50
+  },
+  "reproduction": {
+    "isolated_directory": "results\\phase3\\3a1\\audit\\phase3a_reproduction",
+    "metrics_comparison": {
+      "original_rows": 2860,
+      "reproduced_rows": 2860,
+      "merged_rows": 2860,
+      "all_original_keys_present": true,
+      "numeric_differences": {
+        "pixel_rmse_xy_nm": {
+          "n_compared": 2860,
+          "max_abs_difference": 0.0
+        },
+        "pixel_rmse_x_nm": {
+          "n_compared": 2860,
+          "max_abs_difference": 0.0
+        },
+        "pixel_rmse_y_nm": {
+          "n_compared": 2860,
+          "max_abs_difference": 0.0
+        },
+        "endpoint_error_xy_nm": {
+          "n_compared": 2860,
+          "max_abs_difference": 0.0
+        },
+        "observer_fallback": {
+          "n_compared": 2860,
+          "max_abs_difference": 0.0
+        },
+        "observer_delta_frame_K": {
+          "n_compared": 160,
+          "max_abs_difference": 0.0
+        },
+        "observer_delta_scanner_K": {
+          "n_compared": 160,
+          "max_abs_difference": 0.0
+        },
+        "observer_condition_number": {
+          "n_compared": 310,
+          "max_abs_difference": 0.0
+        }
+      }
+    },
+    "predictions_comparison": {
+      "original_rows": 14300,
+      "reproduced_rows": 14300,
+      "merged_rows": 14300,
+      "all_original_keys_present": true,
+      "numeric_differences": {
+        "pred_x_nm": {
+          "n_compared": 14300,
+          "max_abs_difference": 0.0
+        },
+        "pred_y_nm": {
+          "n_compared": 14300,
+          "max_abs_difference": 0.0
+        },
+        "true_x_nm": {
+          "n_compared": 14300,
+          "max_abs_difference": 0.0
+        },
+        "true_y_nm": {
+          "n_compared": 14300,
+          "max_abs_difference": 0.0
+        },
+        "error_xy_nm": {
+          "n_compared": 14300,
+          "max_abs_difference": 0.0
+        }
+      }
+    }
+  },
+  "original_results_hashed_after": {
+    "audit\\phase2_baseline_audit.json": "a9949be27fb93d8a526702bccb725359adcf7a327528b190c0c2ba19e845014b",
+    "audit\\phase2_coverage_audit.json": "64cb0f3ac0c91b2897b2cac5a9481e8d33e82a49785f2f555be61c7b4db05a78",
+    "calibration_fits.json": "bd07e3ee24612d599229607fcb18c14665923c7f9ac109066f0c01c77b9d856a",
+    "config_snapshots\\phase3.yaml": "77682727bf35558260361440c61e20d295035dbe55b216956d9f485bc41bd5ae",
+    "config_snapshots\\phase3_sealed_protocols.yaml": "f3d433742885bb6a6d06f419e2915e047e53b0bf4778934d40a273e6c4921afe",
+    "environment.json": "8967cb9eebcf04b19a72da317e92b9a144ff083ba9841931689df65d1b150840",
+    "figure_manifest.json": "d6b30f0261be3ded071cf5c75af8a6c8f355ff3b86f56ea2f4092281b44cf596",
+    "figures\\figP3A_01_paired_hidden_frame.png": "1913ba7f5c3977c0e75007f1fa3cd1c213d67696df4b7f7b30996f666e5153d4",
+    "figures\\figP3A_01_paired_hidden_frame.svg": "6240617b8dbaf258ad1313cfaf756306a5f2d3f68a5ab19622a11782e24a6250",
+    "figures\\figP3A_02_horizon_errors.png": "535f9f45a07ed21e7c64d8011ebe9e8f028b341c1a41d3581888f80e5c5deeff",
+    "figures\\figP3A_02_horizon_errors.svg": "b54197ec3f529c7675ab6dc5f3dd727b5fe9da6876f020f5d48c4cb09f09ec32",
+    "figures\\figP3A_03_temperature_coupling_strength.png": "9ad3ee5862301b9e50632660d7ef1c2b31855fbce5c6b66f7705f13433346cf8",
+    "figures\\figP3A_03_temperature_coupling_strength.svg": "b7ad028cea2e366ff98ea5133c8f02ae46757220082fde4c9bdbdbc47e015e42",
+    "figures\\figP3A_04_delayed_measurements.png": "267eb609f75abbec25b90cdb6c42d6627b503539943905662ffce403349aae2e",
+    "figures\\figP3A_04_delayed_measurements.svg": "8d8c5b25cb24ed21468caae9ddc07c559f76d799abe87ccd8e1ca6fa91da2993",
+    "figures\\figP3A_05_phase2_coverage_audit.png": "726c1e35bf603448965dcc0c27a5c4133ca5d9c04d01ccdb1410425d985ca00c",
+    "figures\\figP3A_05_phase2_coverage_audit.svg": "a7532c7a1e53f30ac016f05ca808e5b66bb3fe63f06f6ae3f852c6c546fd6b66",
+    "figures\\figP3A_06_predicted_image_residual.png": "505fd3460f36c3b762be721ce9f90758f241d5fb8cd9853b3256af8d17ffd65a",
+    "figures\\figP3A_06_predicted_image_residual.svg": "de922ff89eccf58b75b930f358f35a43479ae342b311981bbabf32bf9d9b0b6b",
+    "frozen_models.json": "40d3d0c3ff89cc9a11217862a8f3d98c21e8a8a968e5b65f0856dbe28d088e1a",
+    "image_diagnostic.json": "5ddc7e871da49efc8e0816411cece792898f77af7a21b93a3d913b77c9fb79e6",
+    "image_diagnostic.npz": "a58c568f999bb08c4cb312f0418fc09464a2c0eb9f2504b6f486c5c7c67581ba",
+    "model_comparisons.csv": "13ad5b6cba063c997dcca785cbf0741b44832187db14545b722687dfc2c47856",
+    "observer_prior_sensitivity.csv": "de95a3f3b3410204f10ae7f555fa4cdcacf469614dc5a91fb087f7340516ee45",
+    "paired_analysis.json": "c90c59f2ffc0f9eb06a3f606af7370467930d7b0e14239d081d3da238b2c2fc3",
+    "phase3a_config.json": "5095ccd3466b9f7c31581c0b16063407a1a254c1f8aa6c494f79804dd8719b45",
+    "phase3a_run_manifest.json": "a047fbeed2e964dc8de2f8d45627fd50615cb2f7f99df486f4784e30d6815bed",
+    "replication_plan.json": "6491806dd9ab3dfe10491a4b9ebf51512ebff5cce62c18a26a3a6f7311a771b3",
+    "run_cases.csv": "a7fb5d4c09153997863c9d901302d83d94a8b23b9370fec577b49424d857b5cd",
+    "run_metrics.csv": "8b0c3ce3f6ccd5e81bdc6966229e00beca64a4f2b9744629942560eb81984a66",
+    "run_predictions.csv": "6d1a152a685cd79a0399621e9338b61ad8effafbbcf994e4ad376893dc2716dc",
+    "split_manifest.json": "2b103a8f4255a464c0d16b7c18b8857cea3e2e549f5cc9d32a79ea9d1bf371fd",
+    "summary_by_scenario.csv": "0fdb75b2b334493beb41012c435becf30b6d5a38a5a8fb59fc19ce4f1e17ad2e",
+    "variability_by_instrument.csv": "6270fdf8641086982b073f37e042e2afc04e585bd472c649f2525855c9b2d29a",
+    "variability_within_instrument.csv": "8f9507daf5910727e8ada412af6283e6dd9832802843d5ad704d5a55e861ee3a",
+    "verification\\legacy_pytest.txt": "455e70aac61ddadfe74a9e453c090eb4ad9f216218ad6e9bb4c6f56d4d3fc7bf",
+    "verification\\phase3a_pytest.txt": "099d04e9cf2835dabcd1069276393772f75baafd414aaaae2a42b386bed2f780"
+  },
+  "original_results_unchanged": true,
+  "reproduction_pass": true,
+  "temperature_context_cache_discrepancy": {
+    "protocol_repeated": true,
+    "protocol": "P1",
+    "same_noise_seeds": false,
+    "max_abs_theta_difference_cached_vs_fresh": 0.05137879708356566,
+    "cache_key_includes_observation_history": false,
+    "finding": "The preserved Phase 3A Phase3ARunner._t_context cache key contains protocol, thermal parameters, t0 and frame duration, but not the holder-temperature observation history. Runs with the same protocol reuse the first run's temperature-conditioned context. The exact 3A reproduction reproduces this implementation behavior. Phase 3A.1 clears this cache for every run and prior-calibration trajectory."
+  },
+  "sealed_protocols_accessed": false
+}

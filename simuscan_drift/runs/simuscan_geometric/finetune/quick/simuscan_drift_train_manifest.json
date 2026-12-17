@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-17T12:35:24.131008+00:00",
+  "data_yaml": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\runs\\simuscan_geometric\\dataset\\train_dataset\\dataset.yaml",
+  "source_weights": "C:\\Users\\hzfq0862\\PycharmProjects\\SimuScan-AFMtools\\AppAutomatitation\\models\\geometric.pt",
+  "save_dir": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\runs\\simuscan_geometric\\finetune\\quick",
+  "best_weights": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\runs\\simuscan_geometric\\finetune\\quick\\weights\\best.pt",
+  "last_weights": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\simuscan_drift\\runs\\simuscan_geometric\\finetune\\quick\\weights\\last.pt",
+  "dataset_names": [
+    "rectangle",
+    "circle",
+    "triangle",
+    "hexagon"
+  ],
+  "model_names": [
+    "rectangle",
+    "circle",
+    "triangle",
+    "hexagon"
+  ],
+  "args": {
+    "epochs": 3,
+    "imgsz": 256,
+    "batch": 8,
+    "freeze": 10,
+    "seed": 2025,
+    "device": "cpu",
+    "run_name": "quick"
+  },
+  "environment": {
+    "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.8.0+cu126",
+    "cuda_available": false,
+    "ultralytics": "8.4.244"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "stage": "3a",
+  "mode": "pilot",
+  "random_seed": 202703,
+  "development_protocol_cycle": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P6"
+  ],
+  "calibration_protocols": [
+    "P1",
+    "P2",
+    "P3",
+    "P6"
+  ],
+  "excluded_inspected_protocol": "P5",
+  "paired_protocol": "P4",
+  "transfer_protocol": "P4",
+  "transfer_instruments": [
+    "I1",
+    "I2"
+  ],
+  "transfer_calibration_budget": "none (zero-shot)",
+  "same_instrument_generalization": "M2/M3 are frozen from Phase 2 I0 calibration; TCpl_matched and TCpl_nominal are fitted on independent Phase 3 calibration runs. Evaluation runs use independent noise seeds and are grouped before window extraction.",
+  "groups": [
+    "matched|G000",
+    "matched|G001",
+    "matched|G002",
+    "matched|G003",
+    "matched|G004",
+    "matched|G005",
+    "matched|G006",
+    "matched|G007",
+    "matched|G008",
+    "matched|G009",
+    "paired_hidden_i0|G000",
+    "paired_hidden_i0|G001",
+    "paired_hidden_i0|G002",
+    "paired_hidden_i0|G003",
+    "paired_hidden_i0|G004",
+    "paired_hidden_i0|G005",
+    "paired_hidden_i0|G006",
+    "paired_hidden_i0|G007",
+    "paired_hidden_i0|G008",
+    "paired_hidden_i0|G009",
+    "paired_hidden_nominal|G000",
+    "paired_hidden_nominal|G001",
+    "paired_hidden_nominal|G002",
+    "paired_hidden_nominal|G003",
+    "paired_hidden_nominal|G004",
+    "paired_hidden_nominal|G005",
+    "paired_hidden_nominal|G006",
+    "paired_hidden_nominal|G007",
+    "paired_hidden_nominal|G008",
+    "paired_hidden_nominal|G009",
+    "temperature_coupling|G000",
+    "temperature_coupling|G001",
+    "temperature_coupling|G002",
+    "temperature_coupling|G003",
+    "temperature_coupling|G004",
+    "temperature_coupling|G005",
+    "temperature_coupling|G006",
+    "temperature_coupling|G007",
+    "temperature_coupling|G008",
+    "temperature_coupling|G009",
+    "transfer|G000",
+    "transfer|G001",
+    "transfer|G002",
+    "transfer|G003",
+    "transfer|G004",
+    "transfer|G005",
+    "transfer|G006",
+    "transfer|G007",
+    "transfer|G008",
+    "transfer|G009"
+  ],
+  "n_groups": 50,
+  "split_unit": "whole latent run; paired members and shared noise draws remain grouped",
+  "grouping": {
+    "matched": "one latent run per group",
+    "temperature_coupling": "low/nominal/high strength members share one latent group and noise draws",
+    "paired_hidden_nominal": "plus/minus frame perturbation members share one group and noise draws",
+    "paired_hidden_i0": "plus/minus frame perturbation members share one group and noise draws",
+    "transfer": "two never-trained instruments share one group and noise draws; no calibration budget"
+  },
+  "sealed_final_design": {
+    "file": "configs\\phase3_sealed_protocols.yaml",
+    "sha256": "f3d433742885bb6a6d06f419e2915e047e53b0bf4778934d40a273e6c4921afe",
+    "sealed_for": "phase3c_final_confirmation",
+    "protocols": [
+      "C1_ramp_reversal",
+      "C2_interrupted_hold",
+      "C3_asymmetric_fast_ramp"
+    ],
+    "admissible_ranges": {
+      "initial_temperature_C": [
+        20.0,
+        30.0
+      ],
+      "stage_temperature_C": [
+        20.0,
+        55.0
+      ],
+      "segment_duration_s": [
+        30.0,
+        1200.0
+      ],
+      "output_interval_s": [
+        0.5,
+        2.0
+      ],
+      "temperature_coupling_1_per_K": [
+        0.0,
+        0.02
+      ],
+      "holder_time_constant_multiplier": [
+        0.5,
+        2.0
+      ],
+      "coupling_multiplier": [
+        0.7,
+        1.3
+      ],
+      "hidden_time_constant_multiplier": [
+        0.5,
+        2.0
+      ],
+      "hidden_gain_multiplier": [
+        0.8,
+        1.2
+      ],
+      "temperature_noise_std_C": [
+        0.01,
+        0.1
+      ],
+      "xy_noise_std_nm": [
+        0.2,
+        2.0
+      ]
+    },
+    "executed_in_phase3a": false,
+    "note": "The sealed programs are defined and hashed before Stage 3A fitting. Stage 3A does not generate their truth, observations, or scores."
+  },
+  "hashes": {
+    "phase3.yaml": "77682727bf35558260361440c61e20d295035dbe55b216956d9f485bc41bd5ae",
+    "phase3_sealed_protocols.yaml": "f3d433742885bb6a6d06f419e2915e047e53b0bf4778934d40a273e6c4921afe",
+    "phase2_protocols.yaml": "29dd25a675f622272dcedb06a5ffb0d99e8bcd7670ac09c3eeea6c4af4b485f6",
+    "instrument.yaml": "486e51127ede98ece63762e2e99f6e7ae0f00b68325023e60efe00401dcf7a4c",
+    "scan.yaml": "0e0b5f68755d5777b4fd22a59c66892a1f4d64fc3bd291ddbbd9bac91490dc82"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "figures": {
+    "P2-1": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_01_inverse_modeling_architecture.png",
+    "P2-2": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_02_synthetic_calibration_protocols.png",
+    "P2-3": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_03_thermal_parameter_recovery.png",
+    "P2-4": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_04_temperature_fitting.png",
+    "P2-5": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_05_thermomechanical_coupling_recovery.png",
+    "P2-6": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_06_xyz_drift_fitting.png",
+    "P2-7": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_07_parameter_identifiability.png",
+    "P2-8": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_08_hidden_state_observability.png",
+    "P2-9": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_09_sensor_subset_analysis.png",
+    "P2-10": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_10_uncertainty_propagation.png",
+    "P2-11": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_11_heldout_protocol_validation.png",
+    "P2-12": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_12_afm_image_prediction.png",
+    "P2-13": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_13_model_mismatch_robustness.png",
+    "P2-14": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_14_experimental_design.png",
+    "P2-S1": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_S1_profile_likelihoods.png",
+    "P2-S2": "C:\\Users\\hzfq0862\\PycharmProjects\\drift_simulation\\afm_thermal_digital_twin\\results\\phase2\\figures\\figP2_S2_experimental_data_interface_diagnostics.png"
+  },
+  "dpi": 300,
+  "svg": true
+}

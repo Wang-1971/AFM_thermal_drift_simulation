@@ -1,0 +1,316 @@
+{
+  "primary_group_frame": {
+    "n_groups": 30,
+    "n_instruments": 6,
+    "n_protocols": 5,
+    "mean_baseline_nm": 1.1709009332551608,
+    "mean_candidate_nm": 1.2171181868656546,
+    "mean_improvement_nm": -0.04621725361049411,
+    "median_improvement_nm": 0.0,
+    "mean_degradation_nm": 0.04621725361049411,
+    "median_degradation_nm": 0.0,
+    "group_ci_low_nm": -0.16892703860908995,
+    "group_ci_high_nm": 0.05293846347624543,
+    "degradation_ci_low_nm": -0.05293846347624543,
+    "degradation_ci_high_nm": 0.16892703860908995,
+    "instrument_cluster_ci_low_nm": -0.17862138827778068,
+    "instrument_cluster_ci_high_nm": 0.07917299966343033,
+    "protocol_cluster_ci_low_nm": -0.14544340429174887,
+    "protocol_cluster_ci_high_nm": 0.033615415148357,
+    "two_way_cluster_ci_low_nm": -0.29082001916423394,
+    "two_way_cluster_ci_high_nm": 0.08995128047728974,
+    "win_count": 11,
+    "tie_count": 13,
+    "degraded_count": 6,
+    "win_fraction": 0.36666666666666664,
+    "tie_fraction": 0.43333333333333335,
+    "degradation_fraction": 0.2,
+    "worst_group_degradation_nm": -1.154619406709263,
+    "worst_group_improvement_nm": -1.154619406709263,
+    "best_group_improvement_nm": 0.3280811034883001,
+    "p05_improvement_nm": -0.7506236083099669,
+    "p95_improvement_nm": 0.2798695998078489,
+    "fraction_degradation_gt_0p05": 0.2,
+    "tie_tolerance_nm": 1e-09,
+    "leave_one_out": {
+      "instruments": {
+        "EVA_V1": -0.07308380503093122,
+        "EVA_V2": -0.05005880283318193,
+        "EVA_V3": 0.0030335333698236645,
+        "EVA_V4": -0.007111495921893573,
+        "EVA_V5": -0.0775337550442198,
+        "I0": -0.07254919620256184
+      },
+      "protocols": {
+        "E1": -0.05777156701311765,
+        "E2": 0.002829851441777715,
+        "E3": -0.05777156701311765,
+        "E4": -0.041006709708061105,
+        "E5": -0.07736627575995192
+      },
+      "min_instrument_mean_nm": -0.0775337550442198,
+      "min_protocol_mean_nm": -0.07736627575995192
+    },
+    "leave_one_min_instrument_mean_nm": -0.0775337550442198,
+    "leave_one_min_protocol_mean_nm": -0.07736627575995192,
+    "threshold_sensitivity": [
+      {
+        "threshold_type": "nm",
+        "threshold_value": 0.05,
+        "fov_nm": NaN,
+        "pixel_pitch_nm": NaN,
+        "n_groups": 30,
+        "fraction_meeting": 0.26666666666666666,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "nm",
+        "threshold_value": 0.1,
+        "fov_nm": NaN,
+        "pixel_pitch_nm": NaN,
+        "n_groups": 30,
+        "fraction_meeting": 0.23333333333333334,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "nm",
+        "threshold_value": 0.2,
+        "fov_nm": NaN,
+        "pixel_pitch_nm": NaN,
+        "n_groups": 30,
+        "fraction_meeting": 0.16666666666666666,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "nm",
+        "threshold_value": 0.3,
+        "fov_nm": NaN,
+        "pixel_pitch_nm": NaN,
+        "n_groups": 30,
+        "fraction_meeting": 0.06666666666666667,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "nm",
+        "threshold_value": 0.5,
+        "fov_nm": NaN,
+        "pixel_pitch_nm": NaN,
+        "n_groups": 30,
+        "fraction_meeting": 0.0,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.02,
+        "fov_nm": 100.0,
+        "pixel_pitch_nm": 0.5208333333333334,
+        "n_groups": 30,
+        "fraction_meeting": 0.3333333333333333,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.05,
+        "fov_nm": 100.0,
+        "pixel_pitch_nm": 0.5208333333333334,
+        "n_groups": 30,
+        "fraction_meeting": 0.26666666666666666,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.1,
+        "fov_nm": 100.0,
+        "pixel_pitch_nm": 0.5208333333333334,
+        "n_groups": 30,
+        "fraction_meeting": 0.26666666666666666,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.2,
+        "fov_nm": 100.0,
+        "pixel_pitch_nm": 0.5208333333333334,
+        "n_groups": 30,
+        "fraction_meeting": 0.23333333333333334,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.5,
+        "fov_nm": 100.0,
+        "pixel_pitch_nm": 0.5208333333333334,
+        "n_groups": 30,
+        "fraction_meeting": 0.06666666666666667,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.02,
+        "fov_nm": 250.0,
+        "pixel_pitch_nm": 1.3020833333333333,
+        "n_groups": 30,
+        "fraction_meeting": 0.26666666666666666,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.05,
+        "fov_nm": 250.0,
+        "pixel_pitch_nm": 1.3020833333333333,
+        "n_groups": 30,
+        "fraction_meeting": 0.26666666666666666,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.1,
+        "fov_nm": 250.0,
+        "pixel_pitch_nm": 1.3020833333333333,
+        "n_groups": 30,
+        "fraction_meeting": 0.2,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.2,
+        "fov_nm": 250.0,
+        "pixel_pitch_nm": 1.3020833333333333,
+        "n_groups": 30,
+        "fraction_meeting": 0.06666666666666667,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.5,
+        "fov_nm": 250.0,
+        "pixel_pitch_nm": 1.3020833333333333,
+        "n_groups": 30,
+        "fraction_meeting": 0.0,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.02,
+        "fov_nm": 500.0,
+        "pixel_pitch_nm": 2.6041666666666665,
+        "n_groups": 30,
+        "fraction_meeting": 0.26666666666666666,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.05,
+        "fov_nm": 500.0,
+        "pixel_pitch_nm": 2.6041666666666665,
+        "n_groups": 30,
+        "fraction_meeting": 0.2,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.1,
+        "fov_nm": 500.0,
+        "pixel_pitch_nm": 2.6041666666666665,
+        "n_groups": 30,
+        "fraction_meeting": 0.06666666666666667,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.2,
+        "fov_nm": 500.0,
+        "pixel_pitch_nm": 2.6041666666666665,
+        "n_groups": 30,
+        "fraction_meeting": 0.0,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.5,
+        "fov_nm": 500.0,
+        "pixel_pitch_nm": 2.6041666666666665,
+        "n_groups": 30,
+        "fraction_meeting": 0.0,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.02,
+        "fov_nm": 1000.0,
+        "pixel_pitch_nm": 5.208333333333333,
+        "n_groups": 30,
+        "fraction_meeting": 0.23333333333333334,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.05,
+        "fov_nm": 1000.0,
+        "pixel_pitch_nm": 5.208333333333333,
+        "n_groups": 30,
+        "fraction_meeting": 0.06666666666666667,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.1,
+        "fov_nm": 1000.0,
+        "pixel_pitch_nm": 5.208333333333333,
+        "n_groups": 30,
+        "fraction_meeting": 0.0,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.2,
+        "fov_nm": 1000.0,
+        "pixel_pitch_nm": 5.208333333333333,
+        "n_groups": 30,
+        "fraction_meeting": 0.0,
+        "mean_improvement_nm": -0.04621725361049411
+      },
+      {
+        "threshold_type": "pixel_equivalent",
+        "threshold_value": 0.5,
+        "fov_nm": 1000.0,
+        "pixel_pitch_nm": 5.208333333333333,
+        "n_groups": 30,
+        "fraction_meeting": 0.0,
+        "mean_improvement_nm": -0.04621725361049411
+      }
+    ]
+  },
+  "leave_one_out": {
+    "instruments": {
+      "EVA_V1": -0.07308380503093122,
+      "EVA_V2": -0.05005880283318193,
+      "EVA_V3": 0.0030335333698236645,
+      "EVA_V4": -0.007111495921893573,
+      "EVA_V5": -0.0775337550442198,
+      "I0": -0.07254919620256184
+    },
+    "protocols": {
+      "E1": -0.05777156701311765,
+      "E2": 0.002829851441777715,
+      "E3": -0.05777156701311765,
+      "E4": -0.041006709708061105,
+      "E5": -0.07736627575995192
+    },
+    "min_instrument_mean_nm": -0.0775337550442198,
+    "min_protocol_mean_nm": -0.07736627575995192
+  },
+  "instrument_cluster": {
+    "ci_low_nm": -0.17862138827778068,
+    "ci_high_nm": 0.07917299966343033
+  },
+  "protocol_cluster": {
+    "ci_low_nm": -0.14544340429174887,
+    "ci_high_nm": 0.033615415148357
+  },
+  "two_way_cluster": {
+    "ci_low_nm": -0.29082001916423394,
+    "ci_high_nm": 0.08995128047728974
+  },
+  "note": "Instruments are random synthetic realizations; the E1-E5/E6 programs are fixed new implementations. Conclusions are limited to these programs; the two-way cluster interval is a sensitivity analysis."
+}

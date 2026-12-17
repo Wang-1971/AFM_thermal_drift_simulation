@@ -1,0 +1,318 @@
+{
+  "phase": "3A.2",
+  "status": "frozen_before_independent_evaluation",
+  "development_split": "development",
+  "evaluation_split": "evaluation",
+  "selected_acceptance_rule": "A1_frozen",
+  "primary_rule_baseline": "A1_frozen",
+  "measurement_primary": {
+    "name": "frame_240_w960_d5",
+    "mode": "frame",
+    "interval_s": 240.0,
+    "window_s": 960.0,
+    "latency_s": 5.0,
+    "sample_noise_std_nm": [
+      0.75,
+      0.75
+    ],
+    "reference_noise_std_nm": 0.5,
+    "auxiliary": false,
+    "sweep": "",
+    "metadata": {}
+  },
+  "measurement_auxiliary": {
+    "name": "point_10_w240_d5",
+    "mode": "point",
+    "interval_s": 10.0,
+    "window_s": 240.0,
+    "latency_s": 5.0,
+    "sample_noise_std_nm": [
+      0.75,
+      0.75
+    ],
+    "reference_noise_std_nm": 0.0,
+    "auxiliary": true,
+    "sweep": "",
+    "metadata": {}
+  },
+  "primary_metric": "pixel_rmse_xy_nm",
+  "comparisons": [
+    {
+      "name": "primary_F2_vs_F0_stable_stronger_frame",
+      "baseline": "F0_nominal",
+      "candidate": "F2_online_nominal",
+      "category": "stable",
+      "level": "stronger",
+      "measurement": "primary",
+      "label": "primary"
+    },
+    {
+      "name": "primary_F2_vs_F0_stable_stronger_aux",
+      "baseline": "F0_nominal",
+      "candidate": "F2_online_nominal",
+      "category": "stable",
+      "level": "stronger",
+      "measurement": "auxiliary",
+      "label": "primary"
+    },
+    {
+      "name": "primary_F3_vs_F1_stable_nominal_frame",
+      "baseline": "F1_prior",
+      "candidate": "F3_online_prior",
+      "category": "stable",
+      "level": "nominal",
+      "measurement": "primary",
+      "label": "primary"
+    },
+    {
+      "name": "secondary_F3_vs_F1_run_to_run_nominal_frame",
+      "baseline": "F1_prior",
+      "candidate": "F3_online_prior",
+      "category": "run_to_run",
+      "level": "nominal",
+      "measurement": "primary",
+      "label": "secondary"
+    },
+    {
+      "name": "secondary_F3_vs_F1_slow_nominal_frame",
+      "baseline": "F1_prior",
+      "candidate": "F3_online_prior",
+      "category": "slow",
+      "level": "nominal",
+      "measurement": "primary",
+      "label": "secondary"
+    },
+    {
+      "name": "secondary_F3_vs_F1_abrupt_pre_nominal_frame",
+      "baseline": "F1_prior",
+      "candidate": "F3_online_prior",
+      "category": "abrupt",
+      "subcategory": "pre",
+      "level": "nominal",
+      "measurement": "primary",
+      "label": "secondary"
+    },
+    {
+      "name": "secondary_F3_vs_F1_abrupt_post_nominal_frame",
+      "baseline": "F1_prior",
+      "candidate": "F3_online_prior",
+      "category": "abrupt",
+      "subcategory": "post",
+      "level": "nominal",
+      "measurement": "primary",
+      "label": "secondary"
+    },
+    {
+      "name": "safety_F2_vs_F0_nominal_frame",
+      "baseline": "F0_nominal",
+      "candidate": "F2_online_nominal",
+      "category": "stable",
+      "level": "nominal",
+      "measurement": "primary",
+      "label": "safety"
+    },
+    {
+      "name": "safety_F2_vs_F0_matched_frame",
+      "baseline": "F0_nominal",
+      "candidate": "F2_online_nominal",
+      "category": "stable",
+      "level": "matched",
+      "measurement": "primary",
+      "label": "safety"
+    },
+    {
+      "name": "safety_F2_vs_M3_matched_frame",
+      "baseline": "M3_matched_base",
+      "candidate": "F2_online_nominal",
+      "category": "stable",
+      "level": "matched",
+      "measurement": "primary",
+      "label": "safety"
+    },
+    {
+      "name": "safety_F2_vs_M3_weak_frame",
+      "baseline": "M3_matched_base",
+      "candidate": "F2_online_nominal",
+      "category": "stable",
+      "level": "weak",
+      "measurement": "primary",
+      "label": "safety"
+    },
+    {
+      "name": "safety_F1_vs_F0_matched_frame",
+      "baseline": "F0_nominal",
+      "candidate": "F1_prior",
+      "category": "stable",
+      "level": "matched",
+      "measurement": "primary",
+      "label": "safety"
+    },
+    {
+      "name": "safety_F1_vs_F0_nominal_frame",
+      "baseline": "F0_nominal",
+      "candidate": "F1_prior",
+      "category": "stable",
+      "level": "nominal",
+      "measurement": "primary",
+      "label": "safety"
+    }
+  ],
+  "thresholds": {
+    "provisional_min_improvement_nm": 0.1,
+    "provisional_matched_degradation_nm": 0.05,
+    "sensitivity_nm": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "sensitivity_pixels": [
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.5
+    ]
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 203302,
+    "confidence": 0.95
+  },
+  "rule_selection": {
+    "measurement": "primary",
+    "safety_comparison": "safety_F2_vs_F0_nominal_frame",
+    "max_matched_degradation_nm": 0.05,
+    "min_coverage": 0.25,
+    "objective_comparisons": [
+      "primary_F2_vs_F0_stable_stronger_frame",
+      "secondary_F3_vs_F1_run_to_run_nominal_frame",
+      "secondary_F3_vs_F1_slow_nominal_frame"
+    ],
+    "tie_break": "coverage"
+  },
+  "rule_selection_table": [
+    {
+      "rule_name": "A1_frozen",
+      "safety_comparison": "safety_F2_vs_F0_nominal_frame",
+      "safety_improvement_nm": -0.20317289029296867,
+      "max_matched_degradation_nm": 0.05,
+      "safety_pass": false,
+      "coverage": 0.6607142857142857,
+      "min_coverage": 0.25,
+      "coverage_pass": true,
+      "objective_improvement_nm": 0.210613224499732,
+      "objective_values": "[0.7669881378272828, 0.0781586268451675, -0.21330709117325436]",
+      "selected": true
+    },
+    {
+      "rule_name": "two_contrast",
+      "safety_comparison": "safety_F2_vs_F0_nominal_frame",
+      "safety_improvement_nm": 0.0,
+      "max_matched_degradation_nm": 0.05,
+      "safety_pass": true,
+      "coverage": 0.0,
+      "min_coverage": 0.25,
+      "coverage_pass": false,
+      "objective_improvement_nm": 0.0,
+      "objective_values": "[0.0, 0.0, 0.0]",
+      "selected": false
+    },
+    {
+      "rule_name": "se_025",
+      "safety_comparison": "safety_F2_vs_F0_nominal_frame",
+      "safety_improvement_nm": -0.20317289029296867,
+      "max_matched_degradation_nm": 0.05,
+      "safety_pass": false,
+      "coverage": 0.39285714285714285,
+      "min_coverage": 0.25,
+      "coverage_pass": true,
+      "objective_improvement_nm": 0.1771450297902871,
+      "objective_values": "[0.45327646252569376, 0.0781586268451675, 0.0]",
+      "selected": false
+    },
+    {
+      "rule_name": "age_240",
+      "safety_comparison": "safety_F2_vs_F0_nominal_frame",
+      "safety_improvement_nm": -0.20317289029296867,
+      "max_matched_degradation_nm": 0.05,
+      "safety_pass": false,
+      "coverage": 0.6607142857142857,
+      "min_coverage": 0.25,
+      "coverage_pass": true,
+      "objective_improvement_nm": 0.210613224499732,
+      "objective_values": "[0.7669881378272828, 0.0781586268451675, -0.21330709117325436]",
+      "selected": false
+    },
+    {
+      "rule_name": "consistency_1p5",
+      "safety_comparison": "safety_F2_vs_F0_nominal_frame",
+      "safety_improvement_nm": -0.20317289029296867,
+      "max_matched_degradation_nm": 0.05,
+      "safety_pass": false,
+      "coverage": 0.6607142857142857,
+      "min_coverage": 0.25,
+      "coverage_pass": true,
+      "objective_improvement_nm": 0.210613224499732,
+      "objective_values": "[0.7669881378272828, 0.0781586268451675, -0.21330709117325436]",
+      "selected": false
+    },
+    {
+      "rule_name": "two_contrast_se_025",
+      "safety_comparison": "safety_F2_vs_F0_nominal_frame",
+      "safety_improvement_nm": 0.0,
+      "max_matched_degradation_nm": 0.05,
+      "safety_pass": true,
+      "coverage": 0.0,
+      "min_coverage": 0.25,
+      "coverage_pass": false,
+      "objective_improvement_nm": 0.0,
+      "objective_values": "[0.0, 0.0, 0.0]",
+      "selected": false
+    }
+  ],
+  "strategies": [
+    "F0_nominal",
+    "F1_prior",
+    "F2_online_nominal",
+    "F3_online_prior",
+    "F4_persistence",
+    "F4_constant_velocity",
+    "M3_matched_base"
+  ],
+  "prior_calibration": {
+    "n_replicates": 4,
+    "protocols": [
+      "P1",
+      "P2",
+      "P3",
+      "P6"
+    ],
+    "measurement": {
+      "name": "prior_point_1_w960_d05",
+      "mode": "point",
+      "interval_s": 1.0,
+      "window_s": 960.0,
+      "latency_s": 0.5,
+      "sample_noise_std_nm": [
+        0.75,
+        0.75
+      ],
+      "reference_noise_std_nm": 0.0,
+      "auxiliary": false,
+      "sweep": "",
+      "metadata": {}
+    },
+    "duration_s": 960.0
+  },
+  "group_split": {
+    "n_development_groups": 6,
+    "n_evaluation_groups": 30,
+    "development_seed": 203101,
+    "evaluation_seed": 203301
+  },
+  "fixed_before_evaluation": true,
+  "sealed_protocols_accessed": false,
+  "neural_network_trained": false
+}

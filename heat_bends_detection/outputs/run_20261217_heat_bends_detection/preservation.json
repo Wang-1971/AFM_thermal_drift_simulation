@@ -1,0 +1,40 @@
+{
+  "origin": "newly_computed_verification_of_original_artifacts",
+  "run_id": "run_20261217_heat_bends_detection",
+  "generated_at": "2026-12-17T13:56:24.883208+00:00",
+  "known_before": {
+    "presentation_notebook_sha256": "557dfa50f1bf4101c1c742c117035af4bbb4f87f6004477e47f86c376cb56d16",
+    "simuscan_commit": "dc74a54a29060b03a125b9b0a1ce9e93a5dd6af3"
+  },
+  "presentation_package": {
+    "root": "../final_release/AFM_Digital_Twin_Demo_Final",
+    "manifest_file": "MANIFEST.json",
+    "manifest_sha256": "c8aeff76b72427b29c3d4af12f87bb6ffe4894d27e5dbe6bba61ad36ab130b1e",
+    "files_checked": 25,
+    "mismatches": [],
+    "all_listed_files_match": true,
+    "notebook_sha256": "557dfa50f1bf4101c1c742c117035af4bbb4f87f6004477e47f86c376cb56d16",
+    "notebook_matches_known": true,
+    "original_a_b_metrics_sha256": "6bc9b7df61411fc78fd908f567b673ccc7e3859f6b7b9b89884c79a28d97d9d4"
+  },
+  "upstream_simuscan": {
+    "commit": "dc74a54a29060b03a125b9b0a1ce9e93a5dd6af3",
+    "clean": true,
+    "commit_matches_known": true
+  },
+  "historical_simuscan_drift": {
+    "root": "../simuscan_drift",
+    "file_hashes": {
+      "drift_weights": "6d95460deace8e5cc7c4aadcfdd1ce1beee731878307124b602a044b723c0db7",
+      "historical_eval_metrics": "1fd4c719389b64d205b9dfbb623867b3b2b20eb03f5abc17ef787194cff8544c",
+      "severity_dataset_manifest": "f95018b2c84595b803a3046c2caaed5c4ae0b22b2788f148b2eeb751dd5d7cb8",
+      "historical_training_manifest": "aecd44bb0e65d51cf1304631bc0d79d3e14a9e6b12bfefc9eb5febd3935ae1ed"
+    }
+  },
+  "known_after": {
+    "base_weights_sha256": "d8a40f7f42857cf1bd005ba88f3c615f699256b2169894d370fee5dea9f3f5cd",
+    "drift_weights_sha256": "6d95460deace8e5cc7c4aadcfdd1ce1beee731878307124b602a044b723c0db7"
+  },
+  "cache_note": "Ultralytics label cache files under historical benchmark directories are tool-generated caches and are excluded from the original-artifact preservation claim. The original notebook, package outputs, checkpoints, source splits, and the upstream repository were not written by the integration.",
+  "no_original_files_written": true
+}

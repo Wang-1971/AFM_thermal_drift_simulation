@@ -1,0 +1,28 @@
+{
+  "phase": "3A.3",
+  "split": "development",
+  "development_instruments": [
+    "I0",
+    "DEV_V1",
+    "DEV_V2",
+    "DEV_V3",
+    "DEV_V4",
+    "DEV_V5"
+  ],
+  "development_group_ids": [
+    "a3_development|G000|I0|P1",
+    "a3_development|G001|DEV_V1|P2",
+    "a3_development|G002|DEV_V2|P3",
+    "a3_development|G003|DEV_V3|P4",
+    "a3_development|G004|DEV_V4|P6",
+    "a3_development|G005|DEV_V5|P1"
+  ],
+  "development_protocols": [
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "P6"
+  ],
+  "note": "Development groups use new Phase 3A.3 seeds and existing non-sealed P programs."
+}

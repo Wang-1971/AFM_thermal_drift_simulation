@@ -1,0 +1,73 @@
+{
+  "origin": "newly_computed_verification_of_imported_reference",
+  "original_metrics_file": "../final_release/AFM_Digital_Twin_Demo_Final/outputs/a_b_metrics.csv",
+  "original_metrics_sha256": "6bc9b7df61411fc78fd908f567b673ccc7e3859f6b7b9b89884c79a28d97d9d4",
+  "verified_columns": [
+    "heating_rate_C_per_s",
+    "heating_duration_s",
+    "hold_start_s",
+    "hold_end_s",
+    "scan_start_s",
+    "scan_end_s",
+    "hold_lateral_drift_nm",
+    "hold_end_speed_nm_s",
+    "image_height_rmse_nm",
+    "valid_fraction",
+    "common_valid_fraction",
+    "rate_ratio_to_A"
+  ],
+  "max_absolute_difference": {
+    "heating_rate_C_per_s": 0.0,
+    "heating_duration_s": 0.0,
+    "hold_start_s": 0.0,
+    "hold_end_s": 0.0,
+    "scan_start_s": 0.0,
+    "scan_end_s": 0.0,
+    "hold_lateral_drift_nm": 0.0,
+    "hold_end_speed_nm_s": 0.0,
+    "image_height_rmse_nm": 0.0,
+    "valid_fraction": 0.0,
+    "common_valid_fraction": 0.0,
+    "rate_ratio_to_A": 0.0
+  },
+  "matched": true,
+  "program_configuration": {
+    "program_a_file": "../final_release/AFM_Digital_Twin_Demo_Final/configs/fast_heating.yaml",
+    "program_b_file": "../final_release/AFM_Digital_Twin_Demo_Final/configs/program_b_heating_rate_0p7.yaml",
+    "differing_keys_including_metadata": [
+      "heating_duration_s",
+      "name"
+    ],
+    "intended_physical_input_difference": [
+      "heating_duration_s"
+    ],
+    "metadata_only_difference": [
+      "name"
+    ],
+    "only_intended_physical_input_differs": true,
+    "program_a_sha256": "6627762e6b2ea72870e41a7726a544de47fdc3f1d5640c6fc0bb590778ee51e2",
+    "program_b_sha256": "1cdf8b9d11b3a1f0403c2bb9dce4ebcbd8252526cc3150a6601773829fb15348",
+    "instrument_sha256": "486e51127ede98ece63762e2e99f6e7ae0f00b68325023e60efe00401dcf7a4c",
+    "scan_sha256": "0e0b5f68755d5777b4fd22a59c66892a1f4d64fc3bd291ddbbd9bac91490dc82",
+    "rate_ratio": 0.7003891050583658,
+    "rate_ratio_expected": 0.7003891050583658,
+    "heating_duration_ratio": 1.4277777777777778
+  },
+  "user_reported_rounded_crosscheck": {
+    "source": "task prompt; rounded user-reported values, not used as computed results",
+    "A": {
+      "hold_lateral_drift_nm": 36.06,
+      "image_height_rmse_nm": 1.397
+    },
+    "B": {
+      "hold_lateral_drift_nm": 28.59,
+      "image_height_rmse_nm": 1.539
+    }
+  },
+  "presentation_package": {
+    "root": "../final_release/AFM_Digital_Twin_Demo_Final",
+    "notebook": "../final_release/AFM_Digital_Twin_Demo_Final/When_Heat_Bends_the_Image.ipynb",
+    "notebook_sha256": "557dfa50f1bf4101c1c742c117035af4bbb4f87f6004477e47f86c376cb56d16",
+    "manifest_sha256": "c8aeff76b72427b29c3d4af12f87bb6ffe4894d27e5dbe6bba61ad36ab130b1e"
+  }
+}
