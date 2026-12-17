@@ -143,7 +143,7 @@
 
         <div class="study-split">
           <div class="study-copy">
-            <p class="study-lead">The benchmark reuses the final release’s fixed six-state thermal model, A/B heating programs, reference surface and 192 × 192 scan grid.</p>
+            <p class="study-lead">The benchmark reuses the final release’s fixed six-state thermal model, the same two simulated A/B heating programs (A: 180 s ramp; B: 257 s ramp), reference surface and 192 × 192 scan grid.</p>
             <p>Frames are generated starting at the 480 s hold onset with acquisition times of 30, 60 and 120 s. Each frame is assigned the drift at its acquisition midpoint. The main multi-frame benchmark uses <code>drift_reference='zero'</code>, so the inter-frame X/Y translation is visible.</p>
             <p>Gaussian height noise of 0, 0.1, 0.25 and 0.5 nm is tested. The benchmark compares adjacent accumulation, global least squares over all pairs, a radius-2 local graph, a Huber-robust global fit, and an oracle that uses the known synthetic frame positions. Prediction is strictly causal: target frame k is predicted from frames 0…k−1 only. Growing and sliding windows, with linear and quadratic polynomials, are evaluated.</p>
             <p>No real AFM data, hardware, Z correction, surface evolution, tip change, line noise, uncertainty interval or live scan modification is included. The verified final release package is unchanged.</p>

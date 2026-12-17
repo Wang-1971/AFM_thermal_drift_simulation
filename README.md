@@ -111,8 +111,12 @@ own scan-line replay and matched fine-tune protocol in
 
 - The thermal twin and all derived studies are **synthetic** unless a file is
   explicitly identified as real data. No real-instrument validation is claimed.
-- The A/B presentation uses a fixed illustrative six-state thermal network. The
-  multi-frame benchmark is **offline, XY-only** and does not implement scan
+- **Synthetic A/B** means two simulated heating programs compared in the same
+  fixed illustrative six-state thermal network: A is the 180 s ramp
+  (0.1111 °C/s); B is the 257 s ramp (0.07782 °C/s). Hold, cooling, recovery,
+  raster, reference surface, observation-noise model and seed are shared. It is
+  not measured AFM data and not a randomized A/B test.
+- The multi-frame benchmark is **offline, XY-only** and does not implement scan
   correction or live modification.
 - SimuScan and the detector companion evaluate a downstream model on labeled
   synthetic-style images; they do not establish real-time compensation or

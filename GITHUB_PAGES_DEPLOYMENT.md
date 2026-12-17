@@ -221,6 +221,7 @@ The previous main-page QA (slider drag/touch/keyboard, difference mode, chart fo
 ## 7. Scientific and editorial guardrails
 
 - The main A/B story is a reading of the frozen final demonstration package; no new simulations were run to build the site.
+- "Synthetic A/B" denotes two simulated heating programs in the same fixed six-state forward model (A: 180 s ramp; B: 257 s ramp), not measured AFM data and not a randomized A/B test. The homepage states this explicitly in its definition band, and the multi-frame page refers to the same two simulated programs.
 - The A/B demonstration itself remains a synthetic forward model. The homepage, multi-frame and SimuScan pages all state the relevant limits.
 - The multi-frame study is offline and XY-only. The site reports the regressions, finite-frame bias, scan-start convention and lack of Z correction explicitly.
 - SimuScan uses the upstream SimuScan-AFMtools data and base weights under CC BY 4.0. The site carries the attribution and does not host the original upstream dataset or base weights. The recorded run outputs are in the research repository; the upstream CC BY 4.0 attribution applies to data and weights.
