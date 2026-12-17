@@ -57,7 +57,7 @@ Changes made while tidying:
 - `ThermalDrift.pdf` was moved to `afm_thermal_digital_twin/references/ThermalDrift.pdf` as a background reference.
 - The website download under `docs/assets/downloads/` is a byte-identical copy of the final release archive. The site CSV is a byte-identical copy of `outputs/a_b_metrics.csv`.
 
-Approximate candidate size, excluding `.venv` and `.test_tmp`: about 410 MB over roughly 2,260 files. No file is above 50 MB. The `docs/` site itself is about 10.9 MB. If you push the full tree, the first clone/push will take longer; do not commit `.venv`.
+Approximate candidate size, excluding `.venv` and `.test_tmp`: about 408 MB over roughly 2,260 files. No file is above 50 MB. The `docs/` site itself is about 9.6 MB. If you push the full tree, the first clone/push will take longer; do not commit `.venv`.
 
 ## 3. Push the cleaned tree to the existing private repository
 
@@ -220,7 +220,7 @@ Local browser QA used an isolated headless Chrome instance (separate temporary p
 - Mobile menu open/close and active-page marker.
 - Existing homepage program switching (Program B still updates the view and caption), and the homepage extension cards, including the new Structure lab card.
 - Structure lab checks: automatic 1AEI load, the 18,252-atom afmhot height map on the 155 × 155 default grid, auto brightness on (mean display luminance about 0.44) and off (about 0.61), auto brightness toggling, A/B and 1 s / 240 s scanning, the signed diverging difference view, a PDB/mmCIF upload path, and the loading / error states.
-- Main-page maps and preview cards: interactive reference/A/B height maps and the main/structure preview artwork use afmhot; the Structure preview artwork reflects the default auto brightness and 155-pixel maps; signed difference maps remain diverging, and the frozen plate 00/03 and two-page PDF hashes are unchanged.
+- Main-page maps and preview cards: interactive reference/A/B height maps and the main/structure preview artwork use afmhot; the Structure preview artwork reflects the default auto brightness and 155-pixel maps; signed difference maps remain diverging, and the frozen plate 00/03 hashes are unchanged.
 - JavaScript syntax checks for `site.js`, `research.js`, `research-data.js`, `structure.js`, `structure-kernel.js` and `structure-data.js`.
 - The browser height kernel was compared with an independent NumPy implementation of the same tip-dilation formula: maximum absolute difference 1.4 × 10⁻¹⁴ Å on the 1AEI map. The embedded A/B drift arrays match their recorded trajectory CSVs to the stored six-decimal precision.
 - A local link/anchor audit for all four pages: no missing local files, duplicate IDs or broken in-page anchors.
@@ -239,14 +239,14 @@ The previous main-page QA (slider drag/touch/keyboard, difference mode, chart fo
 - The Structure lab is a separate exploratory browser tool, not part of the frozen A/B validation. It implements only the forward, dry synth-afm height kernel plus the recorded A/B hold-phase drift, and it is not the original JAX package.
 - The Structure lab is explicitly **dry and not in-liquid**. It has no solvent, buffer, hydration, support or liquid-phase tip–sample interactions. A crystal structure rendered this way is an exploratory illustration, not a rigorous biological AFM prediction. In-liquid modeling is future work.
 - The Structure lab credits synth-afm and RCSB PDB 1AEI on the page and in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). The 1AEI file is an unmodified coordinate download, not an AFM image; orientation and z-leveling are viewing conveniences.
-- Interactive height maps on the main page and in the Structure lab use the afmhot colormap; signed difference maps remain diverging. The Structure lab's auto brightness is a display tone curve (on by default); it does not alter the simulated heights or the reported height range. The frozen final plates (including 00 and 03), the two-page PDF and the detector grayscale figures retain their original presentation.
+- Interactive height maps on the main page and in the Structure lab use the afmhot colormap; signed difference maps remain diverging. The Structure lab's auto brightness is a display tone curve (on by default); it does not alter the simulated heights or the reported height range. The frozen final plates (including 00 and 03) and the detector grayscale figures retain their original presentation.
 - The verified final release package and its recorded results were not modified. Website files are copies or derivatives for presentation.
 - Site copy remains in English.
 - No external runtime requests are required; the Structure lab fetches its own local 1AEI file, and external links open upstream records only on click.
 
 ## 8. Where the website files come from
 
-- Main A/B figures: WebP derivatives of the final plates in the frozen package. The interactive main-page height maps and main social card are afmhot presentation recolours of the same frozen height arrays; the Structure lab and its preview cards use afmhot with the default auto-brightness display tone curve for the structure height fields; frozen plates 00/03, signed difference maps and the two-page PDF are unchanged.
+- Main A/B figures: WebP derivatives of the final plates in the frozen package. The interactive main-page height maps and main social card are afmhot presentation recolours of the same frozen height arrays; the Structure lab and its preview cards use afmhot with the default auto-brightness display tone curve for the structure height fields; frozen plates 00/03 and signed difference maps are unchanged.
 - Main A/B data: byte-identical `a_b_metrics.csv`.
 - Multi-frame figures: `predictive_drift_bench/outputs/figures/01–04`.
 - Multi-frame data and report: recorded `predictive_drift_bench/outputs/*.csv` and `REPORT.md`.

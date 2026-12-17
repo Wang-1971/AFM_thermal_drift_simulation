@@ -2,8 +2,6 @@
 
 [![Website preview](docs/assets/img/social-card.png)](https://wang-1971.github.io/AFM_thermal_drift_simulation/)
 
-[**When Heat Bends the Image**](docs/assets/downloads/When_Heat_Bends_the_Image.pdf) · Yueqi Wang · Two-page PDF report
-
 A compact research repository for thermal drift in atomic force microscopy: a
 six-state forward digital twin, a verified single-frame comparison of two
 simulated heating protocols, three follow-on studies that use the same
@@ -115,9 +113,8 @@ external font, CDN, analytics or runtime network requirement. It includes:
   built in;
 - figure lightboxes and accessible controls;
 - the five final A/B plates;
-- frozen final plates and the two-page PDF retain their original colormaps; the
-  interactive afmhot maps are presentation recolours of the underlying height
-  fields;
+- frozen final plates retain their original colormaps; the interactive afmhot
+  maps are presentation recolours of the underlying height fields;
 - two follow-on study pages with their recorded figures and downloadable data,
   including a frame-time / estimator explorer, a SimuScan metric switch and a
   zoomed controlled-heating detection companion with clean reference outlines;
