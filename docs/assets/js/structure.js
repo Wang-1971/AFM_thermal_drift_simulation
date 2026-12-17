@@ -44,6 +44,8 @@
     render: $("[data-lab-render]", lab),
     reset: $("[data-lab-reset]", lab),
     modeButtons: $$("[data-lab-mode]", lab),
+    autoBrightness: $("[data-lab-auto-brightness]", lab),
+    heightBar: $(".lab-scale__bar--height", lab),
     compare: $("[data-lab-compare]", lab),
     reveal: $("[data-lab-reveal]", lab),
     clean: $("[data-lab-clean]", lab),
@@ -72,14 +74,11 @@
   };
 
   const HEIGHT_STOPS = [
-    [0.00, [39, 31, 98]],
-    [0.18, [58, 52, 123]],
-    [0.35, [60, 78, 138]],
-    [0.55, [44, 93, 141]],
-    [0.72, [35, 106, 142]],
-    [0.84, [35, 144, 139]],
-    [0.94, [84, 196, 113]],
-    [1.00, [225, 230, 45]],
+    [0.00, [0, 0, 0]],
+    [0.25, [128, 0, 0]],
+    [0.50, [255, 128, 0]],
+    [0.75, [255, 255, 128]],
+    [1.00, [255, 255, 255]],
   ];
 
   const DIFF_STOPS = [
@@ -106,11 +105,12 @@
     difference: null,
     protocol: "A",
     duration: 1.0,
-    pixelSize: 1.5,
+    pixelSize: 1.0,
     tipRadius: 20,
     noise: 0.2,
     autoOrient: true,
     autoLevel: true,
+    autoBrightness: true,
     includeHetatm: true,
     includeZ: true,
     rotateX: 0,
@@ -210,6 +210,7 @@
     }
     if (els.duration) els.duration.value = String(state.duration);
     if (els.pixel) els.pixel.value = String(state.pixelSize);
+    if (els.autoBrightness) els.autoBrightness.setAttribute("aria-pressed", String(state.autoBrightness));
     if (els.tip) els.tip.value = String(state.tipRadius);
     if (els.tipValue) els.tipValue.textContent = `${state.tipRadius} Å`;
     if (els.noise) els.noise.value = String(state.noise);
@@ -267,8 +268,67 @@
     return lut;
   }
 
-  const heightLut = buildLut(HEIGHT_STOPS);
+  const heightBaseLut = buildLut(HEIGHT_STOPS);
   const diffLut = buildLut(DIFF_STOPS);
+  const AUTO_BRIGHTNESS_TARGET = 0.44;
+  let heightLut = heightBaseLut;
+
+  function mappedLuminance(gamma, arrays, minimum, maximum) {
+    const span = maximum - minimum || 1;
+    let total = 0;
+    let count = 0;
+    for (const values of arrays) {
+      for (let i = 0; i < values.length; i++) {
+        let t = (values[i] - minimum) / span;
+        t = t < 0 ? 0 : t > 1 ? 1 : t;
+        const index = Math.round(Math.pow(t, gamma) * 255) * 3;
+        total += (
+          0.2126 * heightBaseLut[index] +
+          0.7152 * heightBaseLut[index + 1] +
+          0.0722 * heightBaseLut[index + 2]
+        ) / 255;
+        count++;
+      }
+    }
+    return count ? total / count : AUTO_BRIGHTNESS_TARGET;
+  }
+
+  function autoGamma(arrays, minimum, maximum) {
+    const lowGamma = 0.5;
+    const highGamma = 4;
+    if (mappedLuminance(highGamma, arrays, minimum, maximum) >= AUTO_BRIGHTNESS_TARGET) return highGamma;
+    if (mappedLuminance(lowGamma, arrays, minimum, maximum) <= AUTO_BRIGHTNESS_TARGET) return lowGamma;
+    let low = lowGamma;
+    let high = highGamma;
+    for (let i = 0; i < 12; i++) {
+      const mid = (low + high) / 2;
+      if (mappedLuminance(mid, arrays, minimum, maximum) > AUTO_BRIGHTNESS_TARGET) low = mid;
+      else high = mid;
+    }
+    return (low + high) / 2;
+  }
+
+  function tonedHeightLut(gamma) {
+    if (Math.abs(gamma - 1) < 0.001) return heightBaseLut;
+    const lut = new Uint8Array(256 * 3);
+    for (let i = 0; i < 256; i++) {
+      const index = Math.round(Math.pow(i / 255, gamma) * 255) * 3;
+      lut[i * 3] = heightBaseLut[index];
+      lut[i * 3 + 1] = heightBaseLut[index + 1];
+      lut[i * 3 + 2] = heightBaseLut[index + 2];
+    }
+    return lut;
+  }
+
+  function heightGradient(gamma) {
+    const stops = [];
+    for (let i = 0; i <= 8; i++) {
+      const t = i / 8;
+      const index = Math.round(Math.pow(t, gamma) * 255) * 3;
+      stops.push(`rgb(${heightBaseLut[index]}, ${heightBaseLut[index + 1]}, ${heightBaseLut[index + 2]}) ${t * 100}%`);
+    }
+    return `linear-gradient(90deg, ${stops.join(", ")})`;
+  }
 
   function paint(canvas, values, width, minimum, maximum, lut) {
     if (!canvas) return;
@@ -322,6 +382,11 @@
     const diffRange = maxAbs(state.difference);
     const heightMinimum = Number.isFinite(heightRange.minimum) ? heightRange.minimum : 0;
     const heightMaximum = Number.isFinite(heightRange.maximum) ? heightRange.maximum : 1;
+    const gamma = state.autoBrightness
+      ? autoGamma([state.clean.height, state.drift.height], heightMinimum, heightMaximum)
+      : 1;
+    heightLut = tonedHeightLut(gamma);
+    if (els.heightBar) els.heightBar.style.backgroundImage = heightGradient(gamma);
 
     paint(els.clean, state.clean.height, n, heightMinimum, heightMaximum, heightLut);
     paint(els.drift, state.drift.height, n, heightMinimum, heightMaximum, heightLut);
@@ -526,11 +591,12 @@
   function resetDefaults() {
     state.protocol = "A";
     state.duration = 1;
-    state.pixelSize = 1.5;
+    state.pixelSize = 1.0;
     state.tipRadius = 20;
     state.noise = 0.2;
     state.autoOrient = true;
     state.autoLevel = true;
+    state.autoBrightness = true;
     state.includeHetatm = true;
     state.includeZ = true;
     state.rotateX = 0;
@@ -672,6 +738,12 @@
   els.autoLevel.addEventListener("change", () => {
     state.autoLevel = els.autoLevel.checked;
     scheduleHeightRender();
+  });
+
+  els.autoBrightness.addEventListener("click", () => {
+    state.autoBrightness = !state.autoBrightness;
+    syncControls();
+    drawMaps();
   });
 
   els.includeHetatm.addEventListener("change", () => {

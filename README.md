@@ -60,8 +60,11 @@ parses PDB/mmCIF coordinates locally, renders a height map with a JavaScript por
 of synth-afm’s spherical-tip, log-sum-exp kernel from
 [elkins-lab/synth-afm](https://github.com/elkins-lab/synth-afm) (MIT according to
 its repository metadata), and applies the recorded A/B hold-phase thermal drift.
-It is not the original JAX package and does not run JAX, scanning-lag movies,
-molecular dynamics, force maps or substrate tilt. The built-in sample is
+Height maps use the afmhot colormap with auto brightness on by default (a
+display tone curve); the 1AEI demo starts on a 1.0 Å pixel grid (155 × 155), and
+the difference view remains signed and diverging. It is not the original JAX
+package and does not run JAX, scanning-lag movies, molecular dynamics, force maps
+or substrate tilt. The built-in sample is
 [**RCSB PDB 1AEI**](https://www.rcsb.org/structure/1AEI), the annexin XII
 hexamer (Luecke et al., *Nature* **378**, 512–515, 1995;
 [doi:10.1038/378512A0](https://doi.org/10.1038/378512A0)). The lab is separate
@@ -105,11 +108,16 @@ copy of the final release archive.
 The site is static HTML, CSS and JavaScript with no framework, package build,
 external font, CDN, analytics or runtime network requirement. It includes:
 
-- interactive AFM height-map and difference-map comparison on the main page;
-- a browser Structure lab for PDB/mmCIF uploads, a synth-afm height-map port,
-  A/B thermal drift and PNG export, with RCSB PDB 1AEI built in;
+- interactive AFM height-map (afmhot) and signed difference-map comparison on the
+  main page;
+- a browser Structure lab for PDB/mmCIF uploads, an afmhot synth-afm height-map
+  port with auto brightness, A/B thermal drift and PNG export, with RCSB PDB 1AEI
+  built in;
 - figure lightboxes and accessible controls;
 - the five final A/B plates;
+- frozen final plates and the two-page PDF retain their original colormaps; the
+  interactive afmhot maps are presentation recolours of the underlying height
+  fields;
 - two follow-on study pages with their recorded figures and downloadable data,
   including a frame-time / estimator explorer, a SimuScan metric switch and a
   zoomed controlled-heating detection companion with clean reference outlines;

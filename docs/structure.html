@@ -195,8 +195,8 @@
                   <div class="lab-field">
                     <label class="lab-field__label" for="structure-pixel">Pixel size (Å)</label>
                     <select class="lab-input" id="structure-pixel" data-lab-pixel>
-                      <option value="1">1.0</option>
-                      <option value="1.5" selected>1.5</option>
+                      <option value="1" selected>1.0</option>
+                      <option value="1.5">1.5</option>
                       <option value="2">2.0</option>
                       <option value="3">3.0</option>
                       <option value="4">4.0</option>
@@ -253,6 +253,7 @@
                 <button type="button" data-lab-mode="height" aria-pressed="true">Height maps</button>
                 <button type="button" data-lab-mode="difference" aria-pressed="false">Difference</button>
               </div>
+              <button class="lab-quiet lab-auto" type="button" data-lab-auto-brightness aria-pressed="true" title="Fit the height-map display brightness to the histogram; heights are unchanged">Auto brightness</button>
               <div class="lab-downloads">
                 <button class="lab-quiet" type="button" data-lab-download="clean" disabled>Clean PNG</button>
                 <button class="lab-quiet" type="button" data-lab-download="drift" disabled>Drifted PNG</button>
@@ -289,12 +290,12 @@
 
             <div class="lab-scales">
               <div class="lab-scale" data-lab-height-scale>
-                <span class="lab-scale__label">Height (Å)</span>
+                <span class="lab-scale__label">Height (Å) · afmhot</span>
                 <span class="lab-scale__bar lab-scale__bar--height" aria-hidden="true"></span>
                 <span class="lab-scale__range"><span data-lab-height-min>0</span> – <span data-lab-height-max>0</span></span>
               </div>
               <div class="lab-scale" data-lab-diff-scale hidden>
-                <span class="lab-scale__label">Drift − clean (Å)</span>
+                <span class="lab-scale__label">Drift − clean (Å) · signed</span>
                 <span class="lab-scale__bar lab-scale__bar--diff" aria-hidden="true"></span>
                 <span class="lab-scale__range"><span data-lab-diff-min>0</span> – <span data-lab-diff-max>0</span></span>
               </div>
@@ -389,7 +390,7 @@
               <li>Parses PDB/mmCIF coordinates locally, including all six 1AEI chains when HETATM is enabled.</li>
               <li>Applies the synth-afm tip-dilation height kernel with its van der Waals radii and an optional noise field.</li>
               <li>Applies the recorded A/B hold-phase thermal drift over a scan duration from 0.5 to 240 s.</li>
-              <li>Shows clean and drifted height maps with a shared scale, a difference view and PNG export.</li>
+              <li>Shows clean and drifted height maps with a shared afmhot scale and an auto-brightness display tone curve (on by default), a signed diverging difference view and PNG export.</li>
             </ul>
           </div>
           <div>
@@ -432,13 +433,13 @@
               <span class="terminal__title">synth-afm reference</span>
               <button class="copy-button" type="button" data-copy-target="#synthafm-code">Copy</button>
             </div>
-            <pre><code id="synthafm-code"><span class="tok-comment"># Reference kernel call; the browser adds auto-orientation
-# and the A/B drift overlay on top of this height map.</span>
+            <pre><code id="synthafm-code"><span class="tok-comment"># Reference kernel call; the browser adds auto-orientation,
+# auto brightness and the A/B drift overlay on top of this height map.</span>
 <span class="tok-cmd">from</span> synth_afm.io <span class="tok-cmd">import</span> load_coords_and_radii
 <span class="tok-cmd">from</span> synth_afm.simulator <span class="tok-cmd">import</span> AFMSimulator
 
 coords, radii = load_coords_and_radii(<span class="tok-str">"1AEI.pdb"</span>)
-sim = AFMSimulator(pixel_size=1.5, grid_size=(103, 103), tip_radius=20.0)
+sim = AFMSimulator(pixel_size=1.0, grid_size=(155, 155), tip_radius=20.0)
 height_map = sim.scan(coords, radii)</code></pre>
             <p class="terminal__note">The reference call uses the raw PDB coordinates and a fixed grid; it does not reproduce the browser’s principal-axis orientation or drift. See the upstream quickstart for JAX, scanning-lag and dynamics examples.</p>
           </div>

@@ -271,7 +271,8 @@
   background: #fff;
 }
 
-.lab-preset[aria-pressed="true"] {
+.lab-preset[aria-pressed="true"],
+.lab-quiet[aria-pressed="true"] {
   border-color: var(--ink);
   color: var(--cream);
   background: var(--ink);
@@ -482,7 +483,7 @@
 }
 
 .lab-scale__bar--height {
-  background: linear-gradient(90deg, #271f62 0%, #3a347b 18%, #3c4e8a 35%, #2c5d8d 55%, #236a8f 72%, #23908b 84%, #54c471 94%, #e1e62d 100%);
+  background: linear-gradient(90deg, #000000 0%, #800000 25%, #ff8000 50%, #ffff80 75%, #ffffff 100%);
 }
 
 .lab-scale__bar--diff {

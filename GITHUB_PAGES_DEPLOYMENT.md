@@ -201,10 +201,10 @@ Check the site in a private/incognito browser window:
 - The homepage shows three extension cards: the multi-frame benchmark, SimuScan and the Structure lab.
 - **Multi-frame:** the interactive estimator view changes with protocol, frame set and noise; all four figures open in the lightbox; the CSV/report downloads work.
 - **SimuScan:** the mAP switch changes the chart and readout; the full-frame severe-drift comparison and the zoomed detection companion open in the lightbox with previous/next navigation; the companion table, Figure 5 PDF link, metrics, report and attribution downloads work.
-- **Structure lab:** the built-in 1AEI structure loads automatically; the height map, clean/drift comparison and difference view render; A/B and scan-duration controls update the drift; a PDB/mmCIF upload replaces the sample; the mobile preview and image downloads work.
+- **Structure lab:** the built-in 1AEI structure loads automatically; the afmhot height maps, clean/drift comparison and signed difference view render; auto brightness is on by default and can be toggled; the default 1.0 Å grid is 155 × 155; A/B and scan-duration controls update the drift; a PDB/mmCIF upload replaces the sample; the mobile preview and image downloads work.
 - On narrow screens (approximately 320–430 px wide), the hamburger menu opens, 8 navigation items are present, and there is no horizontal scrollbar.
 - The package and CSV downloads on the main page work.
-- The main A/B slider works with mouse, touch and keyboard; the existing section navigation and lightbox interactions still work.
+- The main A/B slider works with mouse, touch and keyboard; interactive height maps show afmhot, the frozen plates keep their original colormap, and the existing navigation and lightbox interactions still work.
 
 GitHub Pages can take a few minutes to publish and may cache assets. If the first load looks stale after a redeploy, hard-refresh once.
 
@@ -219,7 +219,8 @@ Local browser QA used an isolated headless Chrome instance (separate temporary p
 - Detection companion block: the zoomed Figure 5 image, caption, three-row / nine-evaluation box-mAP table, full-frame backup link, local PDF download and separation from SimuScan-Drift all render.
 - Mobile menu open/close and active-page marker.
 - Existing homepage program switching (Program B still updates the view and caption), and the homepage extension cards, including the new Structure lab card.
-- Structure lab checks: automatic 1AEI load, the 18,252-atom height map, A/B and 1 s / 240 s scanning, the difference view, a PDB/mmCIF upload path, and the loading / error states.
+- Structure lab checks: automatic 1AEI load, the 18,252-atom afmhot height map on the 155 × 155 default grid, auto brightness on (mean display luminance about 0.44) and off (about 0.61), auto brightness toggling, A/B and 1 s / 240 s scanning, the signed diverging difference view, a PDB/mmCIF upload path, and the loading / error states.
+- Main-page maps and preview cards: interactive reference/A/B height maps and the main/structure preview artwork use afmhot; the Structure preview artwork reflects the default auto brightness and 155-pixel maps; signed difference maps remain diverging, and the frozen plate 00/03 and two-page PDF hashes are unchanged.
 - JavaScript syntax checks for `site.js`, `research.js`, `research-data.js`, `structure.js`, `structure-kernel.js` and `structure-data.js`.
 - The browser height kernel was compared with an independent NumPy implementation of the same tip-dilation formula: maximum absolute difference 1.4 × 10⁻¹⁴ Å on the 1AEI map. The embedded A/B drift arrays match their recorded trajectory CSVs to the stored six-decimal precision.
 - A local link/anchor audit for all four pages: no missing local files, duplicate IDs or broken in-page anchors.
@@ -238,13 +239,14 @@ The previous main-page QA (slider drag/touch/keyboard, difference mode, chart fo
 - The Structure lab is a separate exploratory browser tool, not part of the frozen A/B validation. It implements only the forward, dry synth-afm height kernel plus the recorded A/B hold-phase drift, and it is not the original JAX package.
 - The Structure lab is explicitly **dry and not in-liquid**. It has no solvent, buffer, hydration, support or liquid-phase tip–sample interactions. A crystal structure rendered this way is an exploratory illustration, not a rigorous biological AFM prediction. In-liquid modeling is future work.
 - The Structure lab credits synth-afm and RCSB PDB 1AEI on the page and in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). The 1AEI file is an unmodified coordinate download, not an AFM image; orientation and z-leveling are viewing conveniences.
+- Interactive height maps on the main page and in the Structure lab use the afmhot colormap; signed difference maps remain diverging. The Structure lab's auto brightness is a display tone curve (on by default); it does not alter the simulated heights or the reported height range. The frozen final plates (including 00 and 03), the two-page PDF and the detector grayscale figures retain their original presentation.
 - The verified final release package and its recorded results were not modified. Website files are copies or derivatives for presentation.
 - Site copy remains in English.
 - No external runtime requests are required; the Structure lab fetches its own local 1AEI file, and external links open upstream records only on click.
 
 ## 8. Where the website files come from
 
-- Main A/B figures: WebP derivatives of the final plates in the frozen package.
+- Main A/B figures: WebP derivatives of the final plates in the frozen package. The interactive main-page height maps and main social card are afmhot presentation recolours of the same frozen height arrays; the Structure lab and its preview cards use afmhot with the default auto-brightness display tone curve for the structure height fields; frozen plates 00/03, signed difference maps and the two-page PDF are unchanged.
 - Main A/B data: byte-identical `a_b_metrics.csv`.
 - Multi-frame figures: `predictive_drift_bench/outputs/figures/01–04`.
 - Multi-frame data and report: recorded `predictive_drift_bench/outputs/*.csv` and `REPORT.md`.
@@ -252,4 +254,4 @@ The previous main-page QA (slider drag/touch/keyboard, difference mode, chart fo
 - SimuScan data: `simuscan_drift/docs/results/simuscan_geometric_metrics.csv`; the web copy of the evaluation report is the recorded report with local filesystem paths normalised and a short note identifying it as a web copy.
 - Detection companion figure: `docs/assets/img/research/detection-companion-figure5-zoom.webp` is a web derivative of `heat_bends_detection/outputs/run_20261217_heat_bends_detection/figures/Figure5.png`; `docs/assets/downloads/Detection_Companion_Figure5.pdf` is a byte-identical copy of the source Figure 5 PDF. The full-frame backup is linked to the public repository rather than embedded.
 - New site code: `docs/assets/css/research.css`, `docs/assets/js/research.js`, `docs/assets/js/research-data.js`, `docs/assets/img/research/`, and the study HTML pages.
-- Structure lab: `docs/structure.html`, `docs/assets/css/structure.css`, `docs/assets/js/structure.js`, `docs/assets/js/structure-kernel.js` (adapted from synth-afm), `docs/assets/js/structure-data.js` (recorded A/B drift arrays), `docs/assets/data/structures/1AEI.pdb` (RCSB PDB 1AEI) and `docs/assets/img/social-card-structure.png`. The browser kernel is the forward, dry synth-afm height mapping; it is not the original JAX package.
+- Structure lab: `docs/structure.html`, `docs/assets/css/structure.css`, `docs/assets/js/structure.js`, `docs/assets/js/structure-kernel.js` (adapted from synth-afm), `docs/assets/js/structure-data.js` (recorded A/B drift arrays), `docs/assets/data/structures/1AEI.pdb` (RCSB PDB 1AEI), `docs/assets/img/research/1AEI-structure-lab.webp` and `docs/assets/img/social-card-structure.png`. The browser kernel is the forward, dry synth-afm height mapping; it is not the original JAX package. Its height LUT is afmhot with an auto-brightness display tone curve (on by default); the default 1.0 Å pixel grid is 155 × 155 for 1AEI; the difference LUT remains diverging.
